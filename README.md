@@ -1,6 +1,6 @@
 # 水稻分子育种与机制解析资源
 
-首批收录 **41 条**。每条包含论文与独立的资源入口、访问条件和用途。覆盖水稻及可直接用于水稻数据的通用工具。以资源为记录单位，同行论文可以对应数据库、数据集或配套软件等多个入口。[下载 CSV](resources.csv)
+当前收录 **49 条**。每条包含论文与独立的资源入口、访问条件和用途。覆盖水稻及可直接用于水稻数据的通用工具。以资源为记录单位，同行论文可以对应数据库、数据集或配套软件等多个入口。[下载 CSV](resources.csv)
 
 ## 参考项目
 
@@ -94,3 +94,40 @@
 | NCBI GEO | 公开记录可检索并按项目下载；不同研究提供的处理数据不同 | 搜索水稻组织、发育和胁迫的转录组及功能基因组实验。 | [资源](https://www.ncbi.nlm.nih.gov/geo/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3245032/) |
 | MetaboLights | 公开研究可下载；按项目检查数据与注释 | 复用水稻代谢组样本、质谱文件和代谢物注释。 | [资源](https://www.ebi.ac.uk/metabolights/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3531110/) |
 | PRIDE | 公开数据集展示文件和访问号 | 查找水稻蛋白质组和蛋白修饰数据。 | [资源](https://www.ebi.ac.uk/pride/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728295/) |
+
+## 第二批扩充
+
+这批使用页面内容匹配来复查论文和资源入口。[验证逻辑和三轮结果](verification.md)
+
+### 种质、变异与泛基因组
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| GrameneOryza | 在线浏览多套稻属组装、注释和变异；论文列有下载入口 | 比较水稻及近缘种基因组、基因树和参考基因组上的群体变异。 | [资源](https://oryza.gramene.org/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11986821/) |
+| OryzaGenome 2.1 | 野生稻基因型查询入口；下载范围以项目页面为准 | 查询野生稻种质的多态性，用于从野生近缘资源中寻找候选等位基因。 | [资源](https://viewer.shigen.info/oryzagenome21detail/index.xhtml) · [论文](https://link.springer.com/article/10.1186/s12284-021-00468-x) |
+
+### 参考基因组与基因功能
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| IC4R-2.0 | 官方文件列表提供 GFF、表达等；另有公开 API 文档 | 利用 RNA-seq 更新水稻基因模型，并提供表达及剪接数据。 | [资源](https://ngdc.cncb.ac.cn/ic4r/download) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7646092/) |
+
+### 性状定位与标记
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| GWAS Atlas（水稻） | 官方文件列表含水稻关联结果压缩表 | 把已发表的水稻变异–性状关系转成可下载的候选位点查找表。 | [资源](https://ngdc.cncb.ac.cn/gwas/download) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9825481/) |
+| Q-TARO 历史档案 | 国家生物科学数据库中心提供带字段说明的文件列表 | 追溯已发表水稻 QTL 的性状、区间和标记，适用于历史研究的复查。 | [资源](https://dbarchive.biosciencedbc.jp/en/qtaro/data-1.html) · [论文](https://link.springer.com/article/10.1007/s12284-010-9041-z) |
+
+### 育种和机制分析工具
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| CropGS-Hub | 平台页面可到达；登录和在线任务执行条件以官网为准 | 整合包括水稻在内的作物基因型、表型和关联信号，提供基因组预测与杂交组合设计。 | [资源](https://iagr.genomics.cn/CropGS/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10767954/) |
+
+### 图像表型与多环境试验
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| CVRP | Hugging Face 数据集页面；用途遵守仓库许可，未逐文件下载 | 水稻穗图像及标注，用于穗分割、品种识别、计数与表型提取。 | [资源](https://huggingface.co/datasets/CVRPDataset/CVRP) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12709888/) |
+| IRRI 精英稻多环境试验 | 论文附属文件提供跨环境表型、标记与种质说明 | 用于对水稻基因组预测及基因型与环境互作模型进行对照评估。 | [资源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/#MOESM4) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/) |

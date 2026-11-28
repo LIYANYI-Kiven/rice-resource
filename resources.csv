@@ -40,3 +40,11 @@
 种质、变异与泛基因组,PanOryza,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758395/,https://zenodo.org/records/14772953,Zenodo 提供 pangene 矩阵和分析输入输出,基于 16 套高质量组装建立亚洲栽培稻跨品种的基因对照表。
 单细胞与空间组学,RSTA 分析代码,https://europepmc.org/article/MED/42838048,https://github.com/RiceSpatioTemporalAtlas/RSTA,公开代码；配套数据见 RSTA 数据条目,访问图谱的配套处理和建模代码，可用于复现水稻时空表达分析。
 参考基因组与基因功能,funRiceGenes 数据仓库,https://pmc.ncbi.nlm.nih.gov/articles/PMC9018921/,https://github.com/funRiceGenes/funRiceGenes.github.io,公开仓库包含基因和关键字表；使用前核对具体文件许可,适用于批量关联水稻基因、功能描述、关键词和家族。
+种质、变异与泛基因组,GrameneOryza,https://pmc.ncbi.nlm.nih.gov/articles/PMC11986821/,https://oryza.gramene.org/,在线浏览多套稻属组装、注释和变异；论文列有下载入口,比较水稻及近缘种基因组、基因树和参考基因组上的群体变异。
+参考基因组与基因功能,IC4R-2.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC7646092/,https://ngdc.cncb.ac.cn/ic4r/download,官方文件列表提供 GFF、表达等；另有公开 API 文档,利用 RNA-seq 更新水稻基因模型，并提供表达及剪接数据。
+性状定位与标记,GWAS Atlas（水稻）,https://pmc.ncbi.nlm.nih.gov/articles/PMC9825481/,https://ngdc.cncb.ac.cn/gwas/download,官方文件列表含水稻关联结果压缩表,把已发表的水稻变异–性状关系转成可下载的候选位点查找表。
+育种和机制分析工具,CropGS-Hub,https://pmc.ncbi.nlm.nih.gov/articles/PMC10767954/,https://iagr.genomics.cn/CropGS/,平台页面可到达；登录和在线任务执行条件以官网为准,整合包括水稻在内的作物基因型、表型和关联信号，提供基因组预测与杂交组合设计。
+种质、变异与泛基因组,OryzaGenome 2.1,https://link.springer.com/article/10.1186/s12284-021-00468-x,https://viewer.shigen.info/oryzagenome21detail/index.xhtml,野生稻基因型查询入口；下载范围以项目页面为准,查询野生稻种质的多态性，用于从野生近缘资源中寻找候选等位基因。
+图像表型与多环境试验,CVRP,https://pmc.ncbi.nlm.nih.gov/articles/PMC12709888/,https://huggingface.co/datasets/CVRPDataset/CVRP,Hugging Face 数据集页面；用途遵守仓库许可，未逐文件下载,水稻穗图像及标注，用于穗分割、品种识别、计数与表型提取。
+性状定位与标记,Q-TARO 历史档案,https://link.springer.com/article/10.1007/s12284-010-9041-z,https://dbarchive.biosciencedbc.jp/en/qtaro/data-1.html,国家生物科学数据库中心提供带字段说明的文件列表,追溯已发表水稻 QTL 的性状、区间和标记，适用于历史研究的复查。
+图像表型与多环境试验,IRRI 精英稻多环境试验,https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/,https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/#MOESM4,论文附属文件提供跨环境表型、标记与种质说明,用于对水稻基因组预测及基因型与环境互作模型进行对照评估。
