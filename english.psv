@@ -133,3 +133,15 @@ M202 系水稻 SUB1 淹没表达芯片|M202(Sub1) rice submergence expression ar
 M202 与 M202(Sub1) 地上部淹没表达|Shoot expression under submergence in M202 and M202(Sub1)|Compare shoot expression between tolerant and sensitive near-isogenic lines.|GEO array series with a BioStudies mirror.
 水稻根系径向失氧屏障表达数据|Rice root radial oxygen-loss barrier expression data|Compare root segments under aerated and stagnant conditions.|GEO root-segment microarray files with a BioStudies mirror.
 水稻胚芽鞘无氧响应与 ADH 表达数据|Anoxic rice coleoptile expression and ADH activity|Compare coleoptile expression between wild-type and reduced alcohol dehydrogenase activity lines.|GEO array series with a BioStudies mirror.
+大豆花蕾热旱复合胁迫转录组|Soybean flower-bud transcriptomes under combined heat and drought|Compare controls, heat alone, water deficit alone and combined stress in unopened flower buds.|GEO samples and SRA raw reads.
+大豆渐进缺水转录组|Soybean transcriptomes under gradual water deficit|Compare gene expression and physiological changes during progressive water deficit.|BioProject sequencing records; physiological measurements in the paper.
+大豆磷饥饿根与叶表达|Soybean root and leaf expression under phosphate starvation|Compare organ-specific transcriptional responses to low phosphate.|GEO microarray samples and expression data.
+大豆根缺磷与光照条件表达|Soybean root phosphate response under contrasting light conditions|Compare early phosphate responses under a light-dark cycle and continuous darkness.|GEO Nanopore transcriptome record.
+马铃薯热、旱、渍水单独及复合处理多组学|Potato multi-omics under single and combined heat, drought and waterlogging|Compare morphological, physiological, metabolic and protein responses to single and combined stresses.|Paper-linked analysis repository; mass spectrometry has a separate accession.
+马铃薯热旱渍水复合试验质谱|Mass spectrometry from potato combined-stress trials|Independent proteomics data paired with the study’s phenotypes and other measurements.|PRIDE spectra and metadata.
+马铃薯四品种田间相关缺水表达|Water-deficit expression in four potato cultivars|Compare leaf expression under water deficit; heat-response signatures were inferred from this drought experiment.|GEO experiment and sequencing records.
+木薯顶芽低温转录组|Cassava shoot-tip transcriptomes under cold stress|Compare gene expression in cassava shoot tips before and after cold exposure.|GEO microarray and processed data.
+甘薯热旱复合响应转录组|Sweet potato transcriptomes under combined heat and drought|Transcriptomic layer of a study on combined heat and drought.|GEO transcriptome series; see the paper for protein results.
+谷子缺氮响应与氮利用转录组|Foxtail millet low-nitrogen and nitrogen-use transcriptomes|Investigate expression, nitrogen use and yield-related responses under low nitrogen.|BioProject with SRA records.
+谷子萌发期耐盐 RNA-seq|Foxtail millet salt-tolerance RNA-seq during germination|Explore expression data from a germination-stage salt-tolerance study.|BioProject RNA-seq; companion BSA-seq has a separate accession.
+谷子干旱响应转录组|Foxtail millet drought-response transcriptomes|Examine drought-responsive expression alongside protein measurements reported in the study.|BioProject lists raw RNA-seq.

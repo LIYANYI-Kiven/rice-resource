@@ -70,3 +70,15 @@ RNA 修饰	玉米 B73 与 Mo17 的 RNA m6A	https://pmc.ncbi.nlm.nih.gov/articles
 水稻耐淹与低氧	M202 与 M202(Sub1) 地上部淹没表达	https://europepmc.org/article/MED/20097791	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18930	GEO 芯片系列；BioStudies 有镜像	比较耐淹与敏感近等基因材料地上部的表达变化。	GSE18930	转录组	水稻
 水稻耐淹与低氧	水稻根系径向失氧屏障表达数据	https://europepmc.org/article/MED/24506679	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52128	GEO 提供根段芯片数据；BioStudies 有镜像	比较通气与停滞条件下多个根段的表达，适用于根区低氧和径向失氧屏障研究。	GSE52128	转录组	水稻
 水稻耐淹与低氧	水稻胚芽鞘无氧响应与 ADH 表达数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC3149938/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26632	GEO 提供芯片系列；BioStudies 有镜像	比较野生型与醇脱氢酶活性降低材料的胚芽鞘表达。	GSE26632	转录组	水稻
+复合胁迫	大豆花蕾热旱复合胁迫转录组	https://europepmc.org/article/MED/35441705	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186317	GEO 样本与 SRA 原始读段	大豆未开放花蕾的对照、单独高温、单独缺水及热旱联合处理，适合比较复合效应。	GSE186317	转录组	大豆
+非生物胁迫	大豆渐进缺水转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC10639147/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1011827	BioProject 提供测序入口；生理测量见论文	联合分析逐渐加重的水分亏缺下大豆表达和生理变化。	PRJNA1011827	转录组	大豆
+非生物胁迫	大豆磷饥饿根与叶表达	https://pmc.ncbi.nlm.nih.gov/articles/PMC4779269/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78242	GEO 提供芯片样本及表达数据	大豆缺磷条件下的根和叶表达谱，可比较器官特异的营养响应。	GSE78242	转录组	大豆
+非生物胁迫	大豆根缺磷与光照条件表达	https://pmc.ncbi.nlm.nih.gov/articles/PMC13565979/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312797	GEO 提供 Nanopore 转录组数据入口	比较常规光周期和持续黑暗时的大豆根早期缺磷响应。	GSE312797	转录组	大豆
+复合胁迫	马铃薯热、旱、渍水单独及复合处理多组学	https://pmc.ncbi.nlm.nih.gov/articles/PMC12012603/	https://github.com/NIB-SI/multiOmics-integration	论文声明的分析资料与数据；配套质谱另有登录号	联合形态生理、代谢与蛋白数据，比较热、旱、渍水的单独与复合处理。		代谢组；蛋白质组；表型组	马铃薯
+复合胁迫	马铃薯热旱渍水复合试验质谱	https://pmc.ncbi.nlm.nih.gov/articles/PMC12012603/	https://www.ebi.ac.uk/pride/archive/projects/PXD052587	PRIDE 质谱与元数据项目	同一多胁迫试验的独立质谱数据入口，可对照配套表型与代谢资料。	PXD052587	蛋白质组	马铃薯
+非生物胁迫	马铃薯四品种田间相关缺水表达	https://europepmc.org/article/MED/27341794	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77826	GEO 提供试验和序列入口	四个品种的叶片缺水表达；论文讨论热响应信号，试验处理是缺水。	GSE77826	转录组	马铃薯
+非生物胁迫	木薯顶芽低温转录组	https://europepmc.org/article/MED/22321773	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31073	GEO 提供芯片以及处理数据	比较木薯顶芽冷处理前后的表达变化。	GSE31073	转录组	木薯
+复合胁迫	甘薯热旱复合响应转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC9892860/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216152	GEO 提供转录组数据入口；蛋白结果见论文	甘薯热旱复合胁迫研究的转录组层。	GSE216152	转录组	甘薯
+非生物胁迫	谷子缺氮响应与氮利用转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC12932939/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1083237	BioProject 提供 SRA 入口	用于分析谷子低氮状态下的表达、氮利用和产量相关响应。	PRJNA1083237	转录组	谷子
+非生物胁迫	谷子萌发期耐盐 RNA-seq	https://pmc.ncbi.nlm.nih.gov/articles/PMC13404140/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1321414	BioProject 提供 RNA-seq；配套 BSA-seq 另有项目号	谷子萌发期耐盐研究中的表达数据。	PRJNA1321414	转录组	谷子
+非生物胁迫	谷子干旱响应转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC12522487/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1260231	BioProject 列出原始 RNA-seq	谷子干旱响应转录组，论文同时报告蛋白质层变化。	PRJNA1260231	转录组	谷子

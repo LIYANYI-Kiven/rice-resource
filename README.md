@@ -158,3 +158,15 @@
 [水稻转录组候选索引](https://liyanyi-kiven.github.io/rice-resource/rice-transcriptome-candidates.csv) 包含三类来源的搜索快照，并附 GEO 元数据中的 PMID 和论文链接。可以按 `flood_keyword_hit=yes` 筛查淹水或低氧线索。BioStudies 的 `E-GEOD-*` 与相应 GEO 记录共享分组键，ENA 测序运行则按 INSDC 项目登录号聚合。不同仓储里的项目和子系列可能部分重叠，仍需按样本与原论文确认。
 
 用 `python3 discover_rice_transcriptomes.py` 刷新索引。[来源覆盖记录](validation/rice-transcriptome-coverage.json) 列出实际查询及返回量。GEO 按物种和表达实验类型分页；BioStudies 按物种与表达关键词匹配；ENA 按水稻分类树和 TRANSCRIPTOMIC 库来源选取测序运行，因此候选也可能含小 RNA 等其他转录来源。标题或关键词命中只表示候选，可能含其他物种或由复用论文提及的记录。该快照覆盖列明的公开查询范围，独立归档、未公开项目、漏标和未匹配实验仍待补查。
+
+## 作物 × 胁迫检索矩阵
+
+[候选矩阵 CSV](https://liyanyi-kiven.github.io/rice-resource/crop-stress-candidates.csv) 覆盖水稻、玉米、小麦、高粱、大麦、谷子、大豆、马铃薯、木薯和甘薯。2026-11-28 对 GEO 和 BioStudies 执行 240 个查询，涵盖干旱、高温、低温、盐、淹水或低氧、营养缺乏、宿主病害抗性、宿主虫害抗性，以及热旱、盐旱、低温低氧和热盐四种复合主题。每组读取至多前五条，空结果也在 CSV 留行。跨库镜像有共同分组键，搜索查询、作物和来源均保留。
+
+复合主题使用两组条件的 AND 检索。只有原论文或样本设计确认同时或明确组合施加胁迫的资料才进入主目录的“复合胁迫”筛选。论文分别讨论两种胁迫或检测到另一种胁迫的表达信号，都只作检索线索。主目录新增资源经来源论文和入口核验，其中一部分来自补充文献和档案检索。
+
+```bash
+python3 discover_repositories.py crop-stress-search.json --limit 5 --candidate-csv docs/crop-stress-candidates.csv
+```
+
+[每组查询统计](validation/crop-stress-matrix.json)。数据库返回的候选需要复核处理设计、物种与论文关系，词汇和数据库索引也会影响覆盖范围。

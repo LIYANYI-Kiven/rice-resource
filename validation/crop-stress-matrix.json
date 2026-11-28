@@ -1,0 +1,1690 @@
+{
+  "date": "2026-11-28",
+  "limit_per_query": 5,
+  "queries": 240,
+  "errors": 0,
+  "returned_records": 550,
+  "candidate_groups": 398,
+  "counts": [
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "drought",
+      "total": 144,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "heat",
+      "total": 85,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "cold",
+      "total": 90,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "salinity",
+      "total": 112,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "flooding",
+      "total": 27,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "nutrient_deficiency",
+      "total": 11,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "disease_resistance",
+      "total": 46,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "heat_drought",
+      "total": 15,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "salinity_drought",
+      "total": 20,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "cold_low_oxygen",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "heat_salinity",
+      "total": 5,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "drought",
+      "total": 47,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "heat",
+      "total": 20,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "cold",
+      "total": 33,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "salinity",
+      "total": 20,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "flooding",
+      "total": 10,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "nutrient_deficiency",
+      "total": 7,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "disease_resistance",
+      "total": 10,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "insect_resistance",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "heat_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "salinity_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "drought",
+      "total": 45,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "heat",
+      "total": 28,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "cold",
+      "total": 36,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "salinity",
+      "total": 18,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "flooding",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "nutrient_deficiency",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "disease_resistance",
+      "total": 7,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "heat_drought",
+      "total": 12,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "salinity_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "heat_salinity",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "drought",
+      "total": 23,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "heat",
+      "total": 5,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "cold",
+      "total": 8,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "salinity",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "flooding",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "nutrient_deficiency",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "disease_resistance",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "heat_drought",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "salinity_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "cold_low_oxygen",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "drought",
+      "total": 16,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "heat",
+      "total": 22,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "cold",
+      "total": 20,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "salinity",
+      "total": 13,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "flooding",
+      "total": 5,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "nutrient_deficiency",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "disease_resistance",
+      "total": 7,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "heat_drought",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "salinity_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "cold_low_oxygen",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "heat",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "cold",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "salinity",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "flooding",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "nutrient_deficiency",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "disease_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "heat_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Setaria italica",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "drought",
+      "total": 28,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "heat",
+      "total": 13,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "cold",
+      "total": 10,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "salinity",
+      "total": 17,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "flooding",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "nutrient_deficiency",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "disease_resistance",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "heat_drought",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "salinity_drought",
+      "total": 5,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Glycine max",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "drought",
+      "total": 12,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "heat",
+      "total": 8,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "cold",
+      "total": 21,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "salinity",
+      "total": 10,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "flooding",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "nutrient_deficiency",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "disease_resistance",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "heat_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "salinity_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Solanum tuberosum",
+      "topic": "heat_salinity",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "drought",
+      "total": 6,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "heat",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "cold",
+      "total": 11,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "salinity",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "flooding",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "nutrient_deficiency",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "disease_resistance",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "heat_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "salinity_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Manihot esculenta",
+      "topic": "heat_salinity",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "heat",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "cold",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "flooding",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "nutrient_deficiency",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "disease_resistance",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "insect_resistance",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "heat_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "GEO",
+      "crop": "Ipomoea batatas",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "drought",
+      "total": 70,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "heat",
+      "total": 44,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "cold",
+      "total": 62,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "salinity",
+      "total": 81,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "flooding",
+      "total": 15,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "nutrient_deficiency",
+      "total": 12,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "disease_resistance",
+      "total": 10,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "heat_drought",
+      "total": 6,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "salinity_drought",
+      "total": 11,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "heat_salinity",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "drought",
+      "total": 28,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "heat",
+      "total": 23,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "cold",
+      "total": 60,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "salinity",
+      "total": 46,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "flooding",
+      "total": 7,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "nutrient_deficiency",
+      "total": 6,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "disease_resistance",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "insect_resistance",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "heat_drought",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "salinity_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "cold_low_oxygen",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "drought",
+      "total": 19,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "heat",
+      "total": 18,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "cold",
+      "total": 35,
+      "returned": 4
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "salinity",
+      "total": 34,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "flooding",
+      "total": 6,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "nutrient_deficiency",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "disease_resistance",
+      "total": 7,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "heat_drought",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "salinity_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "heat_salinity",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "drought",
+      "total": 6,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "heat",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "cold",
+      "total": 9,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "salinity",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "flooding",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "nutrient_deficiency",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "disease_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "heat_drought",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "drought",
+      "total": 25,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "heat",
+      "total": 11,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "cold",
+      "total": 22,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "salinity",
+      "total": 24,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "flooding",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "nutrient_deficiency",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "disease_resistance",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "heat_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "heat",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "cold",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "flooding",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "nutrient_deficiency",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "disease_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "heat_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Setaria italica",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "drought",
+      "total": 19,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "heat",
+      "total": 11,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "cold",
+      "total": 14,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "salinity",
+      "total": 18,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "flooding",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "nutrient_deficiency",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "disease_resistance",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "heat_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "salinity_drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Glycine max",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "drought",
+      "total": 9,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "heat",
+      "total": 16,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "cold",
+      "total": 25,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "salinity",
+      "total": 29,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "flooding",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "nutrient_deficiency",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "disease_resistance",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "insect_resistance",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "heat_drought",
+      "total": 3,
+      "returned": 3
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Solanum tuberosum",
+      "topic": "heat_salinity",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "drought",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "heat",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "cold",
+      "total": 8,
+      "returned": 5
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "salinity",
+      "total": 4,
+      "returned": 4
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "flooding",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "nutrient_deficiency",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "disease_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "insect_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "heat_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Manihot esculenta",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "heat",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "cold",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "salinity",
+      "total": 2,
+      "returned": 2
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "flooding",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "nutrient_deficiency",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "disease_resistance",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "insect_resistance",
+      "total": 1,
+      "returned": 1
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "heat_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "salinity_drought",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "cold_low_oxygen",
+      "total": 0,
+      "returned": 0
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Ipomoea batatas",
+      "topic": "heat_salinity",
+      "total": 0,
+      "returned": 0
+    }
+  ]
+}

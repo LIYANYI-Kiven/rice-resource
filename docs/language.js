@@ -21,6 +21,8 @@ const english = {
   "组学分析工具": "Omics analysis tools", "图像表型与多环境试验": "Imaging and multi-environment trials",
   riceCandidates: "Rice transcriptome candidate index ↓",
   "水稻耐淹与低氧": "Rice flooding and low oxygen",
+  "复合胁迫": "Combined stress", "大豆": "Soybean", "马铃薯": "Potato", "甘薯": "Sweet potato", "木薯": "Cassava", "谷子": "Foxtail millet",
+  stressCandidates: "Crop-by-stress candidate matrix ↓",
   "非生物胁迫": "Abiotic stress", "病虫害抗性": "Disease and pest resistance",
   "高产稳产与品质": "Yield, stability and quality", "表达与调控": "Expression and regulation",
   "种质、变异与泛基因组": "Germplasm, variation and pangenomes",

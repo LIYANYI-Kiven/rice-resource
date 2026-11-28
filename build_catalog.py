@@ -47,10 +47,13 @@ def main():
         row["ncbi"] = any(host.endswith(".ncbi.nlm.nih.gov") for host in domains)
         row["ebi"] = any(host.endswith(".ebi.ac.uk") for host in domains)
         row["published"] = dates.get(row["paper"], "")
-        if row["category"] == "水稻耐淹与低氧" or row["name"] in {"水稻抗旱转录组、蛋白质组与代谢组", "旱稻与水稻根系空间转录组"}:
+        if row["category"] in {"水稻耐淹与低氧", "复合胁迫"} or row["name"] in {"水稻抗旱转录组、蛋白质组与代谢组", "旱稻与水稻根系空间转录组"}:
             row["theme"] = "非生物胁迫"
         else:
             row["theme"] = row["category"]
+        if row["name"] in {"小麦复合胁迫多组学图谱", "高粱热旱复合胁迫表达", "大麦旗叶热旱复合胁迫转录组",
+                           "小麦籽粒干旱和高温小 RNA 多组学", "玉米叶片干旱与盐胁迫转录组"}:
+            row["theme"] = "复合胁迫"
         if row["name"] == "RSTA 分析代码":
             row.update(category="组学分析工具", omics="空间转录组；单核 RNA")
         if row["name"] in {"Seurat", "Scanpy"}:
