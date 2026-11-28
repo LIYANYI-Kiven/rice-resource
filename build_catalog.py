@@ -27,7 +27,13 @@ def main():
     additions = [row for row in additions if row["name"] != "水稻籽粒代谢与农艺性状关联数据"]
     dates = json.loads((ROOT / "publication_dates.json").read_text(encoding="utf-8"))
     rows = additions + [row for row in rows if row["name"] not in replaced]
+    with (ROOT / "english.psv").open(encoding="utf-8", newline="") as source:
+        translations = {name: (title, summary, access)
+                        for name, title, summary, access in list(csv.reader(source, delimiter="|"))[1:]}
+    assert set(translations) == {row["name"] for row in rows}
     for row in rows:
+        title, summary, access = translations[row["name"]]
+        row.update(name_en=title or row["name"], summary_en=summary, access_en=access)
         row["published"] = dates.get(row["paper"], "")
         if row["name"] in {"水稻抗旱转录组、蛋白质组与代谢组", "旱稻与水稻根系空间转录组"}:
             row["theme"] = "非生物胁迫"

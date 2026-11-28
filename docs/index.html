@@ -7,29 +7,30 @@
   <title>主粮作物育种资源目录</title>
   <link rel="stylesheet" href="style.css">
   <script src="catalog.js" defer></script>
+  <script src="language.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <div class="top"><span>主粮作物资源目录</span><a href="https://github.com/LIYANYI-Kiven/rice-resource">GitHub 仓库 ↗</a></div>
-      <h1>主粮作物育种资源</h1>
-      <p>水稻、玉米、小麦及其他主粮作物。围绕高产、稳产、优质与抗逆育种检索数据库、组学数据和分析工具。</p>
+      <div class="top"><span data-i18n="brand">主粮作物资源目录</span><div class="top-actions"><button id="language" type="button" lang="en">English</button><a data-i18n="github" href="https://github.com/LIYANYI-Kiven/rice-resource">GitHub 仓库 ↗</a></div></div>
+      <h1 data-i18n="heading">主粮作物育种资源</h1>
+      <p data-i18n="intro">水稻、玉米、小麦及其他主粮作物。围绕高产、稳产、优质与抗逆育种检索数据库、组学数据和分析工具。</p>
       <nav id="quick" aria-label="常用分类"></nav>
     </div>
   </header>
   <main class="wrap">
     <section class="controls" aria-label="资源筛选">
-      <label>检索资源<input id="query" type="search" placeholder="资源名、登录号、技术或用途"></label>
-      <label>研究类别<select id="category"><option value="">全部类别</option></select></label>
-      <label>作物<select id="scope"><option value="">全部作物</option></select></label>
-      <label>时间顺序<select id="order"><option value="desc">最新发表优先</option><option value="asc">最早发表优先</option></select></label>
-      <button id="clear" type="button">清除</button>
+      <label><span data-i18n="search">检索资源</span><input id="query" type="search" placeholder="资源名、登录号、技术或用途"></label>
+      <label><span data-i18n="categories">研究类别</span><select id="category"><option value="" data-i18n="allCategories">全部类别</option></select></label>
+      <label><span data-i18n="crop">作物</span><select id="scope"><option value="" data-i18n="allCrops">全部作物</option></select></label>
+      <label><span data-i18n="order">时间顺序</span><select id="order"><option value="desc" data-i18n="newest">最新发表优先</option><option value="asc" data-i18n="oldest">最早发表优先</option></select></label>
+      <button id="clear" type="button" data-i18n="clear">清除</button>
     </section>
-    <div class="results-bar"><h2 id="count" aria-live="polite">资源列表</h2><a href="catalog.csv" download>下载完整 CSV ↓</a></div>
+    <div class="results-bar"><h2 id="count" aria-live="polite">资源列表</h2><a href="catalog.csv" download data-i18n="csv">下载完整 CSV ↓</a></div>
     <section id="results" aria-label="资源结果"></section>
     <noscript><p>启用 JavaScript 可使用筛选。也可以直接下载 CSV。</p></noscript>
   </main>
-  <footer class="wrap">文件下载条件和许可见资源方页面。<a href="https://github.com/LIYANYI-Kiven/rice-resource/blob/main/pending.md">待复核入口 ↗</a></footer>
+  <footer class="wrap"><span data-i18n="terms">文件下载条件和许可见资源方页面。</span> <a data-i18n="pending" href="https://github.com/LIYANYI-Kiven/rice-resource/blob/main/pending.md">待复核入口 ↗</a></footer>
 </body>
 </html>

@@ -1,0 +1,88 @@
+Chinese name|English name|English summary|English access
+水稻器官单细胞多组学图谱|Rice organ single-cell multi-omics atlas|Compare cell-type expression and chromatin accessibility across rice organs.|GEO processed files and SRA raw reads.
+水稻根尖突变体单细胞数据|Rice root-tip mutant single-cell data|Compare Nipponbare and osltpl120 mutant root-tip cells.|GEO processed files, including RDS.
+水稻单细胞图谱配套整体转录组|Bulk RNA-seq companion to the rice single-cell atlas|Compare bulk and single-cell expression from the same atlas study.|GEO sample and file records.
+中花 11 全生命周期时空图谱|Zhonghua 11 spatiotemporal lifecycle atlas|Stereo-seq, single-nucleus RNA and a reference assembly across 10 organs and 61 stages.|STOmicsDB lists processed files, including H5AD.
+水稻根尖单细胞转录组|Rice root-tip single-cell transcriptomes|Examine root-tip cell types and developmental trajectories.|GEO series includes raw reads and a bulk RNA-seq subseries.
+多组织水稻染色质调控图谱|Multi-tissue rice regulome atlas|Compare open chromatin in three rice varieties and pair it with expression data.|BioProject links to raw SRA data.
+水稻组织蛋白质组与 m6A 图谱|Rice tissue proteome and m6A atlas|Combine tissue protein abundance, RNA expression and m6A to examine post-transcriptional regulation.|ProteomeXchange mass spectrometry files; see the paper for other layers.
+水稻抗旱转录组、蛋白质组与代谢组|Rice drought transcriptome, proteome and metabolome|Compare molecular and metabolic responses to drought across data layers.|Direct proteomics record; see the paper for other layers.
+Breedbase||Manage germplasm, pedigrees, phenotypes, genotypes and multi-environment trials.|Public software and documentation; individual deployments set their own permissions.
+BrAPI||Exchange breeding trials, germplasm and phenotypes between platforms.|Open specification; data availability varies by server.
+Squidpy||Analyze spatial neighborhoods, image features and gene expression from compatible datasets.|Open-source software; supply your own data.
+RhizoVision Explorer||Measure root length, diameter and branching in rice and other crops.|Open-source software; supply your own root images.
+旱稻与水稻根系空间转录组|Upland versus irrigated rice root spatial transcriptomes|Compare root spatial expression with Stereo-seq to study dryland adaptation.|STOmicsDB lists project samples and processed data.
+水稻根系菌根共生空间表达|Spatial expression of rice root mycorrhizal symbiosis|Examine targeted spatial expression across rice root tissues during symbiosis.|GEO provides spatial expression files.
+水稻根系菌根共生转录与翻译数据|Rice root mycorrhizal transcription and translation data|Compare total and ribosome-associated RNA alongside the spatial study.|GEO count matrices and raw data.
+小麦复合胁迫多组学图谱|Wheat combined-stress multi-omics atlas|Compare responses to heat, drought, salinity and their combinations.|BioProject sequencing data; see paper supplements for metabolite and physiological tables.
+qTeller||Compare expression across maize genomes, tissues and conditions.|Public code and documentation; MaizeGDB hosts a browser.
+Wheat Expression Browser||Explore wheat RNA-seq by gene and condition, including stress experiments.|Online browser powered by expVIP.
+春小麦赤霉病抗性历史育种试验|Historical spring wheat Fusarium head blight resistance trials|Use host resistance and agronomic traits from breeding panels for genomic prediction.|Dryad files and documentation.
+LWRR 小麦锈病抗性景观|LWRR wheat rust resistance landscape|Find wheat host resistance loci, genetic resources and breeding evidence.|Online database and download page.
+水稻褐飞虱抗性基因组预测数据|Rice brown planthopper resistance prediction data|Compare rice host resistance scores and prediction results across panels.|See the paper and its supplementary data.
+玉米 NAM 26 基因组|Maize NAM 26 reference genomes|Compare structural variation and gene presence or absence across maize assemblies.|Project index links assemblies and annotation.
+SorghumBase||Explore sorghum genomes, variation and trait information.|Online browser with data links.
+WheatQTLdb V2.0||Find wheat QTLs and associations for yield, quality and stress traits.|Online database; see the portal for export options.
+水稻籽粒代谢与品质性状数据|Rice grain metabolism and quality trait data|Connect grain metabolites with genotypes and agronomic traits.|Data tables in the paper’s Supplementary Information.
+RiceRNA||Explore rice transcriptome and RNA resources.|Online portal linked by the paper.
+PheGeMIL 小麦产量预测代码|PheGeMIL wheat yield prediction code|Use genotype, phenotype and environmental inputs to predict wheat yield.|Public code and documentation.
+PheGeMIL 小麦预测配套数据|PheGeMIL wheat yield companion data|Reproduce genomic and phenomic yield prediction models.|Dryad study files.
+多作物干旱表达重分析数据|Cross-crop drought expression reanalysis|Reuse drought RNA-seq matrices for rice, maize, wheat and other plants.|Dryad TPM matrices; paper supplements include sample metadata.
+CIMMYT 玉米草地贪夜蛾宿主抗性研究数据|CIMMYT maize host resistance to fall armyworm|Compare maize host resistance scores and genomic prediction outcomes.|See the paper appendix and data availability statement.
+RAP-DB||Explore Nipponbare IRGSP-1.0 gene models, literature annotations, variants and expression.|Online search and annotation or sequence downloads.
+Rice Genome Annotation Project（RGAP/MSU）|Rice Genome Annotation Project (RGAP/MSU)|Look up LOC_Os identifiers, annotations, expression and co-expression.|Online search and genome or annotation files.
+Oryzabase||Check rice gene names, traits, mutants and genetic resources.|Online search; material requests follow provider rules.
+funRiceGenes||Find published functional evidence by rice gene and trait.|Online search and links to data files.
+RiceVarMap v2||Explore variant, genotype and haplotype data for 4,726 rice accessions.|Online search and download; the cited article describes the original release.
+Rice SNP-Seek 数据集|Rice SNP-Seek datasets|Find genotype data for 3K, HDRA, RICE-RP and breeding panels.|IRRI lists panels and access options.
+RPAN||Explore gene presence and absence in the rice pangenome.|Online browser with data links.
+Rice Gene Index||Compare pangene identifiers and annotations across Asian cultivated rice genomes.|Online browser; download coverage varies.
+MBKbase for rice||Explore germplasm, genotypes, haplotypes and phenotypes for allele selection.|Online search; bulk availability varies.
+Rice Diversity 数据中心|Rice Diversity data center|Find mapping panels, traits and marker data from rice diversity studies.|Study-specific genotype, phenotype and supplementary files.
+RicePilaf||Integrate pangenome, expression, regulation and annotation evidence for GWAS or QTL regions.|Online tool; paper documents accompanying data and code.
+RiceFREND（RAP-DB 入口）|RiceFREND through RAP-DB|Find rice co-expression networks based on RiceXPro data.|Integrated networks on RAP-DB locus pages.
+TENOR in RAP-DB||Check rice expression responses across environments and treatments.|Online browse; see site for downloads.
+PlantTFDB||Search plant transcription factor families and rice gene lists.|Online classifications and species-specific data.
+GAPIT v4||Run GWAS and genomic prediction with crop genotype and phenotype data.|Public code; supply your own data.
+PLINK 1.9||Run genotype QC, linkage disequilibrium and variant filtering.|Software and documentation; supply your own data.
+rMVP||Run and visualize large-scale GWAS.|Public code; supply your own data.
+R/qtl2||Map QTLs in segregating and multiparent populations.|Public package and examples.
+BGLR||Compare Bayesian marker models for genomic prediction.|Public R package; supply your own data.
+Primer3||Design PCR primers for candidate loci or expression validation.|Public code; check genome specificity separately.
+DESeq2||Analyze differential expression in RNA-seq count matrices.|Public software, documentation and examples.
+WGCNA||Build co-expression modules and correlate them with traits.|Public R package; supply your own expression matrix.
+Seurat||Cluster and integrate single-cell or single-nucleus datasets.|Public software and examples; use suitable plant marker genes.
+MCScanX||Compare genome collinearity and gene duplication across rice accessions or relatives.|Public code; provide annotation and alignment data.
+RED 2.0||Explore mRNA, lncRNA and circRNA expression on a telomere-to-telomere rice reference.|Official expression, reference and metadata downloads.
+ROADv2||Compare rice RNA-seq expression across tissues and conditions.|Online browser and visualization.
+RiceNCexp||Explore noncoding RNA expression and co-expression in rice.|Expression matrices, FASTA and genomic locations.
+NCBI GEO||Find crop expression and functional genomics studies.|Public records; processed files vary by study.
+MetaboLights||Find crop metabolomics samples, spectra and annotations.|Public studies offer project-specific downloads.
+PRIDE||Find crop proteomics and protein modification data.|Public projects list files and accessions.
+BCFtools||Filter, normalize and merge crop VCF or BCF files.|Public software, code and documentation.
+SnpEff||Predict variant effects across genes and transcripts.|Public software; assemblies and annotations must match.
+Beagle 5||Phase and impute crop population genotypes.|Public software and documentation; supply appropriate genotypes and reference.
+TASSEL||Analyze marker association, linkage disequilibrium and genotype data.|Public software; supply your own data.
+GEMMA||Run mixed-model association tests that account for relatedness.|Public code; supply your own data.
+Scanpy||Process single-cell and single-nucleus expression matrices.|Public package and documentation.
+clusterProfiler||Run functional enrichment for candidate genes.|Public package; use compatible crop gene sets and backgrounds.
+PanOryza||Compare gene families across 16 Asian cultivated rice assemblies.|Zenodo pangene matrix and analysis files.
+RSTA 分析代码|RSTA analysis code|Reproduce processing and analysis for the rice spatiotemporal atlas.|Public code; data are listed separately.
+funRiceGenes 数据仓库|funRiceGenes data repository|Reuse rice gene, function, keyword and family tables in bulk.|Public repository; check file-specific terms.
+GrameneOryza||Explore Oryza assemblies, gene trees, annotations and variants.|Online browser; paper lists downloadable resources.
+IC4R-2.0||Explore RNA-seq-supported rice gene reannotation and splicing.|Official GFF and expression downloads; API documentation.
+GWAS Atlas（水稻）|GWAS Atlas (rice)|Find curated rice variant–trait associations.|Official compressed rice association table.
+CropGS-Hub||Explore crop genotypes, phenotypes and GWAS signals for prediction and cross design.|Platform access and online analysis conditions vary by service.
+OryzaGenome 2.1||Compare genetic variation in wild Oryza accessions.|Online genotype query; see site for downloads.
+CVRP||Reuse labelled panicle images for segmentation, counting and phenotyping.|Hugging Face dataset page; check license and file conditions.
+Q-TARO 历史档案|Q-TARO historical archive|Trace published rice QTL intervals, traits and markers.|Archive has a data file listing and field definitions.
+IRRI 精英稻多环境试验|IRRI elite rice multi-environment trials|Benchmark genomic prediction and genotype-by-environment models in rice.|Paper supplements include traits, markers and accession descriptions.
+20 个水稻品种参考表观组|Reference epigenomes of 20 rice varieties|Compare histone modifications and RNA polymerase II occupancy across tissues and varieties.|GEO ChIP-seq samples and raw-data records.
+小麦发育与胁迫表观调控图谱|Wheat epigenetic atlas of development and stress|Compare H3K9ac, H3K4me3 and H3K27me3 across tissues, stresses and subgenomes.|GEO sample and processed file records.
+水稻非 CG DNA 甲基化与染色质研究|Rice non-CG DNA methylation and chromatin|Study transcriptional regulation in conjunction with matched H3K27me3 data.|GEO bisulfite sequencing record.
+水稻 H3K27me3 与非 CG 甲基化研究|Rice H3K27me3 and non-CG methylation|Compare histone modification profiles alongside rice DNA methylation data.|GEO ChIP-seq record.
+水稻生命周期单碱基 m6A 图谱|Single-base rice lifecycle m6A atlas|Compare rice RNA m6A across developmental stages and tissues.|GEO lists identified m6A sites.
+水稻组织 m6A 与蛋白表达配套数据|Rice tissue m6A companion to protein expression data|Compare RNA m6A and protein abundance across tissues.|GEO sequence records; see the paper for matched mass spectrometry.
+玉米 B73 与 Mo17 的 RNA m6A|RNA m6A in maize B73 and Mo17|Compare RNA m6A, expression and translation across two maize inbreds.|GEO samples and raw-data records.
+玉米干旱响应磷酸化蛋白质组|Maize drought-responsive phosphoproteome|Study leaf proteins and phosphorylation sites under water stress.|ProteomeXchange mass spectrometry record.
+Plant PTM Viewer||Explore plant protein post-translational modification sites and evidence.|Provider download page.

@@ -1,0 +1,42 @@
+"use strict";
+
+const english = {
+  brand: "Staple Crop Resources", github: "GitHub repository ↗",
+  heading: "Staple Crop Breeding Resources",
+  intro: "Explore databases, omics datasets and tools for yield, stability, grain quality and resilience in rice, maize, wheat and other staple crops.",
+  search: "Search resources", categories: "Research category", crop: "Crop",
+  order: "Publication order", allCategories: "All categories", allCrops: "All crops",
+  newest: "Newest first", oldest: "Oldest first", clear: "Clear",
+  csv: "Download full CSV ↓", terms: "See each provider for download conditions and licensing.",
+  pending: "Links under review ↗", placeholder: "Name, accession, method or use",
+  all: "All resources", omics: "Omics data", modifications: "Modification data",
+  singleCell: "Single cell", platforms: "Breeding platforms",
+  dateUnknown: "Publication date unconfirmed", open: "Open resource ↗", paper: "Source paper ↗",
+  empty: "No matching resources. Clear filters or try a different search.",
+  quickLabel: "Quick filters", controlsLabel: "Resource filters", resultsLabel: "Resource results",
+  "水稻": "Rice", "玉米": "Maize", "小麦": "Wheat", "高粱": "Sorghum", "多作物": "Multiple crops",
+  "单细胞数据": "Single-cell data", "单细胞与空间组学": "Single-cell and spatial omics", "空间转录组": "Spatial transcriptomics", "转录组": "Transcriptomics",
+  "表观与调控": "Epigenetics and regulation", "蛋白质组": "Proteomics", "代谢组": "Metabolomics",
+  "多组学研究数据": "Multi-omics datasets", "育种平台与标准": "Breeding platforms and standards",
+  "组学分析工具": "Omics analysis tools", "图像表型与多环境试验": "Imaging and multi-environment trials",
+  "非生物胁迫": "Abiotic stress", "病虫害抗性": "Disease and pest resistance",
+  "高产稳产与品质": "Yield, stability and quality", "表达与调控": "Expression and regulation",
+  "种质、变异与泛基因组": "Germplasm, variation and pangenomes",
+  "参考基因组与基因功能": "Reference genomes and gene function",
+  "性状定位与标记": "Trait mapping and markers", "通路与功能分析": "Pathways and functional analysis",
+  "育种和机制分析工具": "Breeding and functional analysis tools",
+  "组学数据与通路仓储": "Omics and pathway repositories",
+  "DNA 甲基化": "DNA methylation", "组蛋白修饰": "Histone modifications",
+  "RNA 修饰": "RNA modifications", "蛋白质翻译后修饰": "Protein post-translational modifications",
+  "单细胞 RNA": "Single-cell RNA", "单细胞 ATAC": "Single-cell ATAC",
+  "单核 RNA": "Single-nucleus RNA", "基因组": "Genomics", "表型组": "Phenomics",
+  "翻译组": "Translatomics", "磷酸化": "Phosphorylation", "育种数据标准": "Breeding data standards",
+};
+
+const chinese = {
+  heading: "主粮作物育种资源", placeholder: "资源名、登录号、技术或用途",
+  all: "全部资源", omics: "多组学数据", modifications: "修饰数据", singleCell: "单细胞",
+  platforms: "育种平台", dateUnknown: "发表时间待核对", open: "打开资源 ↗", paper: "来源论文 ↗",
+  empty: "没有匹配资源。可清除筛选或更换关键词。",
+  quickLabel: "常用分类", controlsLabel: "资源筛选", resultsLabel: "资源结果",
+};

@@ -14,3 +14,12 @@
 高产稳产与品质	PheGeMIL 小麦预测配套数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC10246581/	https://datadryad.org/dataset/doi:10.5061/dryad.kprr4xh5p	Dryad 提供研究数据	用于复现和比较基因组与表型联合的产量预测模型。	10.5061/dryad.kprr4xh5p	基因组；表型组	小麦
 非生物胁迫	多作物干旱表达重分析数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC12854406/	https://datadryad.org/dataset/doi:10.5061/dryad.7sqv9s50g	Dryad 提供 TPM 矩阵；原文附件有样本元数据	整合小麦、玉米、水稻等作物的公开干旱表达试验，用于跨研究对照。	10.5061/dryad.7sqv9s50g	转录组	多作物
 病虫害抗性	CIMMYT 玉米草地贪夜蛾宿主抗性研究数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC8872412/	https://www.mdpi.com/2073-4425/13/2/251#app1-genes-13-00251	来源论文附录与数据可用性说明	用于比较玉米宿主抗性评分和基因组预测结果。		表型组；基因组	玉米
+组蛋白修饰	20 个水稻品种参考表观组	https://pmc.ncbi.nlm.nih.gov/articles/PMC7253419/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142462	GEO 列出 ChIP-seq 样本与原始数据	跨水稻品种和组织测定组蛋白修饰和 RNA 聚合酶 II 占据。	GSE142462	ChIP-seq；组蛋白修饰	水稻
+组蛋白修饰	小麦发育与胁迫表观调控图谱	https://europepmc.org/article/MED/33594406	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139019	GEO 提供样本与处理文件入口	比较不同组织及胁迫条件的 H3K9ac、H3K4me3 和 H3K27me3，辅助比较亚基因组调控。	GSE139019	ChIP-seq；组蛋白修饰	小麦
+DNA 甲基化	水稻非 CG DNA 甲基化与染色质研究	https://pmc.ncbi.nlm.nih.gov/articles/PMC5047116/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81436	GEO 提供亚硫酸氢盐测序记录	结合配套 H3K27me3 图谱研究水稻转录调控。	GSE81436	BS-seq；DNA 甲基化	水稻
+组蛋白修饰	水稻 H3K27me3 与非 CG 甲基化研究	https://pmc.ncbi.nlm.nih.gov/articles/PMC5047116/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71640	GEO 提供 ChIP-seq 数据入口	与水稻 DNA 甲基化数据配套的组蛋白修饰图谱。	GSE71640	ChIP-seq；组蛋白修饰	水稻
+RNA 修饰	水稻生命周期单碱基 m6A 图谱	https://pmc.ncbi.nlm.nih.gov/articles/PMC11161662/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243722	GEO 提供已鉴定的 m6A 位点数据	以单碱基分辨率比较日本晴不同发育阶段和组织的 RNA m6A。	GSE243722	RNA m6A	水稻
+RNA 修饰	水稻组织 m6A 与蛋白表达配套数据	https://www.nature.com/articles/s41477-024-01745-5	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229334	GEO 有测序记录；配套质谱见原文	比较不同组织的 RNA m6A 与蛋白丰度。	GSE229334	RNA m6A	水稻
+RNA 修饰	玉米 B73 与 Mo17 的 RNA m6A	https://pmc.ncbi.nlm.nih.gov/articles/PMC6945879/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124543	GEO 提供样本及原始数据入口	比较两个玉米自交系幼苗的 RNA m6A、表达和翻译状态。	GSE124543	RNA m6A；转录组	玉米
+蛋白质翻译后修饰	玉米干旱响应磷酸化蛋白质组	https://europepmc.org/article/MED/27643528	https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD003634	ProteomeXchange 提供质谱数据入口	水分胁迫下玉米叶片的蛋白质组和磷酸化位点变化。	PXD003634	磷酸化；蛋白质组	玉米
+蛋白质翻译后修饰	Plant PTM Viewer	https://europepmc.org/article/MED/31004550	https://www.psb.ugent.be/PlantPTMViewer/download.php	站点提供植物蛋白质修饰数据下载	查询植物蛋白质翻译后修饰与位点证据，适用于跨物种比较。		蛋白质翻译后修饰	多作物
