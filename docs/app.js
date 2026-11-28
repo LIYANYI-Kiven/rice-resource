@@ -44,6 +44,8 @@ const shortcuts = [
   ["all", ""],
   ["omics", "omics"],
   ["modifications", "modifications"],
+  ["NCBI", "ncbi"],
+  ["EMBL-EBI", "ebi"],
   ["非生物胁迫", "非生物胁迫"],
   ["病虫害抗性", "病虫害抗性"],
   ["高产稳产与品质", "高产稳产与品质"],
@@ -69,7 +71,7 @@ for (const [label, value] of shortcuts) {
   button.dataset.value = value;
   button.dataset.label = label;
   button.addEventListener("click", () => {
-    preset = presets[value] ? value : "";
+    preset = presets[value] || value === "ncbi" || value === "ebi" ? value : "";
     category.value = preset ? "" : value;
     render();
   });
@@ -78,7 +80,7 @@ for (const [label, value] of shortcuts) {
 
 function card(row) {
   const node = element("article", "");
-  const labels = [row.published || translate("dateUnknown"), translate(row.crop), translate(row.category), row.accession,
+  const labels = [row.published || translate("dateUnknown"), translate(row.crop), translate(row.category), [row.accession, row.related_accession].filter(Boolean).join(" / "),
     row.omics.split("；").map(translate).join(locale === "en" ? "; " : "；")].filter(Boolean);
   node.append(element("div", labels.join(" · "), "meta"));
   node.append(element("h3", locale === "en" ? row.name_en : row.name));
@@ -86,6 +88,7 @@ function card(row) {
   node.append(element("p", locale === "en" ? row.access_en : row.access, "access"));
   const links = element("div", "", "links");
   links.append(link(translate("open"), row.resource), link(translate("paper"), row.paper));
+  if (row.related_url) links.append(link(`${row.related_label} ↗`, row.related_url));
   node.append(links);
   return node;
 }
@@ -93,7 +96,8 @@ function card(row) {
 function render() {
   const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const matches = catalog.filter(row => {
-    if (preset && !presets[preset].has(row.category)) return false;
+    if (presets[preset] && !presets[preset].has(row.category)) return false;
+    if ((preset === "ncbi" || preset === "ebi") && !row[preset]) return false;
     if (category.value && ![row.category, row.theme].includes(category.value)) return false;
     if (scope.value && scope.value !== row.crop) return false;
     const text = [...Object.values(row), english[row.category], english[row.crop], ...row.omics.split("；").map(tech => english[tech])].join(" ").toLowerCase();
@@ -116,7 +120,7 @@ function render() {
 }
 
 query.addEventListener("input", () => {
-  if (query.value.trim()) preset = "";
+  if (query.value.trim() && preset !== "ncbi" && preset !== "ebi") preset = "";
   render();
 });
 scope.addEventListener("change", render);

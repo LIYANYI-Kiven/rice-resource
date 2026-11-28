@@ -40,3 +40,7 @@ RNA 修饰	玉米 B73 与 Mo17 的 RNA m6A	https://pmc.ncbi.nlm.nih.gov/articles
 单细胞数据	玉米根分生组织单细胞表达	https://pmc.ncbi.nlm.nih.gov/articles/PMC8719420/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173087	GEO 单细胞子系列及原始数据入口	分析玉米根分生组织细胞和皮层发育，用于与其他禾本科作物的根系图谱比较。	GSE173087	单细胞 RNA	玉米
 单细胞数据	发育中玉米雌穗单细胞表达图谱	https://pmc.ncbi.nlm.nih.gov/articles/PMC7904613/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA646989	首个 B73 雌穗单细胞重复的 BioProject；另两个重复见论文的数据表	查询玉米雌穗分生组织的细胞类型、表达和穗部性状候选基因。	PRJNA646989；PRJNA646996；PRJNA647001	单细胞 RNA	玉米
 单细胞数据	玉米雌雄穗分生组织和小花表达图谱	https://europepmc.org/article/MED/38877701	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247571	GEO 总系列链接时序和单细胞数据	结合雌穗、雄穗的时序表达与小花单细胞数据，比较花序发育和性别分化。	GSE247571	单细胞 RNA；转录组	玉米
+种质、变异与泛基因组	3K 水稻基因组原始测序	https://pmc.ncbi.nlm.nih.gov/articles/PMC4035669/	https://www.ebi.ac.uk/ena/browser/view/PRJEB6180	ENA 与 NCBI 可查看同一项目的原始测序记录	3,000 水稻基因组项目的原始重测序；与目录中的 SNP-Seek 处理数据分开记录。	PRJEB6180	基因组	水稻
+非生物胁迫	玉米田间干旱表达与可变剪接	https://pmc.ncbi.nlm.nih.gov/articles/PMC6589525/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71723	GEO 提供系列记录，BioProject 链接原始测序	田间干旱条件下多个玉米组织的发育与转录响应。	GSE71723	转录组	玉米
+非生物胁迫	玉米叶片渗透胁迫转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC10948690/	https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11331	BioStudies 提供试验设计和处理数据入口，并链接 ENA 原始测序	比较玉米叶片对水分胁迫的表达响应；论文还报告配套蛋白质组与激素。	E-MTAB-11331	转录组	玉米
+非生物胁迫	玉米叶片渗透胁迫蛋白质组	https://pmc.ncbi.nlm.nih.gov/articles/PMC10948690/	https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD037099	ProteomeXchange 提供质谱项目记录	与玉米叶片胁迫转录组配套的质谱数据，用于比较蛋白丰度变化。	PXD037099	蛋白质组	玉米

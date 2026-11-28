@@ -2,6 +2,7 @@
 import csv
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 GENERAL = {"GAPIT v4", "PLINK 1.9", "rMVP", "R/qtl2", "BGLR", "Primer3",
@@ -30,10 +31,21 @@ def main():
     with (ROOT / "english.psv").open(encoding="utf-8", newline="") as source:
         translations = {name: (title, summary, access)
                         for name, title, summary, access in list(csv.reader(source, delimiter="|"))[1:]}
-    assert set(translations) == {row["name"] for row in rows}
+    names = {row["name"] for row in rows}
+    assert set(translations) == names
+    with (ROOT / "repository_links.tsv").open(encoding="utf-8", newline="") as source:
+        links = {}
+        for name, label, url, accession in list(csv.reader(source, delimiter="\t"))[1:]:
+            assert name in names and name not in links
+            assert url.startswith("https://") and label and accession
+            links[name] = (label, url, accession)
     for row in rows:
         title, summary, access = translations[row["name"]]
         row.update(name_en=title or row["name"], summary_en=summary, access_en=access)
+        row["related_label"], row["related_url"], row["related_accession"] = links.get(row["name"], ("", "", ""))
+        domains = {urlsplit(row[key]).hostname or "" for key in ("resource", "related_url")}
+        row["ncbi"] = any(host.endswith(".ncbi.nlm.nih.gov") for host in domains)
+        row["ebi"] = any(host.endswith(".ebi.ac.uk") for host in domains)
         row["published"] = dates.get(row["paper"], "")
         if row["name"] in {"水稻抗旱转录组、蛋白质组与代谢组", "旱稻与水稻根系空间转录组"}:
             row["theme"] = "非生物胁迫"

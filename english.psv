@@ -103,3 +103,7 @@ CIMMYT 玉米多代产量预测数据|CIMMYT maize multi-generation yield predic
 玉米根分生组织单细胞表达|Maize root meristem single-cell expression|Compare root cell types and cortex development across grasses.|GEO single-cell subseries and raw-data links.
 发育中玉米雌穗单细胞表达图谱|Developing maize ear single-cell atlas|Explore ear meristem cell types, expression and candidate genes for ear traits.|BioProject for the first B73 ear replicate; the source paper lists the other two.
 玉米雌雄穗分生组织和小花表达图谱|Maize ear and tassel meristem and floret expression atlas|Combine developmental trajectories and single-cell expression to compare inflorescence development and sex differentiation.|GEO series links time-course and single-cell data.
+3K 水稻基因组原始测序|3K Rice Genomes raw sequencing|Raw resequencing from the 3,000 Rice Genomes Project; SNP-Seek processed resources have a separate entry.|ENA and NCBI expose sequencing records for the same project.
+玉米田间干旱表达与可变剪接|Maize field drought expression and alternative splicing|Compare developmental and transcriptional responses to drought across maize tissues in field trials.|GEO series; BioProject links to raw sequencing.
+玉米叶片渗透胁迫转录组|Maize leaf osmotic-stress transcriptomes|Compare maize leaf expression under water stress; the paper reports companion proteomics and hormone measurements.|BioStudies lists experimental details and processed data; ENA contains raw reads.
+玉米叶片渗透胁迫蛋白质组|Maize leaf osmotic-stress proteome|Compare protein abundance alongside the accompanying maize stress transcriptomes.|ProteomeXchange mass spectrometry record.

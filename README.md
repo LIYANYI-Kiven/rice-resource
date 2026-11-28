@@ -137,3 +137,10 @@
 ## 网页维护
 
 编辑 `resources.csv`、`omics.tsv` 或 `crops.tsv` 并同步更新 `english.psv` 后，先运行 `python3 dates.py` 刷新日期，再，运行 `python3 build_catalog.py`。脚本生成网页和下载表共用的数据文件。在仓库的 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/docs`。发布完成后，Pages 设置会显示公开访问地址。
+
+## NCBI 与 EMBL-EBI 交叉入口
+
+网页可以按 NCBI 或 EMBL-EBI 筛选。用 `repository_links.tsv` 记录经过源库交叉引用核对的第二入口及别名。源库筛选依据主入口和交叉入口的域名；同一条目可能同时显示在两个库的筛选结果中，目录总数只计一次。RNA 与质谱等独立数据层有不同登录号时，各自保留。当前映射是首批手工审核结果。
+
+- 3K 原始序列项目由 ENA 和 NCBI 共用项目号 PRJEB6180，ENA 文件报告同时列 ERP005654。[NCBI](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB6180) · [ENA](https://www.ebi.ac.uk/ena/browser/view/PRJEB6180)
+- 玉米渗透胁迫 RNA 项目的 BioStudies 元数据把 E-MTAB-11331 链到 ENA 研究 ERP134697，ENA 文件报告给出 BioProject PRJEB50145。配套质谱的独立登录号为 PXD037099。[BioStudies](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11331) · [ENA](https://www.ebi.ac.uk/ena/browser/view/PRJEB50145)
