@@ -150,3 +150,11 @@
 `python3 discover_repositories.py repository-candidates.json --limit 10` 对五种作物（水稻、玉米、小麦、高粱、大麦）分别查询干旱、热和盐胁迫，从 GEO 与 BioStudies 读取候选。2026-11-28 首轮 30 个查询返回 287 条结果。重复查询与 `E-GEOD` 镜像归一后为 183 个唯一候选登录号。这些是待筛查候选，包含可能不相关的命中。每组最多抓取前 10 个结果，原始数据库命中总数和实际获取数均见 [批次记录](validation/repository-search.json)。
 
 目录中已核对的新增数据有来源论文、独立登录号和双语说明。例如，高粱 `GSE48205` 和 BioStudies `E-GEOD-48205` 是同一表达数据；大麦 `E-MTAB-13599` 的 RNA-seq 与 `E-MTAB-13600` 的 ATAC-seq 是同论文的独立数据层，各保留一条记录。
+
+## 水稻转录组与耐淹专题
+
+[双语目录](https://liyanyi-kiven.github.io/rice-resource/) 的“水稻耐淹与低氧”筛选收录有原论文匹配的 16 条资源。条目说明覆盖整株淹没、渍水、缺氧萌发和复氧或退水恢复。胚芽鞘无氧数据、根区渍水数据和营养期完全淹没数据对应不同实验条件，按条目核对组织、处理与时间。
+
+[水稻转录组候选索引](https://liyanyi-kiven.github.io/rice-resource/rice-transcriptome-candidates.csv) 包含三类来源的搜索快照，并附 GEO 元数据中的 PMID 和论文链接。可以按 `flood_keyword_hit=yes` 筛查淹水或低氧线索。BioStudies 的 `E-GEOD-*` 与相应 GEO 记录共享分组键，ENA 测序运行则按 INSDC 项目登录号聚合。不同仓储里的项目和子系列可能部分重叠，仍需按样本与原论文确认。
+
+用 `python3 discover_rice_transcriptomes.py` 刷新索引。[来源覆盖记录](validation/rice-transcriptome-coverage.json) 列出实际查询及返回量。GEO 按物种和表达实验类型分页；BioStudies 按物种与表达关键词匹配；ENA 按水稻分类树和 TRANSCRIPTOMIC 库来源选取测序运行，因此候选也可能含小 RNA 等其他转录来源。标题或关键词命中只表示候选，可能含其他物种或由复用论文提及的记录。该快照覆盖列明的公开查询范围，独立归档、未公开项目、漏标和未匹配实验仍待补查。

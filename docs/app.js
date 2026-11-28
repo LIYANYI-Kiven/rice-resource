@@ -46,6 +46,7 @@ const shortcuts = [
   ["modifications", "modifications"],
   ["NCBI", "ncbi"],
   ["EMBL-EBI", "ebi"],
+  ["水稻耐淹与低氧", "水稻耐淹与低氧"],
   ["非生物胁迫", "非生物胁迫"],
   ["病虫害抗性", "病虫害抗性"],
   ["高产稳产与品质", "高产稳产与品质"],
@@ -56,7 +57,7 @@ const shortcuts = [
 ];
 const omicsDataCategories = new Set([
   "单细胞数据", "空间转录组", "转录组", "表观与调控",
-  "蛋白质组", "代谢组", "多组学研究数据",
+  "蛋白质组", "代谢组", "多组学研究数据", "水稻耐淹与低氧",
 ]);
 const modificationCategories = new Set(["DNA 甲基化", "组蛋白修饰", "RNA 修饰", "蛋白质翻译后修饰"]);
 const presets = {

@@ -1,0 +1,24 @@
+{
+  "GEO": {
+    "total": 1245,
+    "series": 1245,
+    "flood_query_total": 41
+  },
+  "BioStudies": {
+    "query_totals": {
+      "\"Oryza sativa\" AND \"RNA-seq\"": 251,
+      "\"Oryza sativa\" AND \"transcription profiling by array\"": 586,
+      "\"Oryza sativa\" AND (submergence OR waterlogging OR hypoxia OR anaerobic)": 14
+    },
+    "series": 665
+  },
+  "ENA": {
+    "query": "tax_tree(4530) AND library_source=\"TRANSCRIPTOMIC\"",
+    "runs": 49299,
+    "projects": 3185
+  },
+  "candidate_groups": 4658,
+  "index_rows": 5095,
+  "flood_flagged_rows": 72,
+  "rows_with_pubmed_ids": 826
+}

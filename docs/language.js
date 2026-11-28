@@ -19,6 +19,8 @@ const english = {
   "表观与调控": "Epigenetics and regulation", "蛋白质组": "Proteomics", "代谢组": "Metabolomics",
   "多组学研究数据": "Multi-omics datasets", "育种平台与标准": "Breeding platforms and standards",
   "组学分析工具": "Omics analysis tools", "图像表型与多环境试验": "Imaging and multi-environment trials",
+  riceCandidates: "Rice transcriptome candidate index ↓",
+  "水稻耐淹与低氧": "Rice flooding and low oxygen",
   "非生物胁迫": "Abiotic stress", "病虫害抗性": "Disease and pest resistance",
   "高产稳产与品质": "Yield, stability and quality", "表达与调控": "Expression and regulation",
   "种质、变异与泛基因组": "Germplasm, variation and pangenomes",

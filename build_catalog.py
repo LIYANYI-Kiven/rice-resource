@@ -47,7 +47,7 @@ def main():
         row["ncbi"] = any(host.endswith(".ncbi.nlm.nih.gov") for host in domains)
         row["ebi"] = any(host.endswith(".ebi.ac.uk") for host in domains)
         row["published"] = dates.get(row["paper"], "")
-        if row["name"] in {"水稻抗旱转录组、蛋白质组与代谢组", "旱稻与水稻根系空间转录组"}:
+        if row["category"] == "水稻耐淹与低氧" or row["name"] in {"水稻抗旱转录组、蛋白质组与代谢组", "旱稻与水稻根系空间转录组"}:
             row["theme"] = "非生物胁迫"
         else:
             row["theme"] = row["category"]
