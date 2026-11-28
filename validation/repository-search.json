@@ -1,0 +1,218 @@
+{
+  "date": "2026-11-28",
+  "limit_per_query": 10,
+  "returned_records": 287,
+  "distinct_accessions_after_geo_alias_normalization": 183,
+  "queries": [
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "drought",
+      "total": 144,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "heat",
+      "total": 71,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Oryza sativa",
+      "topic": "salt",
+      "total": 128,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "drought",
+      "total": 40,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "heat",
+      "total": 17,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Zea mays",
+      "topic": "salt",
+      "total": 30,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "drought",
+      "total": 44,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "heat",
+      "total": 26,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Triticum aestivum",
+      "topic": "salt",
+      "total": 16,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "drought",
+      "total": 23,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "heat",
+      "total": 5,
+      "returned": 5
+    },
+    {
+      "source": "GEO",
+      "crop": "Sorghum bicolor",
+      "topic": "salt",
+      "total": 6,
+      "returned": 6
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "drought",
+      "total": 15,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "heat",
+      "total": 20,
+      "returned": 10
+    },
+    {
+      "source": "GEO",
+      "crop": "Hordeum vulgare",
+      "topic": "salt",
+      "total": 14,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "drought",
+      "total": 1001,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "heat",
+      "total": 1038,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Oryza sativa",
+      "topic": "salt",
+      "total": 1033,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "drought",
+      "total": 795,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "heat",
+      "total": 1030,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Zea mays",
+      "topic": "salt",
+      "total": 1032,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "drought",
+      "total": 617,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "heat",
+      "total": 1031,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Triticum aestivum",
+      "topic": "salt",
+      "total": 1033,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "drought",
+      "total": 475,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "heat",
+      "total": 1024,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Sorghum bicolor",
+      "topic": "salt",
+      "total": 1021,
+      "returned": 10
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "drought",
+      "total": 554,
+      "returned": 9
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "heat",
+      "total": 1029,
+      "returned": 9
+    },
+    {
+      "source": "BioStudies",
+      "crop": "Hordeum vulgare",
+      "topic": "salt",
+      "total": 1027,
+      "returned": 8
+    }
+  ]
+}

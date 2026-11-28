@@ -144,3 +144,9 @@
 
 - 3K 原始序列项目由 ENA 和 NCBI 共用项目号 PRJEB6180，ENA 文件报告同时列 ERP005654。[NCBI](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB6180) · [ENA](https://www.ebi.ac.uk/ena/browser/view/PRJEB6180)
 - 玉米渗透胁迫 RNA 项目的 BioStudies 元数据把 E-MTAB-11331 链到 ENA 研究 ERP134697，ENA 文件报告给出 BioProject PRJEB50145。配套质谱的独立登录号为 PXD037099。[BioStudies](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11331) · [ENA](https://www.ebi.ac.uk/ena/browser/view/PRJEB50145)
+
+### 批量数据库发现
+
+`python3 discover_repositories.py repository-candidates.json --limit 10` 对五种作物（水稻、玉米、小麦、高粱、大麦）分别查询干旱、热和盐胁迫，从 GEO 与 BioStudies 读取候选。2026-11-28 首轮 30 个查询返回 287 条结果。重复查询与 `E-GEOD` 镜像归一后为 183 个唯一候选登录号。这些是待筛查候选，包含可能不相关的命中。每组最多抓取前 10 个结果，原始数据库命中总数和实际获取数均见 [批次记录](validation/repository-search.json)。
+
+目录中已核对的新增数据有来源论文、独立登录号和双语说明。例如，高粱 `GSE48205` 和 BioStudies `E-GEOD-48205` 是同一表达数据；大麦 `E-MTAB-13599` 的 RNA-seq 与 `E-MTAB-13600` 的 ATAC-seq 是同论文的独立数据层，各保留一条记录。

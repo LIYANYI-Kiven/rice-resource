@@ -14,7 +14,7 @@ const english = {
   dateUnknown: "Publication date unconfirmed", open: "Open resource ↗", paper: "Source paper ↗",
   empty: "No matching resources. Clear filters or try a different search.",
   quickLabel: "Quick filters", controlsLabel: "Resource filters", resultsLabel: "Resource results",
-  "水稻": "Rice", "玉米": "Maize", "小麦": "Wheat", "高粱": "Sorghum", "多作物": "Multiple crops",
+  "水稻": "Rice", "玉米": "Maize", "小麦": "Wheat", "高粱": "Sorghum", "大麦": "Barley", "多作物": "Multiple crops",
   "单细胞数据": "Single-cell data", "单细胞与空间组学": "Single-cell and spatial omics", "空间转录组": "Spatial transcriptomics", "转录组": "Transcriptomics",
   "表观与调控": "Epigenetics and regulation", "蛋白质组": "Proteomics", "代谢组": "Metabolomics",
   "多组学研究数据": "Multi-omics datasets", "育种平台与标准": "Breeding platforms and standards",
