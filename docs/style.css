@@ -12,7 +12,7 @@ button,input,select{font:inherit}
 button{cursor:pointer}
 nav button{border:1px solid #9db7a5;background:#204e3e;color:#fff;padding:6px 12px;border-radius:6px}
 nav button[aria-pressed=true]{background:#dce9bc;color:#19372c}
-.controls{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:14px;align-items:end;padding:26px 0 16px}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:14px;align-items:end;padding:26px 0 16px}
 label{display:grid;gap:4px;font-size:.87rem;font-weight:650}
 input,select,#clear{min-width:0;width:100%;border:1px solid #aabbb0;border-radius:6px;padding:8px 10px;color:var(--ink);background:#fff}
 #clear{min-width:62px}

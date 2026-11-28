@@ -8,7 +8,10 @@ const catalog = [
     "summary": "跨器官图谱，用于比较细胞类型的表达与染色质状态。",
     "accession": "GSE232863",
     "omics": "单细胞 RNA；单细胞 ATAC",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-07-09",
+    "theme": "单细胞数据"
   },
   {
     "category": "单细胞数据",
@@ -19,7 +22,10 @@ const catalog = [
     "summary": "比较日本晴与 osltpl120 突变体根尖中的细胞转录变化。",
     "accession": "GSE273875",
     "omics": "单细胞 RNA",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-07-09",
+    "theme": "单细胞数据"
   },
   {
     "category": "转录组",
@@ -30,7 +36,10 @@ const catalog = [
     "summary": "与水稻单细胞图谱配套的整体 RNA-seq 记录，适合跨尺度比对。",
     "accession": "GSE245410",
     "omics": "转录组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-07-09",
+    "theme": "转录组"
   },
   {
     "category": "空间转录组",
@@ -41,7 +50,10 @@ const catalog = [
     "summary": "覆盖中花 11 从种子到种子的 10 类器官和 61 个阶段，整合 Stereo-seq、单核 RNA 和参考组装。",
     "accession": "STDS0000421",
     "omics": "空间转录组；单核 RNA；基因组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-10-06",
+    "theme": "空间转录组"
   },
   {
     "category": "单细胞数据",
@@ -52,7 +64,10 @@ const catalog = [
     "summary": "根尖细胞类型及发育轨迹研究，含配套整体 RNA-seq 子系列。",
     "accession": "GSE146035",
     "omics": "单细胞 RNA；转录组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2021-05-17",
+    "theme": "单细胞数据"
   },
   {
     "category": "表观与调控",
@@ -63,7 +78,10 @@ const catalog = [
     "summary": "跨三个栽培品种比较开放染色质，联合配对表达数据推断候选顺式调控区域。",
     "accession": "SRP425619",
     "omics": "ATAC-seq；转录组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2024-08-03",
+    "theme": "表观与调控"
   },
   {
     "category": "蛋白质组",
@@ -74,7 +92,10 @@ const catalog = [
     "summary": "结合组织蛋白表达、RNA 和 m6A 数据研究转录后调控。",
     "accession": "PXD041188",
     "omics": "蛋白质组；转录组；m6A",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2024",
+    "theme": "蛋白质组"
   },
   {
     "category": "多组学研究数据",
@@ -85,18 +106,10 @@ const catalog = [
     "summary": "结合多层分子数据研究干旱响应与代谢差异。",
     "accession": "PXD042392",
     "omics": "转录组；蛋白质组；代谢组",
-    "scope": "水稻专用"
-  },
-  {
-    "category": "代谢组",
-    "name": "水稻籽粒代谢与农艺性状关联数据",
-    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5059443/",
-    "resource": "https://www.nature.com/articles/ncomms12767#Sec31",
-    "access": "按原文 Supplementary Information 获取数据表",
-    "summary": "对 502 份水稻材料的籽粒代谢与农艺性状进行关联分析。",
-    "accession": "",
-    "omics": "代谢组；基因组；表型组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2023-08",
+    "theme": "非生物胁迫"
   },
   {
     "category": "育种平台与标准",
@@ -107,7 +120,10 @@ const catalog = [
     "summary": "管理种质、系谱、表型、基因分型及多环境育种试验。",
     "accession": "",
     "omics": "表型组；基因组",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2022-07-01",
+    "theme": "育种平台与标准"
   },
   {
     "category": "育种平台与标准",
@@ -118,7 +134,10 @@ const catalog = [
     "summary": "植物育种数据交换 API，支持跨平台关联试验、种质和表型。",
     "accession": "",
     "omics": "育种数据标准",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2025-01-01",
+    "theme": "育种平台与标准"
   },
   {
     "category": "组学分析工具",
@@ -129,7 +148,10 @@ const catalog = [
     "summary": "处理空间邻域图、图像特征与空间基因表达，可用于格式兼容的水稻数据。",
     "accession": "",
     "omics": "空间转录组",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2022-01-31",
+    "theme": "组学分析工具"
   },
   {
     "category": "图像表型与多环境试验",
@@ -140,7 +162,10 @@ const catalog = [
     "summary": "量化根长度、直径和分枝等根系性状，适用于水稻与其他作物。",
     "accession": "",
     "omics": "表型组",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2021-09-13",
+    "theme": "图像表型与多环境试验"
   },
   {
     "category": "空间转录组",
@@ -151,7 +176,10 @@ const catalog = [
     "summary": "通过 Stereo-seq 比较旱稻和灌溉稻的根系空间表达，辅助研究旱地适应。",
     "accession": "STT0000026",
     "omics": "空间转录组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-04-06",
+    "theme": "非生物胁迫"
   },
   {
     "category": "空间转录组",
@@ -162,7 +190,10 @@ const catalog = [
     "summary": "靶向空间表达图谱，观察共生过程中不同根组织的表达。",
     "accession": "GSE316219",
     "omics": "空间转录组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-06-01",
+    "theme": "空间转录组"
   },
   {
     "category": "转录组",
@@ -173,7 +204,220 @@ const catalog = [
     "summary": "与空间图谱配套的总 RNA 和核糖体相关 RNA 数据。",
     "accession": "GSE308140",
     "omics": "转录组；翻译组",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-06-01",
+    "theme": "转录组"
+  },
+  {
+    "category": "非生物胁迫",
+    "name": "小麦复合胁迫多组学图谱",
+    "paper": "https://europepmc.org/article/MED/37248640",
+    "resource": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA758708",
+    "access": "BioProject 列出测序项目；代谢和生理表见论文附件",
+    "summary": "对照热、旱、盐及其组合下的生理、代谢和表达变化。",
+    "accession": "PRJNA758708",
+    "omics": "转录组；代谢组",
+    "crop": "小麦",
+    "scope": "作物专用",
+    "published": "2023-06-28",
+    "theme": "非生物胁迫"
+  },
+  {
+    "category": "表达与调控",
+    "name": "qTeller",
+    "paper": "https://europepmc.org/article/MED/34406385",
+    "resource": "https://github.com/Maize-Genetics-and-Genomics-Database/qTeller",
+    "access": "公开软件与使用文档；MaizeGDB 提供托管浏览",
+    "summary": "比较不同玉米基因组、组织和条件中的表达。",
+    "accession": "",
+    "omics": "转录组",
+    "crop": "玉米",
+    "scope": "作物专用",
+    "published": "2021-12-01",
+    "theme": "表达与调控"
+  },
+  {
+    "category": "表达与调控",
+    "name": "Wheat Expression Browser",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4822136/",
+    "resource": "https://www.wheat-expression.com/",
+    "access": "浏览器；按基因和条件检索",
+    "summary": "以 expVIP 统一浏览不同研究的小麦 RNA-seq，包括胁迫项目。",
+    "accession": "",
+    "omics": "转录组",
+    "crop": "小麦",
+    "scope": "作物专用",
+    "published": "2016-04-06",
+    "theme": "表达与调控"
+  },
+  {
+    "category": "病虫害抗性",
+    "name": "春小麦赤霉病抗性历史育种试验",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11800066/",
+    "resource": "https://datadryad.org/dataset/doi:10.5061/dryad.fj6q5743r",
+    "access": "Dryad 提供数据文件与说明",
+    "summary": "历史和现代育种群体的小麦抗性与农艺性状，可用于基因组预测。",
+    "accession": "10.5061/dryad.fj6q5743r",
+    "omics": "表型组；基因组",
+    "crop": "小麦",
+    "scope": "作物专用",
+    "published": "2025-03-01",
+    "theme": "病虫害抗性"
+  },
+  {
+    "category": "病虫害抗性",
+    "name": "LWRR 小麦锈病抗性景观",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11996731/",
+    "resource": "https://wheat.dftianyi.com/?page=Download",
+    "access": "网站提供宿主抗性育种数据与下载入口",
+    "summary": "检索小麦宿主抗性遗传资源、位点和育种证据。",
+    "accession": "",
+    "omics": "表型组；基因组",
+    "crop": "小麦",
+    "scope": "作物专用",
+    "published": "2025-04-14",
+    "theme": "病虫害抗性"
+  },
+  {
+    "category": "病虫害抗性",
+    "name": "水稻褐飞虱抗性基因组预测数据",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10991774/",
+    "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10991774/",
+    "access": "原文补充材料及数据可用性声明",
+    "summary": "比较多个水稻群体的宿主抗性评分和遗传预测表现。",
+    "accession": "",
+    "omics": "表型组；基因组",
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2024-03-21",
+    "theme": "病虫害抗性"
+  },
+  {
+    "category": "种质、变异与泛基因组",
+    "name": "玉米 NAM 26 基因组",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8733867/",
+    "resource": "https://nam-genomes.github.io/",
+    "access": "项目索引列组装和注释入口",
+    "summary": "26 套玉米高质量基因组，用于结构变异、基因存在缺失和比较基因组。",
+    "accession": "",
+    "omics": "基因组",
+    "crop": "玉米",
+    "scope": "作物专用",
+    "published": "2021-08-01",
+    "theme": "种质、变异与泛基因组"
+  },
+  {
+    "category": "种质、变异与泛基因组",
+    "name": "SorghumBase",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13050192/",
+    "resource": "https://www.sorghumbase.org/",
+    "access": "在线浏览，站内可查相关数据入口",
+    "summary": "高粱基因组、群体遗传变异和性状数据库，面向育种与比较研究。",
+    "accession": "",
+    "omics": "基因组；表型组",
+    "crop": "高粱",
+    "scope": "作物专用",
+    "published": "2026-04-01",
+    "theme": "种质、变异与泛基因组"
+  },
+  {
+    "category": "种质、变异与泛基因组",
+    "name": "WheatQTLdb V2.0",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10182688/",
+    "resource": "https://wheatqtldb.net/",
+    "access": "数据库入口；批量数据范围以平台为准",
+    "summary": "定位小麦产量、品质与胁迫相关的 QTL 和关联信号。",
+    "accession": "",
+    "omics": "基因组；表型组",
+    "crop": "小麦",
+    "scope": "作物专用",
+    "published": "2023-05-12",
+    "theme": "种质、变异与泛基因组"
+  },
+  {
+    "category": "高产稳产与品质",
+    "name": "水稻籽粒代谢与品质性状数据",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5059443/",
+    "resource": "https://www.nature.com/articles/ncomms12767#Sec31",
+    "access": "按论文 Supplementary Information 获取补充数据表",
+    "summary": "适用于把谷粒代谢性状与产量和品质相关基因型做联合分析。",
+    "accession": "",
+    "omics": "代谢组；基因组；表型组",
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2016-10-04",
+    "theme": "高产稳产与品质"
+  },
+  {
+    "category": "表达与调控",
+    "name": "RiceRNA",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12495763/",
+    "resource": "https://plantrnadb.com/ricerna/",
+    "access": "论文所列项目入口",
+    "summary": "水稻转录组与 RNA 资源，用于补充基因表达查询。",
+    "accession": "",
+    "omics": "转录组",
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-10-03",
+    "theme": "表达与调控"
+  },
+  {
+    "category": "高产稳产与品质",
+    "name": "PheGeMIL 小麦产量预测代码",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10246581/",
+    "resource": "https://github.com/BorgwardtLab/PheGeMIL",
+    "access": "开源代码和使用说明",
+    "summary": "把基因型、表型和环境信息用于小麦产量预测。",
+    "accession": "",
+    "omics": "基因组；表型组",
+    "crop": "小麦",
+    "scope": "作物专用",
+    "published": "2023-06-01",
+    "theme": "高产稳产与品质"
+  },
+  {
+    "category": "高产稳产与品质",
+    "name": "PheGeMIL 小麦预测配套数据",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10246581/",
+    "resource": "https://datadryad.org/dataset/doi:10.5061/dryad.kprr4xh5p",
+    "access": "Dryad 提供研究数据",
+    "summary": "用于复现和比较基因组与表型联合的产量预测模型。",
+    "accession": "10.5061/dryad.kprr4xh5p",
+    "omics": "基因组；表型组",
+    "crop": "小麦",
+    "scope": "作物专用",
+    "published": "2023-06-01",
+    "theme": "高产稳产与品质"
+  },
+  {
+    "category": "非生物胁迫",
+    "name": "多作物干旱表达重分析数据",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12854406/",
+    "resource": "https://datadryad.org/dataset/doi:10.5061/dryad.7sqv9s50g",
+    "access": "Dryad 提供 TPM 矩阵；原文附件有样本元数据",
+    "summary": "整合小麦、玉米、水稻等作物的公开干旱表达试验，用于跨研究对照。",
+    "accession": "10.5061/dryad.7sqv9s50g",
+    "omics": "转录组",
+    "crop": "多作物",
+    "scope": "作物专用",
+    "published": "2026-01-01",
+    "theme": "非生物胁迫"
+  },
+  {
+    "category": "病虫害抗性",
+    "name": "CIMMYT 玉米草地贪夜蛾宿主抗性研究数据",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872412/",
+    "resource": "https://www.mdpi.com/2073-4425/13/2/251#app1-genes-13-00251",
+    "access": "来源论文附录与数据可用性说明",
+    "summary": "用于比较玉米宿主抗性评分和基因组预测结果。",
+    "accession": "",
+    "omics": "表型组；基因组",
+    "crop": "玉米",
+    "scope": "作物专用",
+    "published": "2022-01-28",
+    "theme": "病虫害抗性"
   },
   {
     "category": "参考基因组与基因功能",
@@ -184,7 +428,10 @@ const catalog = [
     "summary": "以日本晴 IRGSP-1.0 为基准，整合基因模型、文献功能、变异、表达和共表达证据。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-05-27",
+    "theme": "参考基因组与基因功能"
   },
   {
     "category": "参考基因组与基因功能",
@@ -195,7 +442,10 @@ const catalog = [
     "summary": "查询 LOC_Os 位点、基因注释、表达与共表达模块。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-01-01",
+    "theme": "参考基因组与基因功能"
   },
   {
     "category": "参考基因组与基因功能",
@@ -206,7 +456,10 @@ const catalog = [
     "summary": "查询基因名、性状、突变体和遗传资源，适合核对历史命名。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2006-01-01",
+    "theme": "参考基因组与基因功能"
   },
   {
     "category": "参考基因组与基因功能",
@@ -217,7 +470,10 @@ const catalog = [
     "summary": "按基因和性状查找已发表的水稻基因功能证据。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2022-04-19",
+    "theme": "参考基因组与基因功能"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -228,7 +484,10 @@ const catalog = [
     "summary": "查询 4,726 份种质的变异、基因型、单倍型与性状关联。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2014-10-01",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -239,7 +498,10 @@ const catalog = [
     "summary": "查找 3K、HDRA、联合参考群体及部分育种材料的基因型资源。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2016-11-29",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -250,7 +512,10 @@ const catalog = [
     "summary": "基于 3K 水稻构建泛基因组，查询基因存在缺失和群体差异。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2018-01-01",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -261,7 +526,10 @@ const catalog = [
     "summary": "比较亚洲栽培稻不同基因组之间的泛基因组基因编号和注释。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2023",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -272,7 +540,10 @@ const catalog = [
     "summary": "整合种质、基因型、单倍型和表型，用于候选等位基因筛选。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2020-01-01",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -283,7 +554,10 @@ const catalog = [
     "summary": "整合水稻多样性研究的关联作图群体及标记资源。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2011-09-13",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "性状定位与标记",
@@ -294,7 +568,10 @@ const catalog = [
     "summary": "对 GWAS/QTL 区间整合泛基因组、共表达、表观和功能注释，排序候选基因。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2024-01-01",
+    "theme": "性状定位与标记"
   },
   {
     "category": "表达与调控",
@@ -305,7 +582,10 @@ const catalog = [
     "summary": "基于 RiceXPro 寻找共表达模块及与候选基因相关的基因。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2012-11-24",
+    "theme": "表达与调控"
   },
   {
     "category": "表达与调控",
@@ -316,7 +596,10 @@ const catalog = [
     "summary": "查看水稻环境与处理条件下的 RNA-seq 表达变化。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-05-27",
+    "theme": "表达与调控"
   },
   {
     "category": "通路与功能分析",
@@ -327,7 +610,10 @@ const catalog = [
     "summary": "查询水稻转录因子家族、基因列表及调控分析入口。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2016-10-24",
+    "theme": "通路与功能分析"
   },
   {
     "category": "育种和机制分析工具",
@@ -338,7 +624,10 @@ const catalog = [
     "summary": "水稻 GWAS 和基因组预测，可将 GWAS 结果纳入预测模型。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2026-05-01",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -349,7 +638,10 @@ const catalog = [
     "summary": "基因型质控、群体结构辅助分析、LD 和变异筛选。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2015-02-25",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -360,7 +652,10 @@ const catalog = [
     "summary": "大规模水稻群体 GWAS 与关联信号可视化。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2021-03-02",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -371,7 +666,10 @@ const catalog = [
     "summary": "对分离群体及多亲本群体进行 QTL 扫描。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2018-12-27",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -382,7 +680,10 @@ const catalog = [
     "summary": "以贝叶斯模型进行基因组预测并比较标记效应假设。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2014-07-09",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -393,7 +694,10 @@ const catalog = [
     "summary": "为水稻候选位点或表达验证设计 PCR 引物，需另查基因组特异性。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2012-06-22",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -404,7 +708,10 @@ const catalog = [
     "summary": "对水稻 RNA-seq 计数进行差异表达分析，以定位候选机制。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2014-01-01",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -415,7 +722,10 @@ const catalog = [
     "summary": "构建共表达模块并与表型关联，提出候选调控基因。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2008-12-29",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "组学分析工具",
@@ -426,7 +736,10 @@ const catalog = [
     "summary": "对水稻单细胞或单核数据聚类、整合及比较，细胞类型需结合植物标记解释。",
     "accession": "",
     "omics": "单细胞 RNA",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2021-05-31",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -437,7 +750,10 @@ const catalog = [
     "summary": "比较水稻品种或野生近缘种基因组共线性及复制事件。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2012-01-04",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "表达与调控",
@@ -448,7 +764,10 @@ const catalog = [
     "summary": "基于端粒到端粒参考基因组整合多条件下的 mRNA、lncRNA、circRNA 表达，并提供分析入口。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-10-27",
+    "theme": "表达与调控"
   },
   {
     "category": "表达与调控",
@@ -459,7 +778,10 @@ const catalog = [
     "summary": "从 RNA-seq 数据比较水稻组织和处理条件的表达，辅助功能注释。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2024-12-26",
+    "theme": "表达与调控"
   },
   {
     "category": "表达与调控",
@@ -470,7 +792,10 @@ const catalog = [
     "summary": "联查水稻非编码 RNA、编码基因及其共表达，筛选调控关联。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2022-10-01",
+    "theme": "表达与调控"
   },
   {
     "category": "组学数据与通路仓储",
@@ -481,7 +806,10 @@ const catalog = [
     "summary": "搜索水稻组织、发育和胁迫的转录组及功能基因组实验。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2011-11-16",
+    "theme": "组学数据与通路仓储"
   },
   {
     "category": "组学数据与通路仓储",
@@ -492,7 +820,10 @@ const catalog = [
     "summary": "复用水稻代谢组样本、质谱文件和代谢物注释。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2012-10-29",
+    "theme": "组学数据与通路仓储"
   },
   {
     "category": "组学数据与通路仓储",
@@ -503,7 +834,10 @@ const catalog = [
     "summary": "查找水稻蛋白质组和蛋白修饰数据。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2022-01-01",
+    "theme": "组学数据与通路仓储"
   },
   {
     "category": "育种和机制分析工具",
@@ -514,7 +848,10 @@ const catalog = [
     "summary": "对水稻变异做分样本过滤、标准化及合并。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2021-02-01",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -525,7 +862,10 @@ const catalog = [
     "summary": "预测水稻 SNP 和 InDel 对基因及转录本的影响。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2012-04-01",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -536,7 +876,10 @@ const catalog = [
     "summary": "对水稻群体基因型进行定相和填补。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2018-08-09",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -547,7 +890,10 @@ const catalog = [
     "summary": "对水稻群体做标记关联、连锁不平衡和基因型分析。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2007-06-22",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -558,7 +904,10 @@ const catalog = [
     "summary": "利用线性混合模型开展 GWAS 并控制亲缘关系。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2012-06-17",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "组学分析工具",
@@ -569,7 +918,10 @@ const catalog = [
     "summary": "处理水稻单细胞和单核表达矩阵并进行聚类和标记分析。",
     "accession": "",
     "omics": "单细胞 RNA",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2018-02-06",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "育种和机制分析工具",
@@ -580,7 +932,10 @@ const catalog = [
     "summary": "对候选基因做功能富集，注意物种和 ID 对应关系。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2021-07-01",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -591,7 +946,10 @@ const catalog = [
     "summary": "基于 16 套高质量组装建立亚洲栽培稻跨品种的基因对照表。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-01-05",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "组学分析工具",
@@ -602,7 +960,10 @@ const catalog = [
     "summary": "访问图谱的配套处理和建模代码，可用于复现水稻时空表达分析。",
     "accession": "",
     "omics": "空间转录组；单核 RNA",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2026-10-06",
+    "theme": "单细胞与空间组学"
   },
   {
     "category": "参考基因组与基因功能",
@@ -613,7 +974,10 @@ const catalog = [
     "summary": "适用于批量关联水稻基因、功能描述、关键词和家族。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2022-04-19",
+    "theme": "参考基因组与基因功能"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -624,7 +988,10 @@ const catalog = [
     "summary": "比较水稻及近缘种基因组、基因树和参考基因组上的群体变异。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-04-01",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "参考基因组与基因功能",
@@ -635,7 +1002,10 @@ const catalog = [
     "summary": "利用 RNA-seq 更新水稻基因模型，并提供表达及剪接数据。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2020-04-01",
+    "theme": "参考基因组与基因功能"
   },
   {
     "category": "性状定位与标记",
@@ -646,7 +1016,10 @@ const catalog = [
     "summary": "把已发表的水稻变异–性状关系转成可下载的候选位点查找表。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2023-01-01",
+    "theme": "性状定位与标记"
   },
   {
     "category": "育种和机制分析工具",
@@ -657,7 +1030,10 @@ const catalog = [
     "summary": "整合包括水稻在内的作物基因型、表型和关联信号，提供基因组预测与杂交组合设计。",
     "accession": "",
     "omics": "",
-    "scope": "跨作物与通用"
+    "crop": "多作物",
+    "scope": "跨作物与通用",
+    "published": "2024-01-01",
+    "theme": "育种和机制分析工具"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -668,7 +1044,10 @@ const catalog = [
     "summary": "查询野生稻种质的多态性，用于从野生近缘资源中寻找候选等位基因。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2021",
+    "theme": "种质、变异与泛基因组"
   },
   {
     "category": "图像表型与多环境试验",
@@ -679,7 +1058,10 @@ const catalog = [
     "summary": "水稻穗图像及标注，用于穗分割、品种识别、计数与表型提取。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2025-03-01",
+    "theme": "图像表型与多环境试验"
   },
   {
     "category": "性状定位与标记",
@@ -690,7 +1072,10 @@ const catalog = [
     "summary": "追溯已发表水稻 QTL 的性状、区间和标记，适用于历史研究的复查。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2010",
+    "theme": "性状定位与标记"
   },
   {
     "category": "图像表型与多环境试验",
@@ -701,6 +1086,9 @@ const catalog = [
     "summary": "用于对水稻基因组预测及基因型与环境互作模型进行对照评估。",
     "accession": "",
     "omics": "",
-    "scope": "水稻专用"
+    "crop": "水稻",
+    "scope": "作物专用",
+    "published": "2023-02-08",
+    "theme": "图像表型与多环境试验"
   }
 ];

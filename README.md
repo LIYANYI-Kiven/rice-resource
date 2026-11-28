@@ -1,6 +1,6 @@
-# 水稻分子育种与机制解析资源
+# 主粮作物育种资源
 
-[网页源文件](docs/index.html) · [当前网页完整 CSV](docs/catalog.csv)
+[打开资源网站](https://liyanyi-kiven.github.io/rice-resource/) · [完整 CSV](docs/catalog.csv) · [LitSense 发现记录](litsense.md)
 
 当前收录 **49 条**。每条包含论文与独立的资源入口、访问条件和用途。覆盖水稻及可直接用于水稻数据的通用工具。以资源为记录单位，同行论文可以对应数据库、数据集或配套软件等多个入口。[下载 CSV](resources.csv)
 
@@ -136,4 +136,4 @@
 
 ## 网页维护
 
-编辑 `resources.csv` 和 `omics.tsv` 后，运行 `python3 build_catalog.py`。脚本生成网页和下载表共用的数据文件。在仓库的 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/docs`。发布完成后，Pages 设置会显示公开访问地址。
+编辑 `resources.csv`、`omics.tsv` 或 `crops.tsv` 后，先运行 `python3 dates.py` 刷新日期，再，运行 `python3 build_catalog.py`。脚本生成网页和下载表共用的数据文件。在仓库的 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/docs`。发布完成后，Pages 设置会显示公开访问地址。

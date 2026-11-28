@@ -10,19 +10,29 @@ GENERAL = {"GAPIT v4", "PLINK 1.9", "rMVP", "R/qtl2", "BGLR", "Primer3",
            "PRIDE", "PlantTFDB", "CropGS-Hub", "GWAS Atlas（水稻）", "Breedbase",
            "BrAPI", "Squidpy", "RhizoVision Explorer"}
 
-def entry(category, name, paper, resource, access, summary, accession="", omics=""):
+def entry(category, name, paper, resource, access, summary, accession="", omics="", crop=""):
     return dict(category=category, name=name, paper=paper, resource=resource,
                 access=access, summary=summary, accession=accession, omics=omics,
-                scope="跨作物与通用" if name in GENERAL else "水稻专用")
+                crop=crop or ("多作物" if name in GENERAL else "水稻"),
+                scope="跨作物与通用" if name in GENERAL else "作物专用")
 
 def main():
     with (ROOT / "resources.csv").open(encoding="utf-8-sig", newline="") as source:
         rows = [entry(*row) for row in list(csv.reader(source))[1:]]
     with (ROOT / "omics.tsv").open(encoding="utf-8", newline="") as source:
         additions = [entry(*row) for row in list(csv.reader(source, delimiter="\t"))[1:]]
-    replaced = {"Rice Spatio Temporal Atlas（RSTA）"}
+    with (ROOT / "crops.tsv").open(encoding="utf-8", newline="") as source:
+        additions.extend(entry(*row) for row in list(csv.reader(source, delimiter="\t"))[1:])
+    replaced = {"Rice Spatio Temporal Atlas（RSTA）", "水稻籽粒代谢与农艺性状关联数据"}
+    additions = [row for row in additions if row["name"] != "水稻籽粒代谢与农艺性状关联数据"]
+    dates = json.loads((ROOT / "publication_dates.json").read_text(encoding="utf-8"))
     rows = additions + [row for row in rows if row["name"] not in replaced]
     for row in rows:
+        row["published"] = dates.get(row["paper"], "")
+        if row["name"] in {"水稻抗旱转录组、蛋白质组与代谢组", "旱稻与水稻根系空间转录组"}:
+            row["theme"] = "非生物胁迫"
+        else:
+            row["theme"] = row["category"]
         if row["name"] == "RSTA 分析代码":
             row.update(category="组学分析工具", omics="空间转录组；单核 RNA")
         if row["name"] in {"Seurat", "Scanpy"}:

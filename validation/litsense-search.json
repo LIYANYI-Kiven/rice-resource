@@ -1,0 +1,82 @@
+[
+  {
+    "query": "rice Oryza drought salinity heat cold flooding abiotic stress crop RNA seq data available download repository",
+    "returned": 100,
+    "linked_passages": 5
+  },
+  {
+    "query": "rice Oryza crop host disease resistance insect resistance phenotyping QTL genetic markers datasets breeding available",
+    "returned": 100,
+    "linked_passages": 1
+  },
+  {
+    "query": "rice Oryza crop genotype phenotype yield stability grain quality multi environment trial genomic prediction public data",
+    "returned": 100,
+    "linked_passages": 0
+  },
+  {
+    "query": "rice Oryza crop single cell spatial transcriptomics proteomics metabolomics multi-omics data accession GEO available",
+    "returned": 100,
+    "linked_passages": 4
+  },
+  {
+    "query": "maize Zea mays drought salinity heat cold flooding abiotic stress crop RNA seq data available download repository",
+    "returned": 100,
+    "linked_passages": 4
+  },
+  {
+    "query": "maize Zea mays crop host disease resistance insect resistance phenotyping QTL genetic markers datasets breeding available",
+    "returned": 100,
+    "linked_passages": 0
+  },
+  {
+    "query": "maize Zea mays crop genotype phenotype yield stability grain quality multi environment trial genomic prediction public data",
+    "returned": 100,
+    "linked_passages": 1
+  },
+  {
+    "query": "maize Zea mays crop single cell spatial transcriptomics proteomics metabolomics multi-omics data accession GEO available",
+    "returned": 100,
+    "linked_passages": 6
+  },
+  {
+    "query": "wheat Triticum drought salinity heat cold flooding abiotic stress crop RNA seq data available download repository",
+    "returned": 100,
+    "linked_passages": 5
+  },
+  {
+    "query": "wheat Triticum crop host disease resistance insect resistance phenotyping QTL genetic markers datasets breeding available",
+    "returned": 100,
+    "linked_passages": 1
+  },
+  {
+    "query": "wheat Triticum crop genotype phenotype yield stability grain quality multi environment trial genomic prediction public data",
+    "returned": 100,
+    "linked_passages": 2
+  },
+  {
+    "query": "wheat Triticum crop single cell spatial transcriptomics proteomics metabolomics multi-omics data accession GEO available",
+    "returned": 100,
+    "linked_passages": 4
+  },
+  {
+    "query": "barley sorghum millet drought salinity heat cold flooding abiotic stress crop RNA seq data available download repository",
+    "returned": 100,
+    "linked_passages": 6
+  },
+  {
+    "query": "barley sorghum millet crop host disease resistance insect resistance phenotyping QTL genetic markers datasets breeding available",
+    "returned": 100,
+    "linked_passages": 2
+  },
+  {
+    "query": "barley sorghum millet crop genotype phenotype yield stability grain quality multi environment trial genomic prediction public data",
+    "returned": 100,
+    "linked_passages": 1
+  },
+  {
+    "query": "barley sorghum millet crop single cell spatial transcriptomics proteomics metabolomics multi-omics data accession GEO available",
+    "returned": 100,
+    "linked_passages": 5
+  }
+]

@@ -1,0 +1,16 @@
+板块	资源	论文	入口	可用性	概括	登录号	组学	作物
+非生物胁迫	小麦复合胁迫多组学图谱	https://europepmc.org/article/MED/37248640	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA758708	BioProject 列出测序项目；代谢和生理表见论文附件	对照热、旱、盐及其组合下的生理、代谢和表达变化。	PRJNA758708	转录组；代谢组	小麦
+表达与调控	qTeller	https://europepmc.org/article/MED/34406385	https://github.com/Maize-Genetics-and-Genomics-Database/qTeller	公开软件与使用文档；MaizeGDB 提供托管浏览	比较不同玉米基因组、组织和条件中的表达。		转录组	玉米
+表达与调控	Wheat Expression Browser	https://pmc.ncbi.nlm.nih.gov/articles/PMC4822136/	https://www.wheat-expression.com/	浏览器；按基因和条件检索	以 expVIP 统一浏览不同研究的小麦 RNA-seq，包括胁迫项目。		转录组	小麦
+病虫害抗性	春小麦赤霉病抗性历史育种试验	https://pmc.ncbi.nlm.nih.gov/articles/PMC11800066/	https://datadryad.org/dataset/doi:10.5061/dryad.fj6q5743r	Dryad 提供数据文件与说明	历史和现代育种群体的小麦抗性与农艺性状，可用于基因组预测。	10.5061/dryad.fj6q5743r	表型组；基因组	小麦
+病虫害抗性	LWRR 小麦锈病抗性景观	https://pmc.ncbi.nlm.nih.gov/articles/PMC11996731/	https://wheat.dftianyi.com/?page=Download	网站提供宿主抗性育种数据与下载入口	检索小麦宿主抗性遗传资源、位点和育种证据。		表型组；基因组	小麦
+病虫害抗性	水稻褐飞虱抗性基因组预测数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC10991774/	https://pmc.ncbi.nlm.nih.gov/articles/PMC10991774/	原文补充材料及数据可用性声明	比较多个水稻群体的宿主抗性评分和遗传预测表现。		表型组；基因组	水稻
+种质、变异与泛基因组	玉米 NAM 26 基因组	https://pmc.ncbi.nlm.nih.gov/articles/PMC8733867/	https://nam-genomes.github.io/	项目索引列组装和注释入口	26 套玉米高质量基因组，用于结构变异、基因存在缺失和比较基因组。		基因组	玉米
+种质、变异与泛基因组	SorghumBase	https://pmc.ncbi.nlm.nih.gov/articles/PMC13050192/	https://www.sorghumbase.org/	在线浏览，站内可查相关数据入口	高粱基因组、群体遗传变异和性状数据库，面向育种与比较研究。		基因组；表型组	高粱
+种质、变异与泛基因组	WheatQTLdb V2.0	https://pmc.ncbi.nlm.nih.gov/articles/PMC10182688/	https://wheatqtldb.net/	数据库入口；批量数据范围以平台为准	定位小麦产量、品质与胁迫相关的 QTL 和关联信号。		基因组；表型组	小麦
+高产稳产与品质	水稻籽粒代谢与品质性状数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC5059443/	https://www.nature.com/articles/ncomms12767#Sec31	按论文 Supplementary Information 获取补充数据表	适用于把谷粒代谢性状与产量和品质相关基因型做联合分析。		代谢组；基因组；表型组	水稻
+表达与调控	RiceRNA	https://pmc.ncbi.nlm.nih.gov/articles/PMC12495763/	https://plantrnadb.com/ricerna/	论文所列项目入口	水稻转录组与 RNA 资源，用于补充基因表达查询。		转录组	水稻
+高产稳产与品质	PheGeMIL 小麦产量预测代码	https://pmc.ncbi.nlm.nih.gov/articles/PMC10246581/	https://github.com/BorgwardtLab/PheGeMIL	开源代码和使用说明	把基因型、表型和环境信息用于小麦产量预测。		基因组；表型组	小麦
+高产稳产与品质	PheGeMIL 小麦预测配套数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC10246581/	https://datadryad.org/dataset/doi:10.5061/dryad.kprr4xh5p	Dryad 提供研究数据	用于复现和比较基因组与表型联合的产量预测模型。	10.5061/dryad.kprr4xh5p	基因组；表型组	小麦
+非生物胁迫	多作物干旱表达重分析数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC12854406/	https://datadryad.org/dataset/doi:10.5061/dryad.7sqv9s50g	Dryad 提供 TPM 矩阵；原文附件有样本元数据	整合小麦、玉米、水稻等作物的公开干旱表达试验，用于跨研究对照。	10.5061/dryad.7sqv9s50g	转录组	多作物
+病虫害抗性	CIMMYT 玉米草地贪夜蛾宿主抗性研究数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC8872412/	https://www.mdpi.com/2073-4425/13/2/251#app1-genes-13-00251	来源论文附录与数据可用性说明	用于比较玉米宿主抗性评分和基因组预测结果。		表型组；基因组	玉米
