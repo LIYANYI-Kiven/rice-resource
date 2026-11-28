@@ -1,0 +1,96 @@
+# 水稻分子育种与机制解析资源
+
+首批收录 **41 条**。每条包含论文与独立的资源入口、访问条件和用途。覆盖水稻及可直接用于水稻数据的通用工具。以资源为记录单位，同行论文可以对应数据库、数据集或配套软件等多个入口。[下载 CSV](resources.csv)
+
+## 参考项目
+
+- IRRI 的 IRIC 目录用于发现水稻专用数据库和种质数据。[Rice Databases](https://iric.irri.org/resources/rice-databases) · [IRIC Resources](https://iric.irri.org/resources)
+- CSIC 等团队的植物育种资源教程和 PuckerLab 的工具项目提供按分析步骤组织的参考结构。[植物育种资源教程](https://github.com/eead-csic-compbio/bioinformatics) · [FunctionalAnnotation](https://github.com/PuckerLab/FunctionalAnnotation)
+- PyRice 展示一个基因跨多个水稻数据库联查的实现，适合作为基因 ID 和注释来源核对的参考。[PyRice](https://github.com/SouthGreenPlatform/PyRice)
+
+## 链接检查
+
+2026-11-28 从执行环境对论文链接和资源入口发起 GET 并跟随重定向。主表两侧均收到 HTTP 200。对于出版社限制的页面，优先改用同一论文的公开存档或文献记录。论文入口可能是全文或摘要记录。网页可达、文件可下载、软件可运行和需要登录分别记录；本次未对全部文件逐一下载，也未逐一运行软件。[待复核链接](pending.md)
+
+联合分析时请先核对参考组装与注释版本，例如 IRGSP-1.0、MSU7 基因编号或新版组装。QTL/GWAS 关联、共表达和调控预测用于筛选候选，结合原论文查证其遗传和实验支持。
+
+## 参考基因组与基因功能
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| RAP-DB | 在线检索；站内提供注释与序列下载 | 以日本晴 IRGSP-1.0 为基准，整合基因模型、文献功能、变异、表达和共表达证据。 | [资源](https://rapdb.dna.naro.go.jp/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396045/) |
+| Rice Genome Annotation Project（RGAP/MSU） | 在线查询；提供基因组及注释文件 | 查询 LOC_Os 位点、基因注释、表达与共表达模块。 | [资源](https://rice.uga.edu/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701632/) |
+| Oryzabase | 在线检索；种质和突变体材料按站点规则申请 | 查询基因名、性状、突变体和遗传资源，适合核对历史命名。 | [资源](https://shigen.nig.ac.jp/rice/oryzabase/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC1347487/) |
+| funRiceGenes | 在线检索；站点链接数据仓库 | 按基因和性状查找已发表的水稻基因功能证据。 | [资源](https://funricegenes.github.io/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9018921/) |
+| funRiceGenes 数据仓库 | 公开仓库包含基因和关键字表；使用前核对具体文件许可 | 适用于批量关联水稻基因、功能描述、关键词和家族。 | [资源](https://github.com/funRiceGenes/funRiceGenes.github.io) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9018921/) |
+
+## 种质、变异与泛基因组
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| RiceVarMap v2 | 官网提供 SNP/InDel 在线查询与下载；此处论文为初版 | 查询 4,726 份种质的变异、基因型、单倍型与性状关联。 | [资源](https://ricevarmap.ncpgr.cn/v2/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4384008/) |
+| Rice SNP-Seek 数据集 | IRRI 数据入口列出可用群体与获取方式 | 查找 3K、HDRA、联合参考群体及部分育种材料的基因型资源。 | [资源](https://iric.irri.org/resources/snp-seek-datasets) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5210592/) |
+| RPAN | 浏览器；站内提供数据入口 | 基于 3K 水稻构建泛基因组，查询基因存在缺失和群体差异。 | [资源](https://cgm.sjtu.edu.cn/3kricedb/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753280/) |
+| Rice Gene Index | 站内浏览；下载范围以站点为准 | 比较亚洲栽培稻不同基因组之间的泛基因组基因编号和注释。 | [资源](https://riceome.hzau.edu.cn/) · [论文](https://cgspace.cgiar.org/items/2fd356ea-5873-4f23-9217-77405946d1fe) |
+| MBKbase for rice | 在线查询；批量下载范围待核对 | 整合种质、基因型、单倍型和表型，用于候选等位基因筛选。 | [资源](https://www.mbkbase.org/rice) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7145604/) |
+| Rice Diversity 数据中心 | 按研究提供基因型、表型及补充数据下载 | 整合水稻多样性研究的关联作图群体及标记资源。 | [资源](https://ricediversity.org/data/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3195253/) |
+| PanOryza | Zenodo 提供 pangene 矩阵和分析输入输出 | 基于 16 套高质量组装建立亚洲栽培稻跨品种的基因对照表。 | [资源](https://zenodo.org/records/14772953) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12758395/) |
+
+## 性状定位与标记
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| RicePilaf | 网页分析入口；论文说明数据与代码获取方式 | 对 GWAS/QTL 区间整合泛基因组、共表达、表观和功能注释，排序候选基因。 | [资源](https://ricepilaf.bioinfodlsu.com/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11148593/) |
+
+## 表达与调控
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| RiceFREND（RAP-DB 入口） | RAP-DB 位点页展示整合的共表达网络 | 基于 RiceXPro 寻找共表达模块及与候选基因相关的基因。 | [资源](https://rapdb.dna.naro.go.jp/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3531108/) |
+| TENOR in RAP-DB | 在线查询整合数据；下载范围以站点为准 | 查看水稻环境与处理条件下的 RNA-seq 表达变化。 | [资源](https://rapdb.dna.naro.go.jp/TENOR_in_RAP-DB.html) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396045/) |
+| RED 2.0 | 官方提供表达矩阵、参考基因组和元数据 | 基于端粒到端粒参考基因组整合多条件下的 mRNA、lncRNA、circRNA 表达，并提供分析入口。 | [资源](https://ngdc.cncb.ac.cn/red/download) · [论文](https://europepmc.org/article/MED/42935250) |
+| ROADv2 | 网页检索与可视化；批量范围以官网为准 | 从 RNA-seq 数据比较水稻组织和处理条件的表达，辅助功能注释。 | [资源](https://roadv2.khu.ac.kr/rice/expression/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11671470/) |
+| RiceNCexp | 官方提供表达矩阵、FASTA 和位置信息 | 联查水稻非编码 RNA、编码基因及其共表达，筛选调控关联。 | [资源](https://cbi.njau.edu.cn/RiceNCexp/download.php) · [论文](https://europepmc.org/article/MED/35762882) |
+
+## 单细胞与空间组学
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| Rice Spatio Temporal Atlas（RSTA） | 官方处理数据页提供 H5AD 等文件入口 | 中花 11 从种子到种子的生命周期空间转录组和单核 RNA 图谱。 | [资源](https://db.cngb.org/stomics/datasets/STDS0000421/data) · [论文](https://europepmc.org/article/MED/42838048) |
+| RSTA 分析代码 | 公开代码；配套数据见 RSTA 数据条目 | 访问图谱的配套处理和建模代码，可用于复现水稻时空表达分析。 | [资源](https://github.com/RiceSpatioTemporalAtlas/RSTA) · [论文](https://europepmc.org/article/MED/42838048) |
+
+## 通路与功能分析
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| PlantTFDB | 在线分类和下载入口；数据范围以物种页面为准 | 查询水稻转录因子家族、基因列表及调控分析入口。 | [资源](https://planttfdb.gao-lab.org/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5210657/) |
+
+## 育种和机制分析工具
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| GAPIT v4 | 公开代码；需输入本项目基因型和表型 | 水稻 GWAS 和基因组预测，可将 GWAS 结果纳入预测模型。 | [资源](https://github.com/jiabowang/GAPIT) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13183175/) |
+| PLINK 1.9 | 工具下载和文档；使用自备数据 | 基因型质控、群体结构辅助分析、LD 和变异筛选。 | [资源](https://www.cog-genomics.org/plink/1.9/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4342193/) |
+| rMVP | 公开代码；使用自备数据 | 大规模水稻群体 GWAS 与关联信号可视化。 | [资源](https://github.com/xiaolei-lab/rMVP) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9040015/) |
+| R/qtl2 | 公开软件与示例；使用自备数据 | 对分离群体及多亲本群体进行 QTL 扫描。 | [资源](https://kbroman.org/qtl2/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6366910/) |
+| BGLR | 公开软件；使用自备数据 | 以贝叶斯模型进行基因组预测并比较标记效应假设。 | [资源](https://cran.r-project.org/package=BGLR) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4196607/) |
+| Primer3 | 公开代码；使用自备模板序列 | 为水稻候选位点或表达验证设计 PCR 引物，需另查基因组特异性。 | [资源](https://github.com/primer3-org/primer3) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3424584/) |
+| DESeq2 | 公开软件、文档和示例；使用自备计数矩阵 | 对水稻 RNA-seq 计数进行差异表达分析，以定位候选机制。 | [资源](https://bioconductor.org/packages/DESeq2/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4302049/) |
+| WGCNA | 公开软件；使用自备表达矩阵 | 构建共表达模块并与表型关联，提出候选调控基因。 | [资源](https://cran.r-project.org/package=WGCNA) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2631488/) |
+| Seurat | 公开软件、文档和示例；使用自备数据 | 对水稻单细胞或单核数据聚类、整合及比较，细胞类型需结合植物标记解释。 | [资源](https://satijalab.org/seurat/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8238499/) |
+| MCScanX | 公开代码；使用自备注释和比对结果 | 比较水稻品种或野生近缘种基因组共线性及复制事件。 | [资源](https://github.com/wyp1125/MCScanX) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3326336/) |
+| BCFtools | 工具、代码和文档公开；使用自备 VCF/BCF | 对水稻变异做分样本过滤、标准化及合并。 | [资源](https://samtools.github.io/bcftools/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7931819/) |
+| SnpEff | 公开软件；参考序列及注释版本须匹配 | 预测水稻 SNP 和 InDel 对基因及转录本的影响。 | [资源](https://pcingola.github.io/SnpEff/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3679285/) |
+| Beagle 5 | 软件与文档公开；输入自备基因型和相容参考组 | 对水稻群体基因型进行定相和填补。 | [资源](https://faculty.washington.edu/browning/beagle/beagle.html) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6128308/) |
+| TASSEL | 软件入口公开；使用自备数据 | 对水稻群体做标记关联、连锁不平衡和基因型分析。 | [资源](https://www.maizegenetics.net/tassel) · [论文](https://europepmc.org/article/MED/17586829) |
+| GEMMA | 公开代码；使用自备数据 | 利用线性混合模型开展 GWAS 并控制亲缘关系。 | [资源](https://github.com/genetics-statistics/GEMMA) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3386377/) |
+| Scanpy | 公开软件和文档；使用自备 H5AD 或矩阵 | 处理水稻单细胞和单核表达矩阵并进行聚类和标记分析。 | [资源](https://scanpy.readthedocs.io/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5802054/) |
+| clusterProfiler | 公开软件；可输入水稻自定义基因集和背景 | 对候选基因做功能富集，注意物种和 ID 对应关系。 | [资源](https://bioconductor.org/packages/clusterProfiler/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8454663/) |
+
+## 组学数据与通路仓储
+
+| 资源 | 数据或工具可用性 | 主要内容 | 入口 |
+| --- | --- | --- | --- |
+| NCBI GEO | 公开记录可检索并按项目下载；不同研究提供的处理数据不同 | 搜索水稻组织、发育和胁迫的转录组及功能基因组实验。 | [资源](https://www.ncbi.nlm.nih.gov/geo/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3245032/) |
+| MetaboLights | 公开研究可下载；按项目检查数据与注释 | 复用水稻代谢组样本、质谱文件和代谢物注释。 | [资源](https://www.ebi.ac.uk/metabolights/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3531110/) |
+| PRIDE | 公开数据集展示文件和访问号 | 查找水稻蛋白质组和蛋白修饰数据。 | [资源](https://www.ebi.ac.uk/pride/) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728295/) |
