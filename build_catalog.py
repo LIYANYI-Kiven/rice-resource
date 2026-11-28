@@ -8,7 +8,7 @@ GENERAL = {"GAPIT v4", "PLINK 1.9", "rMVP", "R/qtl2", "BGLR", "Primer3",
            "DESeq2", "WGCNA", "Seurat", "MCScanX", "BCFtools", "SnpEff", "Beagle 5",
            "TASSEL", "GEMMA", "Scanpy", "clusterProfiler", "NCBI GEO", "MetaboLights",
            "PRIDE", "PlantTFDB", "CropGS-Hub", "GWAS Atlas（水稻）", "Breedbase",
-           "BrAPI", "Squidpy", "RhizoVision Explorer"}
+           "BrAPI", "Squidpy", "RhizoVision Explorer", "scPlant", "scPlantDB 植物细胞图谱数据库"}
 
 def entry(category, name, paper, resource, access, summary, accession="", omics="", crop=""):
     return dict(category=category, name=name, paper=paper, resource=resource,

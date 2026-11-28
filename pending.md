@@ -22,7 +22,7 @@
 | 候选 | 待核对事项 | 入口 |
 | --- | --- | --- |
 | RiceLncPedia | 论文正常，项目入口三轮均返回 HTTP 503 | [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8384608/) · [项目](https://3dgenome.hzau.edu.cn/RiceLncPedia) |
-| 美国南部稻育种群体多环境数据 | Dryad 有文件页；本次脚本未能识别论文页面正文 | [论文](https://europepmc.org/article/MED/41906795) · [数据](https://datadryad.org/dataset/doi:10.5061/dryad.j9kd51ctd) |
+| 美国南部稻育种群体多环境数据 | 已补全文入口并纳入主表 | [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13034092/) · [数据](https://datadryad.org/dataset/doi:10.5061/dryad.j9kd51ctd) |
 | SNP-Seek 静态下载入口 | IRRI 公告推荐此备用入口；本轮脚本未能确认文件列表内容 | [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5210592/) · [维护公告](https://snp-seek.irri.org/) · [备用入口](https://3kricegenome.s3.amazonaws.com/3kRG_download.html) |
 | RiceSEG | 论文及项目主页可浏览；数据仓库需要账号并要求同意共享联系信息 | [论文](https://www.sciopen.com/article/10.1016/j.plaphe.2025.100099) · [数据仓库](https://huggingface.co/datasets/PheniX-Lab/RiceSEG) |
 

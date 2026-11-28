@@ -30,7 +30,7 @@ const english = {
   "RNA 修饰": "RNA modifications", "蛋白质翻译后修饰": "Protein post-translational modifications",
   "单细胞 RNA": "Single-cell RNA", "单细胞 ATAC": "Single-cell ATAC",
   "单核 RNA": "Single-nucleus RNA", "基因组": "Genomics", "表型组": "Phenomics",
-  "翻译组": "Translatomics", "磷酸化": "Phosphorylation", "育种数据标准": "Breeding data standards",
+  "翻译组": "Translatomics", "小 RNA": "Small RNA", "降解组": "Degradomics", "乙酰化": "Acetylation", "磷酸化": "Phosphorylation", "育种数据标准": "Breeding data standards",
 };
 
 const chinese = {

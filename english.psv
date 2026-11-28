@@ -86,3 +86,20 @@ IRRI 精英稻多环境试验|IRRI elite rice multi-environment trials|Benchmark
 玉米 B73 与 Mo17 的 RNA m6A|RNA m6A in maize B73 and Mo17|Compare RNA m6A, expression and translation across two maize inbreds.|GEO samples and raw-data records.
 玉米干旱响应磷酸化蛋白质组|Maize drought-responsive phosphoproteome|Study leaf proteins and phosphorylation sites under water stress.|ProteomeXchange mass spectrometry record.
 Plant PTM Viewer||Explore plant protein post-translational modification sites and evidence.|Provider download page.
+土培小麦根尖空间转录组图谱|Spatial transcriptome atlas of soil-grown wheat root tips|Use spatial expression to verify root tissue and cell-type annotations; GSE270342 is the matched single-cell series.|GEO samples, raw-data links and spatial images.
+土培小麦根尖单细胞图谱|Single-cell atlas of soil-grown wheat root tips|Explore root-tip cell annotations and conserved markers across wheat, rice, maize and Arabidopsis.|GEO series and file records.
+scPlant||Process and visualize plant single-cell data; the paper demonstrates rice, maize and wheat datasets.|Public code; check the repository license.
+scPlantDB 植物细胞图谱数据库|scPlantDB plant cell atlas database|Find plant cell atlases, tissues, cell types and marker genes.|Portal offers cell queries and downloads; dataset access varies.
+小麦籽粒干旱和高温小 RNA 多组学|Wheat grain small-RNA multi-omics under drought and heat|Compare small RNAs, transcriptomes and degradomes in developing durum wheat grains under individual and combined stresses.|GEO lists subseries and sequencing records.
+玉米叶片干旱与盐胁迫转录组|Maize leaf transcriptomes under drought and salinity|Compare B73 and rmr6-1 leaf expression under individual and combined stresses.|GEO samples and raw-data links.
+水分亏缺下小麦籽粒核蛋白质组|Wheat grain nuclear proteome under water deficit|Compare nuclear protein abundance in developing wheat grains under water deficit.|ProteomeXchange mass spectrometry project.
+普通小麦发育多组学质谱项目 PXD041703|Common wheat developmental multi-omics project PXD041703|One mass spectrometry project from a developmental wheat atlas covering phosphorylation and acetylation.|ProteomeXchange record; see the paper for companion data.
+普通小麦发育多组学质谱项目 PXD042492|Common wheat developmental multi-omics project PXD042492|A separately deposited mass spectrometry project in the same developmental wheat atlas.|ProteomeXchange record; see the paper for companion data.
+冬小麦条锈病和叶锈病宿主抗性 QTL|Stripe and leaf rust host resistance QTL in winter wheat|Compare seedling and adult host resistance in two winter wheat populations.|Dryad data and documentation.
+小麦叶锈病宿主抗性单倍型研究数据|Wheat leaf rust host resistance haplotype study data|Compare haplotype and marker approaches for wheat host resistance prediction.|Dryad study files.
+CIMMYT 小麦 SFSI 多环境预测数据|CIMMYT wheat SFSI multi-environment prediction data|Grain yield and markers for 3,731 wheat lines across four environments.|Dryad markers, yield and documentation.
+CIMMYT 玉米多代产量预测数据|CIMMYT maize multi-generation yield prediction data|Four years of doubled-haploid breeding data for cross-generation yield prediction.|Public Dryad data.
+美国南部稻育种群体多环境数据|Southern US rice breeding multi-environment data|Agronomic traits and markers for 429 rice genotypes across locations.|Dryad files and README.
+玉米根分生组织单细胞表达|Maize root meristem single-cell expression|Compare root cell types and cortex development across grasses.|GEO single-cell subseries and raw-data links.
+发育中玉米雌穗单细胞表达图谱|Developing maize ear single-cell atlas|Explore ear meristem cell types, expression and candidate genes for ear traits.|BioProject for the first B73 ear replicate; the source paper lists the other two.
+玉米雌雄穗分生组织和小花表达图谱|Maize ear and tassel meristem and floret expression atlas|Combine developmental trajectories and single-cell expression to compare inflorescence development and sex differentiation.|GEO series links time-course and single-cell data.
