@@ -34,6 +34,10 @@ const shortcuts = [
   ["育种平台", "育种平台与标准"],
   ["组学分析工具", "组学分析工具"],
 ];
+const omicsDataCategories = new Set([
+  "单细胞数据", "空间转录组", "转录组", "表观与调控",
+  "蛋白质组", "代谢组", "多组学研究数据",
+]);
 let omicsOnly = true;
 
 for (const [label, value] of shortcuts) {
@@ -64,7 +68,7 @@ function card(row) {
 function render() {
   const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const matches = catalog.filter(row => {
-    if (omicsOnly && (!row.omics || row.category === "组学分析工具" || row.category === "育种平台与标准")) return false;
+    if (omicsOnly && !omicsDataCategories.has(row.category)) return false;
     if (category.value && category.value !== row.category) return false;
     if (scope.value && scope.value !== row.scope) return false;
     const text = Object.values(row).join(" ").toLowerCase();
