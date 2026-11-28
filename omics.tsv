@@ -1,0 +1,17 @@
+板块	资源	论文	入口	可用性	概括	登录号	组学
+单细胞数据	水稻器官单细胞多组学图谱	https://europepmc.org/article/MED/40634611	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232863	GEO 提供处理文件和 SRA 原始读段	跨器官图谱，用于比较细胞类型的表达与染色质状态。	GSE232863	单细胞 RNA；单细胞 ATAC
+单细胞数据	水稻根尖突变体单细胞数据	https://europepmc.org/article/MED/40634611	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273875	GEO 有 RDS 等处理文件	比较日本晴与 osltpl120 突变体根尖中的细胞转录变化。	GSE273875	单细胞 RNA
+转录组	水稻单细胞图谱配套整体转录组	https://europepmc.org/article/MED/40634611	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245410	GEO 样本与文件入口	与水稻单细胞图谱配套的整体 RNA-seq 记录，适合跨尺度比对。	GSE245410	转录组
+空间转录组	中花 11 全生命周期时空图谱	https://europepmc.org/article/MED/42838048	https://db.cngb.org/stomics/datasets/STDS0000421/data	STOmicsDB 列出 H5AD 等处理文件	覆盖中花 11 从种子到种子的 10 类器官和 61 个阶段，整合 Stereo-seq、单核 RNA 和参考组装。	STDS0000421	空间转录组；单核 RNA；基因组
+单细胞数据	水稻根尖单细胞转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC8166412/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146035	GEO 总系列链接子系列与原始读段	根尖细胞类型及发育轨迹研究，含配套整体 RNA-seq 子系列。	GSE146035	单细胞 RNA；转录组
+表观与调控	多组织水稻染色质调控图谱	https://pmc.ncbi.nlm.nih.gov/articles/PMC11297339/	https://www.ncbi.nlm.nih.gov/bioproject/940508	BioProject 关联 SRA 原始测序记录	跨三个栽培品种比较开放染色质，联合配对表达数据推断候选顺式调控区域。	SRP425619	ATAC-seq；转录组
+蛋白质组	水稻组织蛋白质组与 m6A 图谱	https://www.nature.com/articles/s41477-024-01745-5	https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD041188	ProteomeXchange 提供质谱文件入口；其他组学见论文声明	结合组织蛋白表达、RNA 和 m6A 数据研究转录后调控。	PXD041188	蛋白质组；转录组；m6A
+多组学研究数据	水稻抗旱转录组、蛋白质组与代谢组	https://doi.org/10.1016/j.plaphy.2023.107849	https://proteomecentral.proteomexchange.org/?pxid=PXD042392	当前直达蛋白质组，其他组学按论文说明查找	结合多层分子数据研究干旱响应与代谢差异。	PXD042392	转录组；蛋白质组；代谢组
+代谢组	水稻籽粒代谢与农艺性状关联数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC5059443/	https://www.nature.com/articles/ncomms12767#Sec31	按原文 Supplementary Information 获取数据表	对 502 份水稻材料的籽粒代谢与农艺性状进行关联分析。		代谢组；基因组；表型组
+育种平台与标准	Breedbase	https://pmc.ncbi.nlm.nih.gov/articles/PMC9258556/	https://breedbase.org/	公开平台和部署文档；各实例权限不同	管理种质、系谱、表型、基因分型及多环境育种试验。		表型组；基因组
+育种平台与标准	BrAPI	https://pmc.ncbi.nlm.nih.gov/articles/PMC12462623/	https://brapi.org/	公开规范；服务的数据取决于各实例	植物育种数据交换 API，支持跨平台关联试验、种质和表型。		育种数据标准
+组学分析工具	Squidpy	https://pmc.ncbi.nlm.nih.gov/articles/PMC8828470/	https://github.com/scverse/squidpy	公开代码；需自备空间数据	处理空间邻域图、图像特征与空间基因表达，可用于格式兼容的水稻数据。		空间转录组
+图像表型与多环境试验	RhizoVision Explorer	https://doi.org/10.1093/aobpla/plab056	https://github.com/predictivephenomics/RhizoVisionExplorer	开源软件；需输入根系图像	量化根长度、直径和分枝等根系性状，适用于水稻与其他作物。		表型组
+空间转录组	旱稻与水稻根系空间转录组	https://europepmc.org/article/MED/40195115	https://db.cngb.org/stomics/project/STT0000026	STOmicsDB 提供项目样本和处理数据入口	通过 Stereo-seq 比较旱稻和灌溉稻的根系空间表达，辅助研究旱地适应。	STT0000026	空间转录组
+空间转录组	水稻根系菌根共生空间表达	https://pmc.ncbi.nlm.nih.gov/articles/PMC13237562/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316219	GEO 提供靶向空间表达与相关文件	靶向空间表达图谱，观察共生过程中不同根组织的表达。	GSE316219	空间转录组
+转录组	水稻根系菌根共生转录与翻译数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC13237562/	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308140	GEO 提供基因计数矩阵与原始数据入口	与空间图谱配套的总 RNA 和核糖体相关 RNA 数据。	GSE308140	转录组；翻译组

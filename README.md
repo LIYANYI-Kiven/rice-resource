@@ -1,5 +1,7 @@
 # 水稻分子育种与机制解析资源
 
+[打开 GitHub Pages 资源目录](https://liyanyi-kiven.github.io/rice-resource/) · [当前网页完整 CSV](docs/catalog.csv)
+
 当前收录 **49 条**。每条包含论文与独立的资源入口、访问条件和用途。覆盖水稻及可直接用于水稻数据的通用工具。以资源为记录单位，同行论文可以对应数据库、数据集或配套软件等多个入口。[下载 CSV](resources.csv)
 
 ## 参考项目
@@ -131,3 +133,7 @@
 | --- | --- | --- | --- |
 | CVRP | Hugging Face 数据集页面；用途遵守仓库许可，未逐文件下载 | 水稻穗图像及标注，用于穗分割、品种识别、计数与表型提取。 | [资源](https://huggingface.co/datasets/CVRPDataset/CVRP) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12709888/) |
 | IRRI 精英稻多环境试验 | 论文附属文件提供跨环境表型、标记与种质说明 | 用于对水稻基因组预测及基因型与环境互作模型进行对照评估。 | [资源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/#MOESM4) · [论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/) |
+
+## 网页维护
+
+编辑 `resources.csv` 和 `omics.tsv` 后，运行 `python3 build_catalog.py`。脚本生成网页和下载表共用的数据文件。GitHub Pages 发布源为 `main:/docs`。

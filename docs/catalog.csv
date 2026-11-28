@@ -1,0 +1,65 @@
+﻿category,name,paper,resource,access,summary,accession,omics,scope
+单细胞数据,水稻器官单细胞多组学图谱,https://europepmc.org/article/MED/40634611,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232863,GEO 提供处理文件和 SRA 原始读段,跨器官图谱，用于比较细胞类型的表达与染色质状态。,GSE232863,单细胞 RNA；单细胞 ATAC,水稻专用
+单细胞数据,水稻根尖突变体单细胞数据,https://europepmc.org/article/MED/40634611,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273875,GEO 有 RDS 等处理文件,比较日本晴与 osltpl120 突变体根尖中的细胞转录变化。,GSE273875,单细胞 RNA,水稻专用
+转录组,水稻单细胞图谱配套整体转录组,https://europepmc.org/article/MED/40634611,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245410,GEO 样本与文件入口,与水稻单细胞图谱配套的整体 RNA-seq 记录，适合跨尺度比对。,GSE245410,转录组,水稻专用
+空间转录组,中花 11 全生命周期时空图谱,https://europepmc.org/article/MED/42838048,https://db.cngb.org/stomics/datasets/STDS0000421/data,STOmicsDB 列出 H5AD 等处理文件,覆盖中花 11 从种子到种子的 10 类器官和 61 个阶段，整合 Stereo-seq、单核 RNA 和参考组装。,STDS0000421,空间转录组；单核 RNA；基因组,水稻专用
+单细胞数据,水稻根尖单细胞转录组,https://pmc.ncbi.nlm.nih.gov/articles/PMC8166412/,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146035,GEO 总系列链接子系列与原始读段,根尖细胞类型及发育轨迹研究，含配套整体 RNA-seq 子系列。,GSE146035,单细胞 RNA；转录组,水稻专用
+表观与调控,多组织水稻染色质调控图谱,https://pmc.ncbi.nlm.nih.gov/articles/PMC11297339/,https://www.ncbi.nlm.nih.gov/bioproject/940508,BioProject 关联 SRA 原始测序记录,跨三个栽培品种比较开放染色质，联合配对表达数据推断候选顺式调控区域。,SRP425619,ATAC-seq；转录组,水稻专用
+蛋白质组,水稻组织蛋白质组与 m6A 图谱,https://www.nature.com/articles/s41477-024-01745-5,https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD041188,ProteomeXchange 提供质谱文件入口；其他组学见论文声明,结合组织蛋白表达、RNA 和 m6A 数据研究转录后调控。,PXD041188,蛋白质组；转录组；m6A,水稻专用
+多组学研究数据,水稻抗旱转录组、蛋白质组与代谢组,https://doi.org/10.1016/j.plaphy.2023.107849,https://proteomecentral.proteomexchange.org/?pxid=PXD042392,当前直达蛋白质组，其他组学按论文说明查找,结合多层分子数据研究干旱响应与代谢差异。,PXD042392,转录组；蛋白质组；代谢组,水稻专用
+代谢组,水稻籽粒代谢与农艺性状关联数据,https://pmc.ncbi.nlm.nih.gov/articles/PMC5059443/,https://www.nature.com/articles/ncomms12767#Sec31,按原文 Supplementary Information 获取数据表,对 502 份水稻材料的籽粒代谢与农艺性状进行关联分析。,,代谢组；基因组；表型组,水稻专用
+育种平台与标准,Breedbase,https://pmc.ncbi.nlm.nih.gov/articles/PMC9258556/,https://breedbase.org/,公开平台和部署文档；各实例权限不同,管理种质、系谱、表型、基因分型及多环境育种试验。,,表型组；基因组,跨作物与通用
+育种平台与标准,BrAPI,https://pmc.ncbi.nlm.nih.gov/articles/PMC12462623/,https://brapi.org/,公开规范；服务的数据取决于各实例,植物育种数据交换 API，支持跨平台关联试验、种质和表型。,,育种数据标准,跨作物与通用
+组学分析工具,Squidpy,https://pmc.ncbi.nlm.nih.gov/articles/PMC8828470/,https://github.com/scverse/squidpy,公开代码；需自备空间数据,处理空间邻域图、图像特征与空间基因表达，可用于格式兼容的水稻数据。,,空间转录组,跨作物与通用
+图像表型与多环境试验,RhizoVision Explorer,https://doi.org/10.1093/aobpla/plab056,https://github.com/predictivephenomics/RhizoVisionExplorer,开源软件；需输入根系图像,量化根长度、直径和分枝等根系性状，适用于水稻与其他作物。,,表型组,跨作物与通用
+空间转录组,旱稻与水稻根系空间转录组,https://europepmc.org/article/MED/40195115,https://db.cngb.org/stomics/project/STT0000026,STOmicsDB 提供项目样本和处理数据入口,通过 Stereo-seq 比较旱稻和灌溉稻的根系空间表达，辅助研究旱地适应。,STT0000026,空间转录组,水稻专用
+空间转录组,水稻根系菌根共生空间表达,https://pmc.ncbi.nlm.nih.gov/articles/PMC13237562/,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316219,GEO 提供靶向空间表达与相关文件,靶向空间表达图谱，观察共生过程中不同根组织的表达。,GSE316219,空间转录组,水稻专用
+转录组,水稻根系菌根共生转录与翻译数据,https://pmc.ncbi.nlm.nih.gov/articles/PMC13237562/,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308140,GEO 提供基因计数矩阵与原始数据入口,与空间图谱配套的总 RNA 和核糖体相关 RNA 数据。,GSE308140,转录组；翻译组,水稻专用
+参考基因组与基因功能,RAP-DB,https://pmc.ncbi.nlm.nih.gov/articles/PMC13396045/,https://rapdb.dna.naro.go.jp/,在线检索；站内提供注释与序列下载,以日本晴 IRGSP-1.0 为基准，整合基因模型、文献功能、变异、表达和共表达证据。,,,水稻专用
+参考基因组与基因功能,Rice Genome Annotation Project（RGAP/MSU）,https://pmc.ncbi.nlm.nih.gov/articles/PMC11701632/,https://rice.uga.edu/,在线查询；提供基因组及注释文件,查询 LOC_Os 位点、基因注释、表达与共表达模块。,,,水稻专用
+参考基因组与基因功能,Oryzabase,https://pmc.ncbi.nlm.nih.gov/articles/PMC1347487/,https://shigen.nig.ac.jp/rice/oryzabase/,在线检索；种质和突变体材料按站点规则申请,查询基因名、性状、突变体和遗传资源，适合核对历史命名。,,,水稻专用
+参考基因组与基因功能,funRiceGenes,https://pmc.ncbi.nlm.nih.gov/articles/PMC9018921/,https://funricegenes.github.io/,在线检索；站点链接数据仓库,按基因和性状查找已发表的水稻基因功能证据。,,,水稻专用
+种质、变异与泛基因组,RiceVarMap v2,https://pmc.ncbi.nlm.nih.gov/articles/PMC4384008/,https://ricevarmap.ncpgr.cn/v2/,官网提供 SNP/InDel 在线查询与下载；此处论文为初版,"查询 4,726 份种质的变异、基因型、单倍型与性状关联。",,,水稻专用
+种质、变异与泛基因组,Rice SNP-Seek 数据集,https://pmc.ncbi.nlm.nih.gov/articles/PMC5210592/,https://iric.irri.org/resources/snp-seek-datasets,IRRI 数据入口列出可用群体与获取方式,查找 3K、HDRA、联合参考群体及部分育种材料的基因型资源。,,,水稻专用
+种质、变异与泛基因组,RPAN,https://pmc.ncbi.nlm.nih.gov/articles/PMC5753280/,https://cgm.sjtu.edu.cn/3kricedb/,浏览器；站内提供数据入口,基于 3K 水稻构建泛基因组，查询基因存在缺失和群体差异。,,,水稻专用
+种质、变异与泛基因组,Rice Gene Index,https://cgspace.cgiar.org/items/2fd356ea-5873-4f23-9217-77405946d1fe,https://riceome.hzau.edu.cn/,站内浏览；下载范围以站点为准,比较亚洲栽培稻不同基因组之间的泛基因组基因编号和注释。,,,水稻专用
+种质、变异与泛基因组,MBKbase for rice,https://pmc.ncbi.nlm.nih.gov/articles/PMC7145604/,https://www.mbkbase.org/rice,在线查询；批量下载范围待核对,整合种质、基因型、单倍型和表型，用于候选等位基因筛选。,,,水稻专用
+种质、变异与泛基因组,Rice Diversity 数据中心,https://pmc.ncbi.nlm.nih.gov/articles/PMC3195253/,https://ricediversity.org/data/,按研究提供基因型、表型及补充数据下载,整合水稻多样性研究的关联作图群体及标记资源。,,,水稻专用
+性状定位与标记,RicePilaf,https://pmc.ncbi.nlm.nih.gov/articles/PMC11148593/,https://ricepilaf.bioinfodlsu.com/,网页分析入口；论文说明数据与代码获取方式,对 GWAS/QTL 区间整合泛基因组、共表达、表观和功能注释，排序候选基因。,,,水稻专用
+表达与调控,RiceFREND（RAP-DB 入口）,https://pmc.ncbi.nlm.nih.gov/articles/PMC3531108/,https://rapdb.dna.naro.go.jp/,RAP-DB 位点页展示整合的共表达网络,基于 RiceXPro 寻找共表达模块及与候选基因相关的基因。,,,水稻专用
+表达与调控,TENOR in RAP-DB,https://pmc.ncbi.nlm.nih.gov/articles/PMC13396045/,https://rapdb.dna.naro.go.jp/TENOR_in_RAP-DB.html,在线查询整合数据；下载范围以站点为准,查看水稻环境与处理条件下的 RNA-seq 表达变化。,,,水稻专用
+通路与功能分析,PlantTFDB,https://pmc.ncbi.nlm.nih.gov/articles/PMC5210657/,https://planttfdb.gao-lab.org/,在线分类和下载入口；数据范围以物种页面为准,查询水稻转录因子家族、基因列表及调控分析入口。,,,跨作物与通用
+育种和机制分析工具,GAPIT v4,https://pmc.ncbi.nlm.nih.gov/articles/PMC13183175/,https://github.com/jiabowang/GAPIT,公开代码；需输入本项目基因型和表型,水稻 GWAS 和基因组预测，可将 GWAS 结果纳入预测模型。,,,跨作物与通用
+育种和机制分析工具,PLINK 1.9,https://pmc.ncbi.nlm.nih.gov/articles/PMC4342193/,https://www.cog-genomics.org/plink/1.9/,工具下载和文档；使用自备数据,基因型质控、群体结构辅助分析、LD 和变异筛选。,,,跨作物与通用
+育种和机制分析工具,rMVP,https://pmc.ncbi.nlm.nih.gov/articles/PMC9040015/,https://github.com/xiaolei-lab/rMVP,公开代码；使用自备数据,大规模水稻群体 GWAS 与关联信号可视化。,,,跨作物与通用
+育种和机制分析工具,R/qtl2,https://pmc.ncbi.nlm.nih.gov/articles/PMC6366910/,https://kbroman.org/qtl2/,公开软件与示例；使用自备数据,对分离群体及多亲本群体进行 QTL 扫描。,,,跨作物与通用
+育种和机制分析工具,BGLR,https://pmc.ncbi.nlm.nih.gov/articles/PMC4196607/,https://cran.r-project.org/package=BGLR,公开软件；使用自备数据,以贝叶斯模型进行基因组预测并比较标记效应假设。,,,跨作物与通用
+育种和机制分析工具,Primer3,https://pmc.ncbi.nlm.nih.gov/articles/PMC3424584/,https://github.com/primer3-org/primer3,公开代码；使用自备模板序列,为水稻候选位点或表达验证设计 PCR 引物，需另查基因组特异性。,,,跨作物与通用
+育种和机制分析工具,DESeq2,https://pmc.ncbi.nlm.nih.gov/articles/PMC4302049/,https://bioconductor.org/packages/DESeq2/,公开软件、文档和示例；使用自备计数矩阵,对水稻 RNA-seq 计数进行差异表达分析，以定位候选机制。,,,跨作物与通用
+育种和机制分析工具,WGCNA,https://pmc.ncbi.nlm.nih.gov/articles/PMC2631488/,https://cran.r-project.org/package=WGCNA,公开软件；使用自备表达矩阵,构建共表达模块并与表型关联，提出候选调控基因。,,,跨作物与通用
+组学分析工具,Seurat,https://pmc.ncbi.nlm.nih.gov/articles/PMC8238499/,https://satijalab.org/seurat/,公开软件、文档和示例；使用自备数据,对水稻单细胞或单核数据聚类、整合及比较，细胞类型需结合植物标记解释。,,单细胞 RNA,跨作物与通用
+育种和机制分析工具,MCScanX,https://pmc.ncbi.nlm.nih.gov/articles/PMC3326336/,https://github.com/wyp1125/MCScanX,公开代码；使用自备注释和比对结果,比较水稻品种或野生近缘种基因组共线性及复制事件。,,,跨作物与通用
+表达与调控,RED 2.0,https://europepmc.org/article/MED/42935250,https://ngdc.cncb.ac.cn/red/download,官方提供表达矩阵、参考基因组和元数据,基于端粒到端粒参考基因组整合多条件下的 mRNA、lncRNA、circRNA 表达，并提供分析入口。,,,水稻专用
+表达与调控,ROADv2,https://pmc.ncbi.nlm.nih.gov/articles/PMC11671470/,https://roadv2.khu.ac.kr/rice/expression/,网页检索与可视化；批量范围以官网为准,从 RNA-seq 数据比较水稻组织和处理条件的表达，辅助功能注释。,,,水稻专用
+表达与调控,RiceNCexp,https://europepmc.org/article/MED/35762882,https://cbi.njau.edu.cn/RiceNCexp/download.php,官方提供表达矩阵、FASTA 和位置信息,联查水稻非编码 RNA、编码基因及其共表达，筛选调控关联。,,,水稻专用
+组学数据与通路仓储,NCBI GEO,https://pmc.ncbi.nlm.nih.gov/articles/PMC3245032/,https://www.ncbi.nlm.nih.gov/geo/,公开记录可检索并按项目下载；不同研究提供的处理数据不同,搜索水稻组织、发育和胁迫的转录组及功能基因组实验。,,,跨作物与通用
+组学数据与通路仓储,MetaboLights,https://pmc.ncbi.nlm.nih.gov/articles/PMC3531110/,https://www.ebi.ac.uk/metabolights/,公开研究可下载；按项目检查数据与注释,复用水稻代谢组样本、质谱文件和代谢物注释。,,,跨作物与通用
+组学数据与通路仓储,PRIDE,https://pmc.ncbi.nlm.nih.gov/articles/PMC8728295/,https://www.ebi.ac.uk/pride/,公开数据集展示文件和访问号,查找水稻蛋白质组和蛋白修饰数据。,,,跨作物与通用
+育种和机制分析工具,BCFtools,https://pmc.ncbi.nlm.nih.gov/articles/PMC7931819/,https://samtools.github.io/bcftools/,工具、代码和文档公开；使用自备 VCF/BCF,对水稻变异做分样本过滤、标准化及合并。,,,跨作物与通用
+育种和机制分析工具,SnpEff,https://pmc.ncbi.nlm.nih.gov/articles/PMC3679285/,https://pcingola.github.io/SnpEff/,公开软件；参考序列及注释版本须匹配,预测水稻 SNP 和 InDel 对基因及转录本的影响。,,,跨作物与通用
+育种和机制分析工具,Beagle 5,https://pmc.ncbi.nlm.nih.gov/articles/PMC6128308/,https://faculty.washington.edu/browning/beagle/beagle.html,软件与文档公开；输入自备基因型和相容参考组,对水稻群体基因型进行定相和填补。,,,跨作物与通用
+育种和机制分析工具,TASSEL,https://europepmc.org/article/MED/17586829,https://www.maizegenetics.net/tassel,软件入口公开；使用自备数据,对水稻群体做标记关联、连锁不平衡和基因型分析。,,,跨作物与通用
+育种和机制分析工具,GEMMA,https://pmc.ncbi.nlm.nih.gov/articles/PMC3386377/,https://github.com/genetics-statistics/GEMMA,公开代码；使用自备数据,利用线性混合模型开展 GWAS 并控制亲缘关系。,,,跨作物与通用
+组学分析工具,Scanpy,https://pmc.ncbi.nlm.nih.gov/articles/PMC5802054/,https://scanpy.readthedocs.io/,公开软件和文档；使用自备 H5AD 或矩阵,处理水稻单细胞和单核表达矩阵并进行聚类和标记分析。,,单细胞 RNA,跨作物与通用
+育种和机制分析工具,clusterProfiler,https://pmc.ncbi.nlm.nih.gov/articles/PMC8454663/,https://bioconductor.org/packages/clusterProfiler/,公开软件；可输入水稻自定义基因集和背景,对候选基因做功能富集，注意物种和 ID 对应关系。,,,跨作物与通用
+种质、变异与泛基因组,PanOryza,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758395/,https://zenodo.org/records/14772953,Zenodo 提供 pangene 矩阵和分析输入输出,基于 16 套高质量组装建立亚洲栽培稻跨品种的基因对照表。,,,水稻专用
+组学分析工具,RSTA 分析代码,https://europepmc.org/article/MED/42838048,https://github.com/RiceSpatioTemporalAtlas/RSTA,公开代码；配套数据见 RSTA 数据条目,访问图谱的配套处理和建模代码，可用于复现水稻时空表达分析。,,空间转录组；单核 RNA,水稻专用
+参考基因组与基因功能,funRiceGenes 数据仓库,https://pmc.ncbi.nlm.nih.gov/articles/PMC9018921/,https://github.com/funRiceGenes/funRiceGenes.github.io,公开仓库包含基因和关键字表；使用前核对具体文件许可,适用于批量关联水稻基因、功能描述、关键词和家族。,,,水稻专用
+种质、变异与泛基因组,GrameneOryza,https://pmc.ncbi.nlm.nih.gov/articles/PMC11986821/,https://oryza.gramene.org/,在线浏览多套稻属组装、注释和变异；论文列有下载入口,比较水稻及近缘种基因组、基因树和参考基因组上的群体变异。,,,水稻专用
+参考基因组与基因功能,IC4R-2.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC7646092/,https://ngdc.cncb.ac.cn/ic4r/download,官方文件列表提供 GFF、表达等；另有公开 API 文档,利用 RNA-seq 更新水稻基因模型，并提供表达及剪接数据。,,,水稻专用
+性状定位与标记,GWAS Atlas（水稻）,https://pmc.ncbi.nlm.nih.gov/articles/PMC9825481/,https://ngdc.cncb.ac.cn/gwas/download,官方文件列表含水稻关联结果压缩表,把已发表的水稻变异–性状关系转成可下载的候选位点查找表。,,,跨作物与通用
+育种和机制分析工具,CropGS-Hub,https://pmc.ncbi.nlm.nih.gov/articles/PMC10767954/,https://iagr.genomics.cn/CropGS/,平台页面可到达；登录和在线任务执行条件以官网为准,整合包括水稻在内的作物基因型、表型和关联信号，提供基因组预测与杂交组合设计。,,,跨作物与通用
+种质、变异与泛基因组,OryzaGenome 2.1,https://link.springer.com/article/10.1186/s12284-021-00468-x,https://viewer.shigen.info/oryzagenome21detail/index.xhtml,野生稻基因型查询入口；下载范围以项目页面为准,查询野生稻种质的多态性，用于从野生近缘资源中寻找候选等位基因。,,,水稻专用
+图像表型与多环境试验,CVRP,https://pmc.ncbi.nlm.nih.gov/articles/PMC12709888/,https://huggingface.co/datasets/CVRPDataset/CVRP,Hugging Face 数据集页面；用途遵守仓库许可，未逐文件下载,水稻穗图像及标注，用于穗分割、品种识别、计数与表型提取。,,,水稻专用
+性状定位与标记,Q-TARO 历史档案,https://link.springer.com/article/10.1007/s12284-010-9041-z,https://dbarchive.biosciencedbc.jp/en/qtaro/data-1.html,国家生物科学数据库中心提供带字段说明的文件列表,追溯已发表水稻 QTL 的性状、区间和标记，适用于历史研究的复查。,,,水稻专用
+图像表型与多环境试验,IRRI 精英稻多环境试验,https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/,https://pmc.ncbi.nlm.nih.gov/articles/PMC9908796/#MOESM4,论文附属文件提供跨环境表型、标记与种质说明,用于对水稻基因组预测及基因型与环境互作模型进行对照评估。,,,水稻专用

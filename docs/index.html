@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="水稻与植物育种资源目录，直达多组学数据、数据库、工具及来源论文。">
+  <title>水稻与植物育种资源目录</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="top"><span>水稻资源目录</span><a href="https://github.com/LIYANYI-Kiven/rice-resource">GitHub 仓库 ↗</a></div>
+      <h1>水稻与植物育种资源</h1>
+      <p>从单细胞与空间转录组，到种质、性状和育种工具。查找实际数据入口与来源论文。</p>
+      <nav id="quick" aria-label="常用分类"></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="controls" aria-label="资源筛选">
+      <label>检索资源<input id="query" type="search" placeholder="资源名、登录号、技术或用途"></label>
+      <label>研究类别<select id="category"><option value="">全部类别</option></select></label>
+      <label>适用范围<select id="scope"><option value="">全部范围</option><option>水稻专用</option><option>跨作物与通用</option></select></label>
+      <button id="clear" type="button">清除</button>
+    </section>
+    <div class="results-bar"><h2 id="count" aria-live="polite">资源列表</h2><a href="catalog.csv" download>下载完整 CSV ↓</a></div>
+    <section id="results" aria-label="资源结果"></section>
+    <noscript><p>启用 JavaScript 可使用筛选。也可以直接下载 CSV。</p></noscript>
+  </main>
+  <footer class="wrap">文件下载条件和许可见资源方页面。<a href="https://github.com/LIYANYI-Kiven/rice-resource/blob/main/pending.md">待复核入口 ↗</a></footer>
+</body>
+</html>

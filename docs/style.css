@@ -1,0 +1,31 @@
+:root{color-scheme:light;--ink:#172e27;--muted:#486058;--line:#d6ded3;--paper:#f8faf4;--accent:#1a624d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Noto Sans SC",system-ui,sans-serif}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.hero{background:#123c30;color:#f5f9ef;padding:24px 0 36px;border-bottom:5px solid #c8d99a}
+.top{display:flex;justify-content:space-between;gap:14px;font-weight:650}
+.hero a{color:inherit}
+h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.12;letter-spacing:-.04em;margin:35px 0 14px}
+.hero p{max-width:48rem;color:#deebd8;margin:0 0 22px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+button,input,select{font:inherit}
+button{cursor:pointer}
+nav button{border:1px solid #9db7a5;background:#204e3e;color:#fff;padding:6px 12px;border-radius:6px}
+nav button[aria-pressed=true]{background:#dce9bc;color:#19372c}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:14px;align-items:end;padding:26px 0 16px}
+label{display:grid;gap:4px;font-size:.87rem;font-weight:650}
+input,select,#clear{min-width:0;width:100%;border:1px solid #aabbb0;border-radius:6px;padding:8px 10px;color:var(--ink);background:#fff}
+#clear{min-width:62px}
+.results-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:2px 0 10px}
+h2{font-size:1.12rem;margin:0}
+a{color:var(--accent);text-underline-offset:3px}
+#results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+article{display:flex;flex-direction:column;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:9px;padding:16px 18px;background:white}
+.meta,.access{font-size:.85rem;color:var(--muted)}
+h3{font-size:1.13rem;margin:4px 0 6px;line-height:1.35}
+article p{margin:0 0 7px}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.links a:first-child{font-weight:700}
+footer{padding:26px 0 34px;color:var(--muted);font-size:.9rem}
+:focus-visible{outline:3px solid #a47e28;outline-offset:3px}
+@media(max-width:720px){.controls{grid-template-columns:1fr 1fr}.controls label:first-child{grid-column:1/-1}#clear{width:auto}.wrap{width:calc(100% - 28px)}#results{grid-template-columns:1fr}}
