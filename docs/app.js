@@ -11,6 +11,22 @@ const language = document.querySelector("#language");
 const staticLabels = new Map([...document.querySelectorAll("[data-i18n]")]
   .map(node => [node, node.textContent]));
 let locale = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "zh-CN";
+const topicLinks = [...document.querySelectorAll("[data-topic]")];
+const requestedTopic = new URLSearchParams(location.search).get("data");
+const topicLink = topicLinks.find(node => node.dataset.topic === requestedTopic);
+const topicGroups = topicLink ? dataTopics[requestedTopic] : [];
+const topicRows = new Map();
+if (topicLink) {
+  topicLink.setAttribute("aria-current", "page");
+  document.querySelector("#topic-heading").hidden = false;
+  document.querySelector("#catalog-download").hidden = true;
+  quick.hidden = true;
+  for (const row of catalog) {
+    const group = topicGroups.findIndex(([, , includes]) => includes(row));
+    if (group !== -1) topicRows.set(row, group);
+  }
+}
+const visibleCatalog = topicLink ? [...topicRows.keys()] : catalog;
 const translate = key => (locale === "en" ? english : chinese)[key] || key;
 
 function element(tag, value, className) {
@@ -28,13 +44,16 @@ function link(label, href) {
   return node;
 }
 
-for (const group of new Set(catalog.flatMap(row => [row.category, row.theme]))) {
+const categoryValues = topicLink
+  ? topicGroups.map(([label], index) => [label, String(index)]).filter(([, index]) => [...topicRows.values()].includes(Number(index)))
+  : [...new Set(catalog.flatMap(row => [row.category, row.theme]))].map(label => [label, label]);
+for (const [group, value] of categoryValues) {
   const option = element("option", group);
-  option.value = group;
+  option.value = value;
   category.append(option);
 }
 
-for (const crop of new Set(catalog.map(row => row.crop))) {
+for (const crop of new Set(visibleCatalog.map(row => row.crop))) {
   const option = element("option", crop);
   option.value = crop;
   scope.append(option);
@@ -97,10 +116,14 @@ function card(row) {
 
 function render() {
   const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const matches = catalog.filter(row => {
+  const matches = visibleCatalog.filter(row => {
     if (presets[preset] && !presets[preset].has(row.category)) return false;
     if ((preset === "ncbi" || preset === "ebi") && !row[preset]) return false;
-    if (category.value && ![row.category, row.theme].includes(category.value)) return false;
+    if (category.value) {
+      const matchingCategory = topicLink ? String(topicRows.get(row)) === category.value
+        : [row.category, row.theme].includes(category.value);
+      if (!matchingCategory) return false;
+    }
     if (scope.value && scope.value !== row.crop) return false;
     const text = [...Object.values(row), english[row.category], english[row.crop], ...row.omics.split("；").map(tech => english[tech])].join(" ").toLowerCase();
     return terms.every(term => text.includes(term));
@@ -114,9 +137,24 @@ function render() {
   for (const button of quick.children) {
     button.setAttribute("aria-pressed", String(button.dataset.value === active));
   }
-  count.textContent = `${matches.length} / ${catalog.length}${locale === "en" ? " resources" : " 条资源"}`;
+  count.textContent = `${matches.length} / ${visibleCatalog.length}${locale === "en" ? " resources" : " 条资源"}`;
   const fragment = document.createDocumentFragment();
-  for (const row of matches) fragment.append(card(row));
+  if (topicLink) {
+    for (const [index, [zh, en]] of topicGroups.entries()) {
+      const groupRows = matches.filter(row => topicRows.get(row) === index);
+      if (!groupRows.length) continue;
+      const section = element("section", "", "topic-group");
+      const heading = element("h3", locale === "en" ? en : zh);
+      heading.id = `topic-group-${index}`;
+      section.setAttribute("aria-labelledby", heading.id);
+      const cards = element("div", "", "topic-cards");
+      for (const row of groupRows) cards.append(card(row));
+      section.append(heading, cards);
+      fragment.append(section);
+    }
+  } else {
+    for (const row of matches) fragment.append(card(row));
+  }
   if (!matches.length) fragment.append(element("p", translate("empty")));
   results.replaceChildren(fragment);
 }
@@ -206,6 +244,22 @@ function updateLanguage() {
   results.setAttribute("aria-label", translate("resultsLabel"));
   for (const option of [...category.options, ...scope.options]) {
     if (option.value) option.textContent = translate(option.value);
+  }
+  const localizedUrl = (href) => {
+    const url = new URL(href, location.href);
+    if (useEnglish) url.searchParams.set("lang", "en");
+    return url.href;
+  };
+  for (const node of topicLinks) node.href = localizedUrl(`?data=${node.dataset.topic}`);
+  document.querySelector("#all-resources").href = localizedUrl("./");
+  if (topicLink) {
+    document.querySelector("#topic-title").textContent = topicLink.textContent;
+    document.title = `${topicLink.textContent} · ${translate("heading")}`;
+    document.querySelector('[data-i18n="categories"]').textContent = useEnglish ? english.subcategory : "数据子类";
+    category.options[0].textContent = useEnglish ? english.allSubtypes : "全部子类";
+    for (const option of [...category.options].slice(1)) {
+      option.textContent = topicGroups[Number(option.value)][useEnglish ? 1 : 0];
+    }
   }
   for (const button of quick.children) button.textContent = translate(button.dataset.label);
   render();

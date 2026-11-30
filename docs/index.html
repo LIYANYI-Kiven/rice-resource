@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="catalog.js" defer></script>
   <script src="language.js" defer></script>
+  <script src="data-topics.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -25,6 +26,21 @@
   </header>
   <main>
     <div class="wrap" id="catalog-panel" role="tabpanel" aria-labelledby="catalog-tab">
+      <section class="data-topics" aria-labelledby="data-topics-heading">
+        <h2 id="data-topics-heading" data-i18n="dataTopics">数据专题</h2>
+        <nav aria-labelledby="data-topics-heading">
+          <a href="?data=single-cell" data-topic="single-cell" data-i18n="singleCellData">单细胞数据</a>
+          <a href="?data=spatial" data-topic="spatial" data-i18n="spatialData">空间转录组数据</a>
+          <a href="?data=stress-multiomics" data-topic="stress-multiomics" data-i18n="stressMultiomics">胁迫相关多组学数据</a>
+          <a href="?data=atac" data-topic="atac" data-i18n="atacData">ATAC 数据</a>
+          <a href="?data=pangenome" data-topic="pangenome" data-i18n="pangenomeData">泛基因组数据</a>
+          <a href="?data=modifications" data-topic="modifications" data-i18n="modifications">修饰数据</a>
+        </nav>
+      </section>
+      <div id="topic-heading" hidden>
+        <a id="all-resources" href="./" data-i18n="backToCatalog">← 全部资源</a>
+        <h2 id="topic-title"></h2>
+      </div>
       <nav id="quick" aria-label="常用分类"></nav>
       <section class="controls" aria-label="资源筛选">
         <label><span data-i18n="search">检索资源</span><input id="query" type="search" placeholder="资源名、登录号、技术或用途"></label>
@@ -33,7 +49,7 @@
         <label><span data-i18n="order">时间顺序</span><select id="order"><option value="desc" data-i18n="newest">最新发表优先</option><option value="asc" data-i18n="oldest">最早发表优先</option></select></label>
         <button id="clear" type="button" data-i18n="clear">清除</button>
       </section>
-      <div class="results-bar"><h2 id="count" aria-live="polite">资源列表</h2><a href="catalog.csv" download data-i18n="csv">下载完整 CSV ↓</a></div>
+      <div class="results-bar"><h2 id="count" aria-live="polite">资源列表</h2><a id="catalog-download" href="catalog.csv" download data-i18n="csv">下载完整 CSV ↓</a></div>
       <section id="results" aria-label="资源结果"></section>
       <noscript><p>启用 JavaScript 可使用筛选。也可以直接下载 CSV。</p></noscript>
     </div>

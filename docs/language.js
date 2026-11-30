@@ -1,6 +1,9 @@
 "use strict";
 
 const english = {
+  dataTopics: "Data by topic", singleCellData: "Single-cell data", spatialData: "Spatial transcriptomics",
+  stressMultiomics: "Stress-related multi-omics", atacData: "ATAC data", pangenomeData: "Pangenome data",
+  backToCatalog: "← All resources", subcategory: "Dataset subtype", allSubtypes: "All subtypes",
   brand: "Staple Crop Resources", github: "GitHub repository ↗",
   heading: "Staple Crop Breeding Resources",
   intro: "Explore databases, omics datasets and tools for yield, stability, grain quality and resilience in rice, maize, wheat and other staple crops.",
