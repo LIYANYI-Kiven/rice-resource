@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StressDB 实验索引</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="stressdb.js" defer></script>
+</head>
+<body>
+  <header class="hero"><div class="wrap">
+    <div class="top"><a id="back" href="./?view=stress" data-en="← Plant stress index">← 植物胁迫数据总索引</a><button id="language" type="button" lang="en">English</button></div>
+    <h1 data-en="StressDB experiment index">StressDB 实验索引</h1>
+    <p data-en="Browse the public StressDB list. Data status and stress labels come from the source, and archive links are derived from accessions. Check the original deposit for files and papers.">浏览 StressDB 公开实验列表。数据状态与胁迫标签来自源站，档案地址按登录号生成。文件与论文请在原始档案核对。</p>
+    <a href="https://stressdb.com/about" data-en="StressDB documentation and citation ↗">StressDB 官方说明与引用 ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section class="controls stress-controls">
+      <label><span data-en="Keyword">关键词</span><input id="query" type="search"></label>
+      <label><span data-en="Species">物种</span><select id="species"></select></label>
+      <label><span data-en="Stress">胁迫</span><select id="stress_type"></select></label>
+      <label><span data-en="Source archive">来源库</span><select id="source"></select></label>
+      <label><span data-en="Source data status">源站数据状态</span><select id="data_status"></select></label>
+    </section>
+    <div class="results-bar"><h2 id="count" aria-live="polite"></h2><a href="stressdb.csv" download data-en="Download CSV ↓">下载 CSV ↓</a></div>
+    <div id="results"></div>
+    <div class="results-bar" style="margin-top:16px"><button id="prev" type="button" data-en="Previous">上一页</button><button id="next" type="button" data-en="Next">下一页</button></div>
+  </main>
+  <footer class="wrap"><a href="https://github.com/LIYANYI-Kiven/rice-resource/blob/main/validation/stressdb.json" data-en="Snapshot audit ↗">快照核验记录 ↗</a></footer>
+</body>
+</html>

@@ -82,3 +82,26 @@ RNA 修饰	玉米 B73 与 Mo17 的 RNA m6A	https://pmc.ncbi.nlm.nih.gov/articles
 非生物胁迫	谷子缺氮响应与氮利用转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC12932939/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1083237	BioProject 提供 SRA 入口	用于分析谷子低氮状态下的表达、氮利用和产量相关响应。	PRJNA1083237	转录组	谷子
 非生物胁迫	谷子萌发期耐盐 RNA-seq	https://pmc.ncbi.nlm.nih.gov/articles/PMC13404140/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1321414	BioProject 提供 RNA-seq；配套 BSA-seq 另有项目号	谷子萌发期耐盐研究中的表达数据。	PRJNA1321414	转录组	谷子
 非生物胁迫	谷子干旱响应转录组	https://pmc.ncbi.nlm.nih.gov/articles/PMC12522487/	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1260231	BioProject 列出原始 RNA-seq	谷子干旱响应转录组，论文同时报告蛋白质层变化。	PRJNA1260231	转录组	谷子
+N-糖基化	水稻幼苗 N-糖基化与 ERAD-L	https://pmc.ncbi.nlm.nih.gov/articles/PMC11869521/	https://www.ebi.ac.uk/pride/archive/projects/PXD048132	公开质谱项目；论文提供位点表和注释谱图。	水稻幼苗 N-糖蛋白及位点图谱，包含内质网蛋白质质量控制相关蛋白。	PXD048132	N-糖基化	水稻
+N-糖基化	水稻 N-糖基化配套项目 PXD054828	https://pmc.ncbi.nlm.nih.gov/articles/PMC11869521/	https://www.ebi.ac.uk/pride/archive/projects/PXD054828	PRIDE 公开文件；与 PXD048132 属同一论文。	论文列出的独立质谱归档，与主图谱配套。	PXD054828	N-糖基化	水稻
+N-糖基化	水稻 N-糖基化配套项目 PXD056001	https://pmc.ncbi.nlm.nih.gov/articles/PMC11869521/	https://www.ebi.ac.uk/pride/archive/projects/PXD056001	PRIDE 公开文件；与 PXD048132 属同一论文。	论文列出的独立质谱归档，与主图谱配套。	PXD056001	N-糖基化	水稻
+N-糖基化	萌发水稻胚 N-糖基化位点	https://pmc.ncbi.nlm.nih.gov/articles/PMC5362090/	https://www.ebi.ac.uk/pride/archive/projects/PXD004417	PRIDE 质谱文件及论文位点表。	萌发胚的位点图谱，可用作发育阶段对照。	PXD004417	N-糖基化	水稻
+N-糖基化	拟南芥 N-糖链微异质性	https://pmc.ncbi.nlm.nih.gov/articles/PMC5836367/	https://www.ebi.ac.uk/pride/archive/projects/PXD006270	公开质谱归档，论文提供糖肽与位点信息。	用于区分同一位点上的不同糖型，并为作物比较提供参考。	PXD006270	N-糖基化	拟南芥
+O-糖基化	水稻蛋白 O-GlcNAc 位点图谱	https://pmc.ncbi.nlm.nih.gov/articles/PMC10037131/	https://www.ebi.ac.uk/pride/archive/projects/PXD036527	PRIDE 质谱原始数据；论文附位点置信度分组。	水稻幼苗 O-GlcNAc 化学蛋白组；可区分高置信位点和定位不确定的糖肽。	PXD036527	O-GlcNAc	水稻
+赖氨酸酰化	水稻发育籽粒赖氨酸琥珀酰化	https://pmc.ncbi.nlm.nih.gov/articles/PMC6885699/	https://www.ebi.ac.uk/pride/archive/projects/PXD005582	原始数据在 PRIDE；注释质谱见配套项目 PXD013664。	比较发育籽粒中的琥珀酰化及已报道的其他赖氨酸修饰。	PXD005582	琥珀酰化	水稻
+赖氨酸酰化	水稻发育籽粒琥珀酰化注释质谱	https://pmc.ncbi.nlm.nih.gov/articles/PMC6885699/	https://www.ebi.ac.uk/pride/archive/projects/PXD013664	PRIDE 注释谱图；原始数据见 PXD005582。	同一研究的注释质谱入口。	PXD013664	琥珀酰化	水稻
+赖氨酸酰化	水稻赖氨酸巴豆酰化图谱	https://pmc.ncbi.nlm.nih.gov/articles/PMC6166680/	https://www.ebi.ac.uk/pride/archive/projects/PXD008716	公开质谱归档，位点与组蛋白信息见论文。	幼苗蛋白质及组蛋白巴豆酰化的参考数据。	PXD008716	巴豆酰化	水稻
+蛋白质翻译后修饰	水稻幼穗泛素化位点	https://pmc.ncbi.nlm.nih.gov/articles/PMC7801245/	https://pmc.ncbi.nlm.nih.gov/articles/PMC7801245/#appsec1	论文附表提供泛素化肽与位点。	水稻籼稻幼穗泛素组，可对照生殖发育中的蛋白质周转。		泛素化	水稻
+蛋白质翻译后修饰	水稻干旱复水蛋白质与修饰多组学	https://pmc.ncbi.nlm.nih.gov/articles/PMC13210473/	https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA052664	NGDC 汇总项目；OMIX 提供质谱文件，论文补充表提供定量结果。	比较日本晴对照、干旱和复水的表达、蛋白丰度及修饰。	PRJCA052664	转录组；蛋白质组；磷酸化；乙酰化	水稻
+RNA 修饰	PRMD 植物 RNA 修饰数据库	https://pmc.ncbi.nlm.nih.gov/articles/PMC10768107/	https://bioinformatics.sc.cn/PRMD/	数据库主页可访问；配套原始测序项目另列。	植物 RNA 修饰目录，收录 m6A 等多类位点，提供检索和功能注释。		RNA m6A；RNA 修饰	多作物
+DNA 甲基化	MethBank 4.0	https://pmc.ncbi.nlm.nih.gov/articles/PMC9825483/	https://ngdc.cncb.ac.cn/methbank/	在线检索甲基化谱并按物种访问数据。	跨物种单碱基层级 DNA 甲基化目录，支持检索水稻等植物数据。		DNA 甲基化	多作物
+植物胁迫数据库	SCIPDb 复合胁迫数据库	https://europepmc.org/article/MED/37824297	https://db.nipgr.ac.in/plant_complete/faq.php	在线资源说明与查询入口；批量下载页标注维护。	整合非生物与生物胁迫组合的文献、表型及表达证据。		表型组；转录组	多作物
+植物胁迫数据库	PncStress	https://pmc.ncbi.nlm.nih.gov/articles/PMC7078067/	https://bis.zju.edu.cn/pncstress/index.html	站点提供在线查询和下载入口。	人工整理植物胁迫响应中经实验验证的 miRNA、lncRNA 和 circRNA 证据。		非编码 RNA	多作物
+植物胁迫数据库	NetREx 水稻胁迫共表达网络	https://pmc.ncbi.nlm.nih.gov/articles/PMC9356536/	https://bio.tools/netrex	bio.tools 注册页列出在线服务；本次未连通原站。	用 TENOR 数据分析根与地上部的干旱、冷、淹没等响应。		转录组	水稻
+植物胁迫数据库	PRGdb 5.0 植物抗病基因库	https://europepmc.org/article/MED/43053334	https://prgdb.org/prgdb5/resources/downloads	可下载 FASTA；参考蛋白与计算预测分开。	植物抗病基因和受体候选资源，用于宿主抗病基因比对。		基因组	多作物
+植物胁迫数据库	PlantExp 植物表达与可变剪接	https://pmc.ncbi.nlm.nih.gov/articles/PMC9825497/	https://biotec.njau.edu.cn/plantExp	在线查询统一处理的公开 RNA-seq 数据。	多物种表达与剪接数据，用于补充胁迫和发育对照。		转录组；可变剪接	多作物
+植物胁迫数据库	PlaASDB 胁迫可变剪接	https://pmc.ncbi.nlm.nih.gov/articles/PMC10134664/	https://zzdlab.com/PlaASDB/ASDB/download.html	下载页面可访问；单个下载文件未逐一核对。	基于 GEO/SRA 重分析水稻与拟南芥胁迫表达和可变剪接。		转录组；可变剪接	多作物
+蛋白质翻译后修饰	qPTMplants 植物定量修饰数据库	https://pmc.ncbi.nlm.nih.gov/articles/PMC8728288/	https://ngdc.cncb.ac.cn/databasecommons/database/id/7819	CNCB 注册页和论文可访问；本次原站返回 503。	整理水稻、玉米等植物实验鉴定的修饰位点与定量条件。		蛋白质翻译后修饰	多作物
+蛋白质翻译后修饰	PlantPTM 植物修饰位点预测	https://europepmc.org/article/MED/42548048	https://github.com/wky0422/PlantPTM	公开代码；模型输出为预测。	预测 N-糖基化、泛素化和赖氨酸酰化等九类蛋白质修饰位点。		蛋白质翻译后修饰	多作物
+N-糖基化	水稻糖基化、乙酰化和泛素化实验数据	https://europepmc.org/article/MED/42548048	https://proteomecentral.proteomexchange.org/?pxid=PXD078192	ProteomeXchange 指向 iProX 公开项目。	PlantPTM 论文配套的水稻质谱实验数据，可与模型预测分开使用。	PXD078192	N-糖基化；乙酰化；泛素化	水稻
+RNA 修饰	野生稻与栽培稻 MeRIP-seq 数据	https://pmc.ncbi.nlm.nih.gov/articles/PMC10768107/	https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA018161	CNCB GSA 项目链接原始测序数据。	PRMD 配套的野生稻与两个栽培稻亚种 MeRIP-seq。	PRJCA018161	RNA m6A	水稻

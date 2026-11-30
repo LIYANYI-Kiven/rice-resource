@@ -79,7 +79,7 @@ const omicsDataCategories = new Set([
   "单细胞数据", "空间转录组", "转录组", "表观与调控",
   "蛋白质组", "代谢组", "多组学研究数据", "水稻耐淹与低氧",
 ]);
-const modificationCategories = new Set(["DNA 甲基化", "组蛋白修饰", "RNA 修饰", "蛋白质翻译后修饰"]);
+const modificationCategories = new Set(["DNA 甲基化", "组蛋白修饰", "RNA 修饰", "蛋白质翻译后修饰", "N-糖基化", "O-糖基化", "赖氨酸酰化"]);
 const presets = {
   omics: new Set([...omicsDataCategories, ...modificationCategories]),
   modifications: modificationCategories,
@@ -251,6 +251,7 @@ function updateLanguage() {
     return url.href;
   };
   for (const node of topicLinks) node.href = localizedUrl(`?data=${node.dataset.topic}`);
+  document.querySelector("#stressdb-index").href = localizedUrl("stressdb.html");
   document.querySelector("#all-resources").href = localizedUrl("./");
   if (topicLink) {
     document.querySelector("#topic-title").textContent = topicLink.textContent;

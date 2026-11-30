@@ -2,7 +2,7 @@
 
 [打开资源网站](https://liyanyi-kiven.github.io/rice-resource/) · [完整 CSV](docs/catalog.csv) · [LitSense 发现记录](litsense.md) · [English website](https://liyanyi-kiven.github.io/rice-resource/?lang=en)
 
-当前收录 **49 条**。每条包含论文与独立的资源入口、访问条件和用途。覆盖水稻及可直接用于水稻数据的通用工具。以资源为记录单位，同行论文可以对应数据库、数据集或配套软件等多个入口。[下载 CSV](resources.csv)
+主目录以资源为单位，包含论文、资源入口、可用性和用途。覆盖水稻及其他作物。同一论文可以对应多个数据集、数据库或软件。[下载完整 CSV](docs/catalog.csv)
 
 ## 参考项目
 
@@ -183,3 +183,14 @@ python3 discover_repositories.py crop-stress-search.json --limit 5 --candidate-c
 - GEO 与 BioStudies 的明确 `GSE`／`E-GEOD` 镜像合为一组，源库链接分别保留。用登录号匹配已有人工目录，并保留 GEO 元数据中的 PubMed 号。其他跨库关系与样本重用仍需逐条核对。
 
 复跑 `python3 harvest_plant_stress.py plant-stress-harvest.json --rounds 3`，然后执行 `python3 build_stress_index.py plant-stress-harvest.json`。这三轮验证的是既定三库查询范围里登录号集合稳定。涉及缩写、缺失物种标签、未公开数据和其他独立仓储的研究仍可能遗漏。索引保留档案元数据，匹配关键词的未审记录可能需要剔除。
+
+
+## 2026-11-30 修饰资源与 StressDB 更新
+
+主目录由 146 条扩充至 169 条。修饰专题区分实验质谱、整合数据库及计算预测。三条水稻 N-糖基化归档来自同一篇论文，两个琥珀酰化项目分别提供原始数据和注释谱图。引用时按论文分组，获取文件时按登录号分组。水稻萌发胚与幼苗的糖基化图谱适合做组织或发育背景对照，入库条目没有把它们标作耐淹差异数据。[修饰专题](https://liyanyi-kiven.github.io/rice-resource/?data=modifications)
+
+[植物胁迫数据库专题](https://liyanyi-kiven.github.io/rice-resource/?data=stress-databases)汇集 SCIPDb、PRGdb、PncStress、PlaASDB、PlantExp 及其他整合数据库。对原站本次访问失败的 NetREx、qPTMplants，站内卡片使用可访问的数据库注册记录，并说明原站状态。
+
+[StressDB 实验索引](https://liyanyi-kiven.github.io/rice-resource/stressdb.html)收录其公开实验列表的 281 条记录。以 50、75、100 为分页大小分别取得 6、4、3 页，三轮的记录与字段哈希一致。源站标注 268 条仅元数据、10 条完整表达、3 条部分表达。列表未返回 PMID。272 条记录可从标准登录号生成原始档案入口，文件可用性和论文对应关系需要在源库核对。以实验登录号直接匹配，10 条与原胁迫总索引重合。索引分别保留两种来源，以便追溯。 [StressDB 官方说明](https://stressdb.com/about) · [分页核验记录](validation/stressdb.json)
+
+复跑 StressDB 全列表核验使用 `python3 harvest_stressdb.py`。从主表重新生成网站目录使用 `python3 build_catalog.py`。StressDB 之外的资源库、索引未标注的条件与尚未归档的研究需要继续补查。

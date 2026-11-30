@@ -1,0 +1,31 @@
+{
+  "checked": "2026-11-30",
+  "source": "https://stressdb.com/api/experiments",
+  "rounds": [
+    {
+      "page_size": 50,
+      "pages": 6,
+      "records": 281,
+      "sha256": "38f10f8bcb71b4cdc7cc99c90a76fada8dd5d49e992fe88357417e595ca8b36d"
+    },
+    {
+      "page_size": 75,
+      "pages": 4,
+      "records": 281,
+      "sha256": "38f10f8bcb71b4cdc7cc99c90a76fada8dd5d49e992fe88357417e595ca8b36d"
+    },
+    {
+      "page_size": 100,
+      "pages": 3,
+      "records": 281,
+      "sha256": "38f10f8bcb71b4cdc7cc99c90a76fada8dd5d49e992fe88357417e595ca8b36d"
+    }
+  ],
+  "data_status": {
+    "metadata_only": 268,
+    "complete_expression": 10,
+    "partial_expression": 3
+  },
+  "source_links": 272,
+  "pubmed_ids": 0
+}

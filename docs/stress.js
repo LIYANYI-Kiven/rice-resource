@@ -102,6 +102,9 @@ function applyLocale() {
     get(id).textContent = copy[id];
   }
   get("query").placeholder = copy.placeholder;
+  const stressdb = get("stressdb-index");
+  stressdb.href = locale === "en" ? "stressdb.html?lang=en" : "stressdb.html";
+  stressdb.textContent = locale === "en" ? "StressDB experiment index ↗" : "StressDB 实验索引 ↗";
   get("back").href = locale === "en" ? "./?lang=en" : "./";
   get("language").textContent = locale === "en" ? "中文" : "English";
   for (const [id, choices] of filters) {
@@ -146,8 +149,10 @@ get("language").addEventListener("click", () => {
 });
 if (new URLSearchParams(location.search).get("embedded") === "1" && window.parent !== window) {
   document.body.classList.add("embedded-stress");
-  get("audit").target = "_blank";
-  get("audit").rel = "noopener";
+  for (const id of ["audit", "stressdb-index"]) {
+    get(id).target = "_blank";
+    get(id).rel = "noopener";
+  }
   window.addEventListener("message", event => {
     if (event.origin !== location.origin || event.source !== window.parent) return;
     const next = event.data?.stressLanguage;

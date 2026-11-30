@@ -145,3 +145,26 @@ M202 与 M202(Sub1) 地上部淹没表达|Shoot expression under submergence in 
 谷子缺氮响应与氮利用转录组|Foxtail millet low-nitrogen and nitrogen-use transcriptomes|Investigate expression, nitrogen use and yield-related responses under low nitrogen.|BioProject with SRA records.
 谷子萌发期耐盐 RNA-seq|Foxtail millet salt-tolerance RNA-seq during germination|Explore expression data from a germination-stage salt-tolerance study.|BioProject RNA-seq; companion BSA-seq has a separate accession.
 谷子干旱响应转录组|Foxtail millet drought-response transcriptomes|Examine drought-responsive expression alongside protein measurements reported in the study.|BioProject lists raw RNA-seq.
+水稻幼苗 N-糖基化与 ERAD-L|Rice seedling N-glycosylation and ERAD-L|Seedling N-glycoproteins and sites, including ER quality-control components.|Public MS project, site tables and annotated spectra.
+水稻 N-糖基化配套项目 PXD054828|Rice N-glycosylation companion project PXD054828|Companion mass spectrometry deposit cited in the paper.|Public PRIDE files from the same paper as PXD048132.
+水稻 N-糖基化配套项目 PXD056001|Rice N-glycosylation companion project PXD056001|Companion mass spectrometry deposit cited in the paper.|Public PRIDE files from the same paper as PXD048132.
+萌发水稻胚 N-糖基化位点|N-glycosites in germinating rice embryos|Germinating embryo site map for developmental comparisons.|PRIDE mass spectrometry files and paper site tables.
+拟南芥 N-糖链微异质性|Arabidopsis N-glycan microheterogeneity|Compares alternative glycan forms at the same site as a reference for crops.|Public MS deposit with glycopeptide and site evidence in the paper.
+水稻蛋白 O-GlcNAc 位点图谱|Rice protein O-GlcNAc site atlas|Seedling O-GlcNAc chemoproteomics with site-level localization evidence.|PRIDE MS files and supplementary site localization confidence classes.
+水稻发育籽粒赖氨酸琥珀酰化|Lysine succinylation in developing rice seeds|Developing seed succinylation and comparison with other lysine modifications.|PRIDE raw data, with annotated spectra in PXD013664.
+水稻发育籽粒琥珀酰化注释质谱|Annotated rice seed succinylation spectra|Companion annotated spectra for the same study.|PRIDE annotated spectra, with raw data in PXD005582.
+水稻赖氨酸巴豆酰化图谱|Rice lysine crotonylation atlas|Reference for seedling proteome and histone crotonylation.|Public MS archive and paper site tables.
+水稻幼穗泛素化位点|Rice young-panicle ubiquitination sites|Indica young-panicle ubiquitinome for reproductive-stage comparisons.|Supplementary tables provide ubiquitinated peptides and sites.
+水稻干旱复水蛋白质与修饰多组学|Rice drought and rewatering proteome and PTMs|Compares expression, protein abundance and PTMs across control, drought and rewatering.|NGDC project links OMIX files; paper supplements provide quantitative tables.
+PRMD 植物 RNA 修饰数据库|PRMD Plant RNA Modification Database|Plant RNA modification catalog with m6A and other sites, search and functional annotation.|Database homepage is accessible; its associated raw sequencing project is listed separately.
+MethBank 4.0|MethBank 4.0|Cross-species single-base DNA methylation catalog including plants.|Search and access methylome datasets by species.
+SCIPDb 复合胁迫数据库|SCIPDb combined stress database|Combines literature, phenotype and expression evidence for abiotic and biotic stress combinations.|Online resource documentation and query links; bulk downloads are marked under maintenance.
+PncStress|PncStress|Curated experimentally supported miRNAs, lncRNAs and circRNAs responsive to plant stress.|The site links to search and downloads.
+NetREx 水稻胁迫共表达网络|NetREx rice stress co-expression networks|TENOR-based root and shoot responses across drought, cold, flooding and other treatments.|bio.tools registry lists the service; its original server could not be reached during this check.
+PRGdb 5.0 植物抗病基因库|PRGdb 5.0 plant disease resistance genes|Host-side resistance gene and receptor candidates for comparative analysis.|FASTA downloads distinguish reference and predicted proteins.
+PlantExp 植物表达与可变剪接|PlantExp expression and alternative splicing|Cross-species expression and splicing data for stress and development comparisons.|Online queries over uniformly processed public RNA-seq.
+PlaASDB 胁迫可变剪接|PlaASDB stress-related alternative splicing|GEO/SRA reanalysis of stress expression and alternative splicing in rice and Arabidopsis.|The download page was reachable; individual files were not checked.
+qPTMplants 植物定量修饰数据库|qPTMplants quantitative plant PTM database|Curates experimentally identified PTM sites and quantitative conditions in rice, maize and other plants.|CNCB registry and paper are accessible; the original server returned HTTP 503 during this check.
+PlantPTM 植物修饰位点预测|PlantPTM plant modification site prediction|Predicts nine protein PTM types, including N-glycosylation, ubiquitination and lysine acylation.|Public code. Model output is computational prediction.
+水稻糖基化、乙酰化和泛素化实验数据|Experimental rice glycosylation, acetylation and ubiquitination|Experimental rice mass spectrometry deposit associated with the PlantPTM paper, distinct from its predictions.|ProteomeXchange links to the public iProX project.
+野生稻与栽培稻 MeRIP-seq 数据|Wild and cultivated rice MeRIP-seq data|PRMD companion MeRIP-seq of wild rice and two cultivated rice subspecies.|The CNCB GSA project links raw sequencing records.
