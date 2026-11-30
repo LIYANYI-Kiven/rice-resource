@@ -40,6 +40,10 @@ function textElement(tag, value) {
 function makeLink(label, url) {
   const a = textElement("a", label);
   a.href = url;
+  if (document.body.classList.contains("embedded-stress")) {
+    a.target = "_blank";
+    a.rel = "noopener";
+  }
   return a;
 }
 
@@ -142,6 +146,8 @@ get("language").addEventListener("click", () => {
 });
 if (new URLSearchParams(location.search).get("embedded") === "1" && window.parent !== window) {
   document.body.classList.add("embedded-stress");
+  get("audit").target = "_blank";
+  get("audit").rel = "noopener";
   window.addEventListener("message", event => {
     if (event.origin !== location.origin || event.source !== window.parent) return;
     const next = event.data?.stressLanguage;
