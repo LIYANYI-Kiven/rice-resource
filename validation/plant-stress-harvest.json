@@ -1,0 +1,97 @@
+{
+  "sources": {
+    "GEO": [
+      {
+        "reported": 3574,
+        "retrieved": 3574,
+        "query": "txid33090[Organism:exp] AND gse[Entry Type] AND ((drought OR \"water deficit\") OR (heat OR \"high temperature\") OR (cold OR chilling OR freezing) OR (salinity OR \"salt stress\" OR NaCl) OR (flooding OR submergence OR waterlogging OR hypoxia OR anoxia) OR (\"nutrient deficiency\" OR \"nitrogen starvation\" OR \"phosphate starvation\") OR (\"disease resistance\" OR \"host resistance\" OR \"disease severity\") OR (\"insect resistance\" OR \"insect herbivory\" OR \"feeding damage\") OR (waterlogging OR submergence OR hypoxia OR anoxia OR \"oxidative stress\" OR \"heavy metal stress\" OR \"biotic stress\" OR \"abiotic stress\" OR \"nutrient limitation\" OR \"phosphate deficiency\" OR \"nitrogen deficiency\"))",
+        "round": 1,
+        "added": 3574,
+        "missing": 0,
+        "digest": "17f9c02cab79f37def8645ee8e2bc0c3e39b96e0500deb2492f1baaa65f9ecba"
+      },
+      {
+        "reported": 3574,
+        "retrieved": 3574,
+        "query": "txid33090[Organism:exp] AND gse[Entry Type] AND ((drought OR \"water deficit\") OR (heat OR \"high temperature\") OR (cold OR chilling OR freezing) OR (salinity OR \"salt stress\" OR NaCl) OR (flooding OR submergence OR waterlogging OR hypoxia OR anoxia) OR (\"nutrient deficiency\" OR \"nitrogen starvation\" OR \"phosphate starvation\") OR (\"disease resistance\" OR \"host resistance\" OR \"disease severity\") OR (\"insect resistance\" OR \"insect herbivory\" OR \"feeding damage\") OR (waterlogging OR submergence OR hypoxia OR anoxia OR \"oxidative stress\" OR \"heavy metal stress\" OR \"biotic stress\" OR \"abiotic stress\" OR \"nutrient limitation\" OR \"phosphate deficiency\" OR \"nitrogen deficiency\"))",
+        "round": 2,
+        "added": 0,
+        "missing": 0,
+        "digest": "17f9c02cab79f37def8645ee8e2bc0c3e39b96e0500deb2492f1baaa65f9ecba"
+      },
+      {
+        "reported": 3574,
+        "retrieved": 3574,
+        "query": "txid33090[Organism:exp] AND gse[Entry Type] AND ((drought OR \"water deficit\") OR (heat OR \"high temperature\") OR (cold OR chilling OR freezing) OR (salinity OR \"salt stress\" OR NaCl) OR (flooding OR submergence OR waterlogging OR hypoxia OR anoxia) OR (\"nutrient deficiency\" OR \"nitrogen starvation\" OR \"phosphate starvation\") OR (\"disease resistance\" OR \"host resistance\" OR \"disease severity\") OR (\"insect resistance\" OR \"insect herbivory\" OR \"feeding damage\") OR (waterlogging OR submergence OR hypoxia OR anoxia OR \"oxidative stress\" OR \"heavy metal stress\" OR \"biotic stress\" OR \"abiotic stress\" OR \"nutrient limitation\" OR \"phosphate deficiency\" OR \"nitrogen deficiency\"))",
+        "round": 3,
+        "added": 0,
+        "missing": 0,
+        "digest": "17f9c02cab79f37def8645ee8e2bc0c3e39b96e0500deb2492f1baaa65f9ecba"
+      }
+    ],
+    "BioStudies": [
+      {
+        "reported": 1912,
+        "retrieved": 1912,
+        "query": "(\"Oryza sativa\" OR \"Zea mays\" OR \"Triticum aestivum\" OR \"Sorghum bicolor\" OR \"Hordeum vulgare\" OR \"Setaria italica\" OR \"Glycine max\" OR \"Solanum tuberosum\" OR \"Manihot esculenta\" OR \"Ipomoea batatas\" OR \"Arabidopsis thaliana\" OR \"Brassica napus\" OR \"Gossypium hirsutum\" OR \"Solanum lycopersicum\" OR \"Medicago truncatula\" OR \"Brachypodium distachyon\") AND ((drought OR \"water deficit\") OR (heat OR \"high temperature\") OR (cold OR chilling OR freezing) OR (salinity OR \"salt stress\" OR NaCl) OR (flooding OR submergence OR waterlogging OR hypoxia OR anoxia) OR (\"nutrient deficiency\" OR \"nitrogen starvation\" OR \"phosphate starvation\") OR (\"disease resistance\" OR \"host resistance\" OR \"disease severity\") OR (\"insect resistance\" OR \"insect herbivory\" OR \"feeding damage\") OR (waterlogging OR submergence OR hypoxia OR anoxia OR \"oxidative stress\" OR \"heavy metal stress\" OR \"biotic stress\" OR \"abiotic stress\" OR \"nutrient limitation\" OR \"phosphate deficiency\" OR \"nitrogen deficiency\"))",
+        "round": 1,
+        "added": 1912,
+        "missing": 0,
+        "digest": "96977aaa46325269fef617b9d07e90e3477d545b7bcc3f88d472f5f685b743d0"
+      },
+      {
+        "reported": 1912,
+        "retrieved": 1912,
+        "query": "(\"Oryza sativa\" OR \"Zea mays\" OR \"Triticum aestivum\" OR \"Sorghum bicolor\" OR \"Hordeum vulgare\" OR \"Setaria italica\" OR \"Glycine max\" OR \"Solanum tuberosum\" OR \"Manihot esculenta\" OR \"Ipomoea batatas\" OR \"Arabidopsis thaliana\" OR \"Brassica napus\" OR \"Gossypium hirsutum\" OR \"Solanum lycopersicum\" OR \"Medicago truncatula\" OR \"Brachypodium distachyon\") AND ((drought OR \"water deficit\") OR (heat OR \"high temperature\") OR (cold OR chilling OR freezing) OR (salinity OR \"salt stress\" OR NaCl) OR (flooding OR submergence OR waterlogging OR hypoxia OR anoxia) OR (\"nutrient deficiency\" OR \"nitrogen starvation\" OR \"phosphate starvation\") OR (\"disease resistance\" OR \"host resistance\" OR \"disease severity\") OR (\"insect resistance\" OR \"insect herbivory\" OR \"feeding damage\") OR (waterlogging OR submergence OR hypoxia OR anoxia OR \"oxidative stress\" OR \"heavy metal stress\" OR \"biotic stress\" OR \"abiotic stress\" OR \"nutrient limitation\" OR \"phosphate deficiency\" OR \"nitrogen deficiency\"))",
+        "round": 2,
+        "added": 0,
+        "missing": 0,
+        "digest": "96977aaa46325269fef617b9d07e90e3477d545b7bcc3f88d472f5f685b743d0"
+      },
+      {
+        "reported": 1912,
+        "retrieved": 1912,
+        "query": "(\"Oryza sativa\" OR \"Zea mays\" OR \"Triticum aestivum\" OR \"Sorghum bicolor\" OR \"Hordeum vulgare\" OR \"Setaria italica\" OR \"Glycine max\" OR \"Solanum tuberosum\" OR \"Manihot esculenta\" OR \"Ipomoea batatas\" OR \"Arabidopsis thaliana\" OR \"Brassica napus\" OR \"Gossypium hirsutum\" OR \"Solanum lycopersicum\" OR \"Medicago truncatula\" OR \"Brachypodium distachyon\") AND ((drought OR \"water deficit\") OR (heat OR \"high temperature\") OR (cold OR chilling OR freezing) OR (salinity OR \"salt stress\" OR NaCl) OR (flooding OR submergence OR waterlogging OR hypoxia OR anoxia) OR (\"nutrient deficiency\" OR \"nitrogen starvation\" OR \"phosphate starvation\") OR (\"disease resistance\" OR \"host resistance\" OR \"disease severity\") OR (\"insect resistance\" OR \"insect herbivory\" OR \"feeding damage\") OR (waterlogging OR submergence OR hypoxia OR anoxia OR \"oxidative stress\" OR \"heavy metal stress\" OR \"biotic stress\" OR \"abiotic stress\" OR \"nutrient limitation\" OR \"phosphate deficiency\" OR \"nitrogen deficiency\"))",
+        "round": 3,
+        "added": 0,
+        "missing": 0,
+        "digest": "96977aaa46325269fef617b9d07e90e3477d545b7bcc3f88d472f5f685b743d0"
+      }
+    ],
+    "ENA": [
+      {
+        "retrieved": 1599,
+        "runs": 43267,
+        "query": "tax_tree(33090) AND (study_title=\"*drought*\" OR study_title=\"*water deficit*\" OR study_title=\"*salinity*\" OR study_title=\"*salt stress*\" OR study_title=\"*heat stress*\" OR study_title=\"*cold stress*\" OR study_title=\"*chilling*\" OR study_title=\"*waterlogging*\" OR study_title=\"*submergence*\" OR study_title=\"*hypoxia*\" OR study_title=\"*nutrient deficiency*\" OR study_title=\"*phosphate starvation*\" OR study_title=\"*disease resistance*\" OR study_title=\"*insect resistance*\" OR study_title=\"*abiotic stress*\" OR study_title=\"*oxidative stress*\" OR study_title=\"*heavy metal stress*\")",
+        "round": 1,
+        "added": 1599,
+        "missing": 0,
+        "digest": "dd47b528cf247f4fcf8af4f72e2d1826b226feaeccc9d598d1cccd089c0d84ac"
+      },
+      {
+        "retrieved": 1599,
+        "runs": 43267,
+        "query": "tax_tree(33090) AND (study_title=\"*drought*\" OR study_title=\"*water deficit*\" OR study_title=\"*salinity*\" OR study_title=\"*salt stress*\" OR study_title=\"*heat stress*\" OR study_title=\"*cold stress*\" OR study_title=\"*chilling*\" OR study_title=\"*waterlogging*\" OR study_title=\"*submergence*\" OR study_title=\"*hypoxia*\" OR study_title=\"*nutrient deficiency*\" OR study_title=\"*phosphate starvation*\" OR study_title=\"*disease resistance*\" OR study_title=\"*insect resistance*\" OR study_title=\"*abiotic stress*\" OR study_title=\"*oxidative stress*\" OR study_title=\"*heavy metal stress*\")",
+        "round": 2,
+        "added": 0,
+        "missing": 0,
+        "digest": "dd47b528cf247f4fcf8af4f72e2d1826b226feaeccc9d598d1cccd089c0d84ac"
+      },
+      {
+        "retrieved": 1599,
+        "runs": 43267,
+        "query": "tax_tree(33090) AND (study_title=\"*drought*\" OR study_title=\"*water deficit*\" OR study_title=\"*salinity*\" OR study_title=\"*salt stress*\" OR study_title=\"*heat stress*\" OR study_title=\"*cold stress*\" OR study_title=\"*chilling*\" OR study_title=\"*waterlogging*\" OR study_title=\"*submergence*\" OR study_title=\"*hypoxia*\" OR study_title=\"*nutrient deficiency*\" OR study_title=\"*phosphate starvation*\" OR study_title=\"*disease resistance*\" OR study_title=\"*insect resistance*\" OR study_title=\"*abiotic stress*\" OR study_title=\"*oxidative stress*\" OR study_title=\"*heavy metal stress*\")",
+        "round": 3,
+        "added": 0,
+        "missing": 0,
+        "digest": "dd47b528cf247f4fcf8af4f72e2d1826b226feaeccc9d598d1cccd089c0d84ac"
+      }
+    ]
+  },
+  "records": 7085,
+  "groups": 6269,
+  "matched_groups": 37,
+  "previous_matrix_records": 429,
+  "previous_matrix_records_found": 429,
+  "previous_matrix_missing": []
+}

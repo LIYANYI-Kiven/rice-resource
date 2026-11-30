@@ -170,3 +170,16 @@ python3 discover_repositories.py crop-stress-search.json --limit 5 --candidate-c
 ```
 
 [每组查询统计](validation/crop-stress-matrix.json)。数据库返回的候选需要复核处理设计、物种与论文关系，词汇和数据库索引也会影响覆盖范围。
+
+## 植物胁迫数据总索引
+
+[双语总索引](https://liyanyi-kiven.github.io/rice-resource/stress.html) · [下载索引 CSV](https://liyanyi-kiven.github.io/rice-resource/plant-stress-index.csv)
+
+2026-11-30 完成 GEO、EMBL-EBI BioStudies/ArrayExpress、ENA 的三轮全结果检索。与上一次作物 × 胁迫候选矩阵交叉检查，该矩阵中的 429 个来源与登录号组合均可在总索引找到。详见[逐轮检索记录](validation/plant-stress-harvest.json)。
+
+- GEO 以绿植物分类树、Series 类型和胁迫词组检索，按 Entrez History 分页。
+- BioStudies 在 ArrayExpress 集合中按 16 个具名作物和模式植物及胁迫词组检索并分页。
+- ENA 以绿植物分类树与项目标题中的胁迫词组检索测序运行，聚合到项目登录号。
+- GEO 与 BioStudies 的明确 `GSE`／`E-GEOD` 镜像合为一组，源库链接分别保留。用登录号匹配已有人工目录，并保留 GEO 元数据中的 PubMed 号。其他跨库关系与样本重用仍需逐条核对。
+
+复跑 `python3 harvest_plant_stress.py plant-stress-harvest.json --rounds 3`，然后执行 `python3 build_stress_index.py plant-stress-harvest.json`。这三轮验证的是既定三库查询范围里登录号集合稳定。涉及缩写、缺失物种标签、未公开数据和其他独立仓储的研究仍可能遗漏。索引保留档案元数据，匹配关键词的未审记录可能需要剔除。

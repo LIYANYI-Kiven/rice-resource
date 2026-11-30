@@ -141,6 +141,7 @@ function updateLanguage() {
   const useEnglish = locale === "en";
   document.documentElement.lang = locale;
   document.title = translate("heading");
+  document.querySelector("#stress-index").href = useEnglish ? "stress.html?lang=en" : "stress.html";
   language.textContent = useEnglish ? "中文" : "English";
   language.lang = useEnglish ? "zh-CN" : "en";
   for (const [node, label] of staticLabels) {
