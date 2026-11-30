@@ -10,6 +10,7 @@ const labels = {
     "omics-label":"组学类型","all-omics":"全部类型",transcriptomics:"转录组",proteomics:"蛋白质组",metabolomics:"代谢组",
     metadata_only:"仅元数据",complete_expression:"完整表达",partial_expression:"部分表达",
     conflict:"原始档案登录号与 StressDB 描述不符",noArchive:"缺少可核对的原始档案入口",
+    catalogSearch:"用同一关键词搜资源目录 ↗",openSearch:"在独立页打开当前检索 ↗",empty:"没有匹配的档案。可清除筛选或更换关键词。",
     count:(n,total)=>`${n} / ${total} 个分组`},
   en: {back:"Main catalog ↗",title:"Plant Stress Dataset Index",intro:"Search records from GEO, BioStudies, ENA and StressDB.",
     "query-label":"Keyword","source-label":"Source","review-label":"Review status",all:"All sources","all-review":"All statuses",
@@ -20,10 +21,9 @@ const labels = {
     "omics-label":"Omics type","all-omics":"All types",transcriptomics:"Transcriptomics",proteomics:"Proteomics",metabolomics:"Metabolomics",
     metadata_only:"Metadata only",complete_expression:"Complete expression",partial_expression:"Partial expression",
     conflict:"Archive accession conflicts with the StressDB description",noArchive:"No source archive link",
+    catalogSearch:"Search the resource catalog for this query ↗",openSearch:"Open this search on a standalone page ↗",empty:"No matching archives. Clear filters or try a different query.",
     count:(n,total)=>`${n} / ${total} groups`},
 };
-const aliases = {水稻:"Oryza", 玉米:"Zea", 小麦:"Triticum", 高粱:"Sorghum", 大麦:"Hordeum", 大豆:"Glycine", 干旱:"drought",
-  高温:"heat", 低温:"cold", 盐:"salt", 低氧:"hypoxia", 渍水:"waterlogging", 淹没:"submergence", 耐淹:"submergence"};
 const get = id => document.getElementById(id);
 const pageSize = 30;
 const groups = new Map();
@@ -32,6 +32,10 @@ let page = 0;
 let loadState = "loading";
 const filters = [["crop", stressCrops], ["topic", stressTopics]];
 const groupTags = new Map();
+const indexedGroups = [];
+const facetSelects = Object.fromEntries(["crop", "topic", "source", "omics", "review"].map(id => [id, get(id)]));
+const query = get("query");
+const embedded = new URLSearchParams(location.search).get("embedded") === "1" && window.parent !== window;
 const shortcuts = [
   ["quickFlood", "rice", "flood"], ["quickDrought", "maize", "drought"],
   ["quickSalt", "wheat", "salt"], ["reset", "", ""],
@@ -60,25 +64,25 @@ function render() {
     get("prev").disabled = get("next").disabled = true;
     return;
   }
-  const tokens = get("query").value.trim().split(/\s+/).filter(Boolean).map(t => (Object.hasOwn(aliases, t) ? aliases[t] : t).toLowerCase());
-  const source = get("source").selectedIndex ? get("source").value : "";
-  const review = get("review").value;
-  const omics = get("omics").value;
-  const crop = get("crop").value;
-  const topic = get("topic").value;
-  const matches = [...groups.values()].filter(records => {
-    const tags = groupTags.get(records[0].group);
-    if ((crop && !tags.crops.includes(crop)) || (topic && !tags.topics.includes(topic))) return false;
-    const search = records.map(r => [r.title,r.accession,r.catalog_name,r.catalog_name_en,r.species,r.stress_type,r.experiment_id,r.external_id,r.archive,r.omics_type].join(" ")).join(" ").toLowerCase();
-    const hasPaper = records.some(r => r.catalog_paper);
-    return (!source || records.some(r => r.source === source)) &&
-      (!omics || records.some(r => r.omics_type === omics)) &&
-      (review === "" || (review === "yes") === hasPaper) && tokens.every(t => search.includes(t));
+  const raw = query.value.trim();
+  const terms = resourceSearch.compile(raw);
+  const qualified = indexedGroups.flatMap(item => {
+    const score = resourceSearch.score(item.index, terms, raw);
+    return score < 0 ? [] : [{ ...item, score }];
   });
+  const matches = resourceSearch.applyFacets(facetSelects, qualified)
+    .sort((a, b) => b.score - a.score).map(item => item.records);
+  const catalog = get("catalog-search");
+  catalog.hidden = !raw;
+  catalog.href = resourceSearch.updateUrl(new URL("./", location.href), { q: raw, lang: locale === "en" ? "en" : "" });
+  get("open-search").hidden = !embedded;
+  get("open-search").href = searchUrl(new URL("stress.html", location.href));
   get("count").textContent = copy.count(matches.length, groups.size);
   get("prev").disabled = page === 0;
   get("next").disabled = (page + 1) * pageSize >= matches.length;
+  get("page-position").textContent = matches.length ? `${page + 1} / ${Math.ceil(matches.length / pageSize)}` : "";
   const fragment = document.createDocumentFragment();
+  if (!matches.length) fragment.append(textElement("p", copy.empty));
   for (const records of matches.slice(page * pageSize, (page + 1) * pageSize)) {
     const reviewed = records.find(r => r.catalog_paper);
     const first = reviewed || records[0];
@@ -126,7 +130,9 @@ function applyLocale() {
   for (const id of ["back","title","intro","query-label","source-label","omics-label","all-omics","transcriptomics","proteomics","metabolomics","review-label","crop-label","topic-label","all-crops","all-topics","all","all-review","reviewed","candidate","download","prev","next","note","audit"]) {
     get(id).textContent = copy[id];
   }
-  get("query").placeholder = copy.placeholder;
+  query.placeholder = copy.placeholder;
+  get("catalog-search").textContent = copy.catalogSearch;
+  get("open-search").textContent = copy.openSearch;
   const stressdb = get("stressdb-index");
   stressdb.href = locale === "en" ? "stressdb.html?lang=en" : "stressdb.html";
   stressdb.textContent = locale === "en" ? "StressDB experiment index ↗" : "StressDB 实验索引 ↗";
@@ -134,6 +140,11 @@ function applyLocale() {
   get("language").textContent = locale === "en" ? "中文" : "English";
   for (const [id, choices] of filters) {
     for (const [key, zh, en] of choices) get(`${id}-${key}`).textContent = locale === "en" ? en : zh;
+  }
+  for (const select of Object.values(facetSelects)) {
+    for (const option of select.options) {
+      option.dataset.label = copy[option.id] || option.dataset.label || option.textContent;
+    }
   }
   for (const [key] of shortcuts) get(key).textContent = copy[key];
   render();
@@ -155,14 +166,24 @@ for (const [key, crop, topic] of shortcuts) {
     get("crop").value = crop;
     get("topic").value = topic;
     get("query").value = get("source").value = get("review").value = get("omics").value = "";
-    page = 0;
-    render();
+    searchChanged();
   });
   get("stress-shortcuts").append(button);
 }
 
-get("query").addEventListener("input", () => { page = 0; render(); });
-for (const id of ["source","review","crop","topic","omics"]) get(id).addEventListener("change", () => { page = 0; render(); });
+function searchUrl(url) {
+  const fields = Object.fromEntries(Object.entries(facetSelects).map(([key, field]) => [key, field.value]));
+  return resourceSearch.updateUrl(url, { ...fields, q: query.value.trim(), lang: locale === "en" ? "en" : "" });
+}
+
+function searchChanged() {
+  page = 0;
+  history.replaceState(null, "", searchUrl(new URL(location.href)));
+  render();
+}
+
+query.addEventListener("input", searchChanged);
+for (const select of Object.values(facetSelects)) select.addEventListener("change", searchChanged);
 get("prev").addEventListener("click", () => { page -= 1; render(); });
 get("next").addEventListener("click", () => { page += 1; render(); });
 get("language").addEventListener("click", () => {
@@ -172,9 +193,9 @@ get("language").addEventListener("click", () => {
   history.replaceState(null,"",url);
   applyLocale();
 });
-if (new URLSearchParams(location.search).get("embedded") === "1" && window.parent !== window) {
+if (embedded) {
   document.body.classList.add("embedded-stress");
-  for (const id of ["audit", "stressdb-index"]) {
+  for (const id of ["audit", "stressdb-index", "open-search", "catalog-search"]) {
     get(id).target = "_blank";
     get(id).rel = "noopener";
   }
@@ -186,12 +207,7 @@ if (new URLSearchParams(location.search).get("embedded") === "1" && window.paren
     applyLocale();
   });
 }
-const initial = new URLSearchParams(location.search);
-for (const id of ["source", "omics"]) {
-  if ([...get(id).options].some(option => option.value === initial.get(id))) {
-    get(id).value = initial.get(id);
-  }
-}
+resourceSearch.restore({ query, selects: facetSelects });
 applyLocale();
 fetch("plant-stress-data.json").then(response => {
   if (!response.ok) throw new Error(response.status);
@@ -203,9 +219,28 @@ fetch("plant-stress-data.json").then(response => {
   }
   for (const [group, records] of groups) {
     const names = records.map(row => `${row.title} ${row.catalog_name} ${row.catalog_name_en} ${row.species || ""} ${row.stress_type || ""}`).join(" ");
-    groupTags.set(group, {
-      crops: stressCrops.filter(([, , , pattern]) => pattern.test(names)).map(([key]) => key),
-      topics: stressTopics.filter(([, , , pattern]) => pattern.test(names)).map(([key]) => key),
+    const tags = Object.fromEntries(filters.map(([key, options]) => [
+      key, options.filter(([, , , pattern]) => pattern.test(names)).map(([value]) => value),
+    ]));
+    groupTags.set(group, { crops: tags.crop, topics: tags.topic });
+    const tagLabels = filters.flatMap(([key, options]) => options.filter(([value]) => tags[key].includes(value))
+      .flatMap(([, zh, en]) => [zh, en]));
+    indexedGroups.push({
+      records,
+      index: resourceSearch.documentFor({
+        ids: records.flatMap(row => [row.accession, row.external_id, row.experiment_id]),
+        titles: records.flatMap(row => [row.title, row.catalog_name, row.catalog_name_en]),
+        fields: [...tagLabels, ...records.flatMap(row => [
+          row.accession, row.external_id, row.experiment_id, row.species, row.stress_type, row.archive,
+          row.source, row.omics_type, row.pubmed,
+        ])],
+      }),
+      facets: {
+        ...tags,
+        source: records.map(row => row.source),
+        omics: records.map(row => row.omics_type).filter(Boolean),
+        review: [records.some(row => row.catalog_paper) ? "yes" : "no"],
+      },
     });
   }
   loadState = "";

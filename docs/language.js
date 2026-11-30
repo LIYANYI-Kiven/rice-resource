@@ -1,6 +1,8 @@
 "use strict";
 
 const english = {
+  relevance: "Best match", examples: "Try", exampleFlood: "rice flooding", exampleGlyco: "glycosylation",
+  searchStress: "Search stress archives for this query ↗",
   dataTopics: "Data by topic", singleCellData: "Single-cell data", spatialData: "Spatial transcriptomics",
   stressMultiomics: "Stress-related multi-omics", atacData: "ATAC data", pangenomeData: "Pangenome data",
   backToCatalog: "← All resources", subcategory: "Dataset subtype", allSubtypes: "All subtypes",

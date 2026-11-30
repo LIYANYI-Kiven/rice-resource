@@ -10,6 +10,13 @@
 - CSIC 等团队的植物育种资源教程和 PuckerLab 的工具项目提供按分析步骤组织的参考结构。[植物育种资源教程](https://github.com/eead-csic-compbio/bioinformatics) · [FunctionalAnnotation](https://github.com/PuckerLab/FunctionalAnnotation)
 - PyRice 展示一个基因跨多个水稻数据库联查的实现，适合作为基因 ID 和注释来源核对的参考。[PyRice](https://github.com/SouthGreenPlatform/PyRice)
 
+## 搜索与筛选设计参考
+
+- EMBL-EBI Expression Atlas 的植物实验页与检索帮助展示了按物种、实验条件筛选及同义词扩展的做法。本项目使用轻量的中英文词表，例如将「水稻耐淹」拆为物种与处理条件检索。 [植物实验页](https://www.ebi.ac.uk/gxa/plant/experiments) · [检索帮助](https://ebi-gene-expression-group.github.io/atlas-help-pages/help-page.html)
+- NCBI GEO DataSets 把登录号、物种和数据类型作为独立字段。本项目按完整登录号精确匹配，并支持全角字符及编号前缀后的空格。 [GEO 检索指南](https://www.ncbi.nlm.nih.gov/geo/info/qqtutorial.html)
+- CZ CELLxGENE Discover 的开源数据门户按元数据组合筛选并保留数据来源。本项目在筛选菜单显示当前可命中的数量，并通过 URL 保存检索条件。 [开源门户](https://github.com/chanzuckerberg/single-cell-data-portal)
+- PyRice 将多个水稻数据库的查询结果统一输出。本项目在整理目录和档案索引间传递同一关键词，便于在两个证据范围内检索。 [PyRice](https://github.com/SouthGreenPlatform/PyRice)
+
 ## 链接检查
 
 2026-11-28 从执行环境对论文链接和资源入口发起 GET 并跟随重定向。主表两侧均收到 HTTP 200。对于出版社限制的页面，优先改用同一论文的公开存档或文献记录。论文入口可能是全文或摘要记录。网页可达、文件可下载、软件可运行和需要登录分别记录；本次未对全部文件逐一下载，也未逐一运行软件。[待复核链接](pending.md)

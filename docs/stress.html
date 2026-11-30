@@ -6,6 +6,7 @@
   <title>植物胁迫数据索引</title>
   <link rel="stylesheet" href="style.css">
   <script src="stress-topics.js" defer></script>
+  <script src="search.js" defer></script>
   <script src="stress.js" defer></script>
 </head>
 <body>
@@ -21,13 +22,17 @@
       <label><span id="query-label">关键词</span><input id="query" type="search" placeholder="登录号、物种或胁迫"></label>
       <label><span id="crop-label">作物</span><select id="crop"><option value="" id="all-crops">全部作物</option></select></label>
       <label><span id="topic-label">胁迫类型</span><select id="topic"><option value="" id="all-topics">全部胁迫</option></select></label>
-      <label><span id="source-label">来源</span><select id="source"><option id="all">全部来源</option><option>GEO</option><option>BioStudies</option><option>ENA</option><option>StressDB</option></select></label>
+      <label><span id="source-label">来源</span><select id="source"><option id="all" value="">全部来源</option><option value="GEO">GEO</option><option value="BioStudies">BioStudies</option><option value="ENA">ENA</option><option value="StressDB">StressDB</option></select></label>
       <label><span id="omics-label">组学类型</span><select id="omics"><option id="all-omics" value="">全部类型</option><option id="transcriptomics" value="transcriptomics">转录组</option><option id="proteomics" value="proteomics">蛋白质组</option><option id="metabolomics" value="metabolomics">代谢组</option></select></label>
       <label><span id="review-label">核对状态</span><select id="review"><option value="" id="all-review">全部状态</option><option value="yes" id="reviewed">已匹配主目录</option><option value="no" id="candidate">待核对候选</option></select></label>
     </section>
-    <div class="results-bar"><h2 id="count" aria-live="polite"></h2><a id="download" href="plant-stress-index.csv" download>下载索引 CSV ↓</a></div>
+    <div class="results-bar"><h2 id="count" aria-live="polite"></h2><div class="result-actions">
+      <a id="catalog-search" href="./" hidden>用同一关键词搜资源目录 ↗</a>
+      <a id="open-search" href="stress.html" hidden>在独立页打开当前检索 ↗</a>
+      <a id="download" href="plant-stress-index.csv" download>下载索引 CSV ↓</a>
+    </div></div>
     <section id="results"></section>
-    <div class="results-bar" style="margin-top:16px"><button id="prev" type="button">上一页</button><button id="next" type="button">下一页</button></div>
+    <div class="results-bar" style="margin-top:16px"><button id="prev" type="button">上一页</button><span id="page-position"></span><button id="next" type="button">下一页</button></div>
   </main>
   <footer class="wrap"><p id="note">档案检索命中需要核对实验设计。不同项目与子系列仍可能重叠。</p><a id="audit" href="https://github.com/LIYANYI-Kiven/rice-resource/blob/main/validation/plant-stress-harvest.json">逐轮检索记录 ↗</a></footer>
 </body>
