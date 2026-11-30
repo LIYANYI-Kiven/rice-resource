@@ -137,16 +137,69 @@ document.querySelector("#clear").addEventListener("click", () => {
   order.value = "desc";
   render();
 });
+const tabs = [...document.querySelectorAll(".view-tabs [role=tab]")];
+const stressPanel = document.querySelector("#stress-panel");
+let stressFrame;
+let stressResizeObserver;
+
+function syncStressLanguage() {
+  if (!stressFrame) return;
+  stressFrame.title = document.querySelector("#stress-tab").textContent;
+  stressFrame.contentWindow?.postMessage({ stressLanguage: locale }, location.origin);
+}
+
+function selectTab(tab, updateUrl = false) {
+  for (const item of tabs) {
+    const selected = item === tab;
+    item.setAttribute("aria-selected", selected);
+    item.tabIndex = selected ? 0 : -1;
+    document.getElementById(item.getAttribute("aria-controls")).hidden = !selected;
+  }
+  const showStress = tab.id === "stress-tab";
+  if (showStress && !stressFrame) {
+    stressFrame = document.createElement("iframe");
+    stressFrame.title = tab.textContent;
+    stressFrame.src = locale === "en" ? "stress.html?embedded=1&lang=en" : "stress.html?embedded=1";
+    stressFrame.addEventListener("load", () => {
+      syncStressLanguage();
+      stressResizeObserver?.disconnect();
+      const body = stressFrame.contentDocument.body;
+      stressResizeObserver = new ResizeObserver(() => {
+        if (!stressPanel.hidden) stressFrame.style.height = Math.ceil(body.getBoundingClientRect().height) + "px";
+      });
+      stressResizeObserver.observe(body);
+    });
+    stressPanel.append(stressFrame);
+  }
+  if (updateUrl) {
+    const url = new URL(location.href);
+    if (showStress) url.searchParams.set("view", "stress");
+    else url.searchParams.delete("view");
+    history.replaceState(null, "", url);
+  }
+}
+
+for (const [index, tab] of tabs.entries()) {
+  tab.addEventListener("click", () => selectTab(tab, true));
+  tab.addEventListener("keydown", event => {
+    const next = { ArrowLeft: 1 - index, ArrowRight: 1 - index, Home: 0, End: tabs.length - 1 }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next], true);
+  });
+}
+
 function updateLanguage() {
   const useEnglish = locale === "en";
   document.documentElement.lang = locale;
   document.title = translate("heading");
-  document.querySelector("#stress-index").href = useEnglish ? "stress.html?lang=en" : "stress.html";
   language.textContent = useEnglish ? "中文" : "English";
   language.lang = useEnglish ? "zh-CN" : "en";
   for (const [node, label] of staticLabels) {
     node.textContent = useEnglish ? translate(node.dataset.i18n) : label;
   }
+  syncStressLanguage();
   query.placeholder = translate("placeholder");
   quick.setAttribute("aria-label", translate("quickLabel"));
   document.querySelector(".controls").setAttribute("aria-label", translate("controlsLabel"));
@@ -168,3 +221,4 @@ language.addEventListener("click", () => {
 });
 
 updateLanguage();
+selectTab(tabs[Number(new URLSearchParams(location.search).get("view") === "stress")]);

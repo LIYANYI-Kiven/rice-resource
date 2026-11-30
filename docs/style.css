@@ -33,3 +33,11 @@ footer{padding:26px 0 34px;color:var(--muted);font-size:.9rem}
 #language{border:1px solid #9db7a5;border-radius:6px;background:#204e3e;color:#fff;padding:2px 10px}
 .stress-controls{grid-template-columns:2fr repeat(4,minmax(0,1fr))}
 @media(max-width:720px){.stress-controls{grid-template-columns:1fr 1fr}}
+.view-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.view-tabs button{border:1px solid #9db7a5;border-radius:6px;background:#204e3e;color:white;padding:8px 14px}
+.view-tabs button[aria-selected=true]{background:#dce9bc;color:#19372c;font-weight:700}
+#quick{padding-top:20px}
+#stress-panel iframe{display:block;width:100%;min-height:20rem;border:0}
+.embedded-stress .hero{background:transparent;color:var(--ink);padding:20px 0 0;border:0}
+.embedded-stress .hero .top,.embedded-stress .hero h1{display:none}
+.embedded-stress .hero p{color:var(--muted);margin-bottom:12px}

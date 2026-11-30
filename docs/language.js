@@ -23,7 +23,7 @@ const english = {
   "水稻耐淹与低氧": "Rice flooding and low oxygen",
   "复合胁迫": "Combined stress", "大豆": "Soybean", "马铃薯": "Potato", "甘薯": "Sweet potato", "木薯": "Cassava", "谷子": "Foxtail millet",
   stressCandidates: "Crop-by-stress candidate matrix ↓",
-  stressIndex: "Plant stress dataset index ↗",
+  catalogTab: "Resource catalog", stressTab: "Plant stress datasets",
   "非生物胁迫": "Abiotic stress", "病虫害抗性": "Disease and pest resistance",
   "高产稳产与品质": "Yield, stability and quality", "表达与调控": "Expression and regulation",
   "种质、变异与泛基因组": "Germplasm, variation and pangenomes",

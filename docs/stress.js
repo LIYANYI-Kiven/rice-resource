@@ -140,6 +140,16 @@ get("language").addEventListener("click", () => {
   history.replaceState(null,"",url);
   applyLocale();
 });
+if (new URLSearchParams(location.search).get("embedded") === "1" && window.parent !== window) {
+  document.body.classList.add("embedded-stress");
+  window.addEventListener("message", event => {
+    if (event.origin !== location.origin || event.source !== window.parent) return;
+    const next = event.data?.stressLanguage;
+    if (next !== "en" && next !== "zh-CN") return;
+    locale = next === "en" ? "en" : "zh";
+    applyLocale();
+  });
+}
 applyLocale();
 fetch("plant-stress-data.json").then(response => {
   if (!response.ok) throw new Error(response.status);
