@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>植物胁迫数据索引</title>
   <link rel="stylesheet" href="style.css">
+  <script src="stress-topics.js" defer></script>
   <script src="stress.js" defer></script>
 </head>
 <body>
@@ -12,10 +13,13 @@
     <div class="top"><a id="back" href="./">返回主目录 ↗</a><button id="language" type="button">English</button></div>
     <h1 id="title">植物胁迫数据索引</h1>
     <p id="intro">检索 GEO、BioStudies 和 ENA 的档案记录，按登录号打开源库。</p>
+    <nav id="stress-shortcuts" aria-label="专题"></nav>
   </div></header>
   <main class="wrap">
-    <section class="controls" aria-label="筛选">
+    <section class="controls stress-controls" aria-label="筛选">
       <label><span id="query-label">关键词</span><input id="query" type="search" placeholder="登录号、物种或胁迫"></label>
+      <label><span id="crop-label">作物</span><select id="crop"><option value="" id="all-crops">全部作物</option></select></label>
+      <label><span id="topic-label">胁迫类型</span><select id="topic"><option value="" id="all-topics">全部胁迫</option></select></label>
       <label><span id="source-label">来源</span><select id="source"><option id="all">全部来源</option><option>GEO</option><option>BioStudies</option><option>ENA</option></select></label>
       <label><span id="review-label">核对状态</span><select id="review"><option value="" id="all-review">全部状态</option><option value="yes" id="reviewed">已匹配主目录</option><option value="no" id="candidate">待核对候选</option></select></label>
     </section>
