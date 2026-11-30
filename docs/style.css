@@ -53,3 +53,5 @@ footer{padding:26px 0 34px;color:var(--muted);font-size:.9rem}
 .topic-group>h3{margin-bottom:10px}
 .topic-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(max-width:720px){.data-topics nav{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-cards{grid-template-columns:1fr}}
+
+@media(min-width:721px){.stress-controls:has(#omics){grid-template-columns:2fr repeat(5,minmax(0,1fr))}}

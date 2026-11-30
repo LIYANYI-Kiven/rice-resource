@@ -40,6 +40,10 @@ function render() {
     const details = element("p", [row.experiment_id, row.species, label(row.stress_type), row.source, label(row.data_status)].filter(Boolean).join(" · "));
     details.className = "meta";
     card.append(details);
+    if (row.link_status === "accession_conflict") {
+      const warning = message("原始档案登录号与 StressDB 描述不符", "Archive accession conflicts with the StressDB description");
+      card.append(element("p", `${warning} (${row.external_id})`));
+    }
     if (row.source_url) {
       const link = element("a", message("打开原始档案 ↗", "Open source archive ↗"));
       link.href = row.source_url;

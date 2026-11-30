@@ -11,6 +11,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://stressdb.com"
+# GEO series titles contradict the species and experiment claims in StressDB.
+GEO_CONFLICTS = {"GSE12345", "GSE23456", "GSE34567", "GSE45678", "GSE56789"}
 FIELDS = ("experiment_id", "title", "species", "stress", "stress_type", "tissue",
           "platform", "source", "external_id", "publication_pmid", "sample_count",
           "genotype", "data_status", "study_scope")
@@ -69,12 +71,14 @@ def main():
     if len({run["sha256"] for run in rounds}) != 1:
         raise ValueError("StressDB snapshots differ")
     for row in rows:
-        row["source_url"] = source_url(row)
+        conflict = row["external_id"] in GEO_CONFLICTS
+        row["link_status"] = "accession_conflict" if conflict else ""
+        row["source_url"] = "" if conflict else source_url(row)
     stamp = datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
     output = {"checked": stamp, "rows": rows}
     (ROOT / "docs/stressdb.json").write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n")
     with (ROOT / "docs/stressdb.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=(*FIELDS, "source_url"), lineterminator="\n")
+        writer = csv.DictWriter(handle, fieldnames=(*FIELDS, "link_status", "source_url"), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     audit = {"checked": stamp, "source": f"{SITE}/api/experiments", "rounds": rounds,

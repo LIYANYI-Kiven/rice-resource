@@ -12,7 +12,7 @@
   <header class="hero"><div class="wrap">
     <div class="top"><a id="back" href="./">返回主目录 ↗</a><button id="language" type="button">English</button></div>
     <h1 id="title">植物胁迫数据索引</h1>
-    <p id="intro">检索 GEO、BioStudies 和 ENA 的档案记录，按登录号打开源库。</p>
+    <p id="intro">检索 GEO、BioStudies、ENA 和 StressDB 的记录。</p>
     <nav id="stress-shortcuts" aria-label="专题"></nav>
   </div></header>
   <main class="wrap">
@@ -21,7 +21,8 @@
       <label><span id="query-label">关键词</span><input id="query" type="search" placeholder="登录号、物种或胁迫"></label>
       <label><span id="crop-label">作物</span><select id="crop"><option value="" id="all-crops">全部作物</option></select></label>
       <label><span id="topic-label">胁迫类型</span><select id="topic"><option value="" id="all-topics">全部胁迫</option></select></label>
-      <label><span id="source-label">来源</span><select id="source"><option id="all">全部来源</option><option>GEO</option><option>BioStudies</option><option>ENA</option></select></label>
+      <label><span id="source-label">来源</span><select id="source"><option id="all">全部来源</option><option>GEO</option><option>BioStudies</option><option>ENA</option><option>StressDB</option></select></label>
+      <label><span id="omics-label">组学类型</span><select id="omics"><option id="all-omics" value="">全部类型</option><option id="transcriptomics" value="transcriptomics">转录组</option><option id="proteomics" value="proteomics">蛋白质组</option><option id="metabolomics" value="metabolomics">代谢组</option></select></label>
       <label><span id="review-label">核对状态</span><select id="review"><option value="" id="all-review">全部状态</option><option value="yes" id="reviewed">已匹配主目录</option><option value="no" id="candidate">待核对候选</option></select></label>
     </section>
     <div class="results-bar"><h2 id="count" aria-live="polite"></h2><a id="download" href="plant-stress-index.csv" download>下载索引 CSV ↓</a></div>

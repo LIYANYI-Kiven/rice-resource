@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-30",
+  "imported": 281,
+  "matched_archive_rows": 10,
+  "source_link_conflicts": [
+    "GSE12345",
+    "GSE23456",
+    "GSE34567",
+    "GSE45678",
+    "GSE56789"
+  ],
+  "omics_types": {
+    "transcriptomics": 15,
+    "unspecified": 115,
+    "proteomics": 144,
+    "metabolomics": 7
+  },
+  "total_rows": 7366,
+  "total_groups": 6540
+}

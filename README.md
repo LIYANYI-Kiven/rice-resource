@@ -191,6 +191,6 @@ python3 discover_repositories.py crop-stress-search.json --limit 5 --candidate-c
 
 [植物胁迫数据库专题](https://liyanyi-kiven.github.io/rice-resource/?data=stress-databases)汇集 SCIPDb、PRGdb、PncStress、PlaASDB、PlantExp 及其他整合数据库。对原站本次访问失败的 NetREx、qPTMplants，站内卡片使用可访问的数据库注册记录，并说明原站状态。
 
-[StressDB 实验索引](https://liyanyi-kiven.github.io/rice-resource/stressdb.html)收录其公开实验列表的 281 条记录。以 50、75、100 为分页大小分别取得 6、4、3 页，三轮的记录与字段哈希一致。源站标注 268 条仅元数据、10 条完整表达、3 条部分表达。列表未返回 PMID。272 条记录可从标准登录号生成原始档案入口，文件可用性和论文对应关系需要在源库核对。以实验登录号直接匹配，10 条与原胁迫总索引重合。索引分别保留两种来源，以便追溯。 [StressDB 官方说明](https://stressdb.com/about) · [分页核验记录](validation/stressdb.json)
+[StressDB 实验索引](https://liyanyi-kiven.github.io/rice-resource/stressdb.html)收录其公开实验列表的 281 条记录。以 50、75、100 为分页大小分别取得 6、4、3 页，三轮的记录与字段哈希一致。源站标注 268 条仅元数据、10 条完整表达、3 条部分表达。列表未返回 PMID。StressDB 数据也已并入植物胁迫数据总索引。按档案登录号将 10 条记录归入原有分组，其余 271 条各自成组。267 条记录可从标准登录号生成原始档案入口，文件及论文对应关系请在源库核对。5 条 GEO 登录号经 GEO 系列标题核对属于非植物研究，保留原始元数据并停用错误链接（GSE12345、GSE23456、GSE34567、GSE45678、GSE56789）。[整合审计](validation/stressdb-integration.json) [StressDB 官方说明](https://stressdb.com/about) · [分页核验记录](validation/stressdb.json)
 
-复跑 StressDB 全列表核验使用 `python3 harvest_stressdb.py`。从主表重新生成网站目录使用 `python3 build_catalog.py`。StressDB 之外的资源库、索引未标注的条件与尚未归档的研究需要继续补查。
+复跑 StressDB 全列表核验依次执行 `python3 harvest_stressdb.py` 和 `python3 merge_stressdb.py`。重建三库胁迫索引的脚本也会复用当前 StressDB 快照。从主表重新生成网站目录使用 `python3 build_catalog.py`。StressDB 之外的资源库、索引未标注的条件与尚未归档的研究需要继续补查。

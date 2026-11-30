@@ -251,7 +251,14 @@ function updateLanguage() {
     return url.href;
   };
   for (const node of topicLinks) node.href = localizedUrl(`?data=${node.dataset.topic}`);
-  document.querySelector("#stressdb-index").href = localizedUrl("stressdb.html");
+  document.querySelector("#stressdb-index").href = localizedUrl("stress.html?source=StressDB");
+  const related = document.querySelector("#related-stress-data");
+  related.hidden = !["stress-multiomics", "stress-databases"].includes(requestedTopic);
+  for (const node of related.querySelectorAll("a")) {
+    const href = new URL(node.href);
+    href.searchParams.delete("lang");
+    node.href = localizedUrl(href);
+  }
   document.querySelector("#all-resources").href = localizedUrl("./");
   if (topicLink) {
     document.querySelector("#topic-title").textContent = topicLink.textContent;

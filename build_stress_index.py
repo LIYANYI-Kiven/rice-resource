@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 import sys
 
+from merge_stressdb import publish
+
 ROOT = Path(__file__).resolve().parent
 snapshot = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 with (ROOT / "docs/catalog.csv").open(encoding="utf-8-sig", newline="") as stream:
@@ -26,11 +28,7 @@ for row in rows:
     row["catalog_name"] = reviewed["name"] if reviewed else ""
     row["catalog_name_en"] = reviewed["name_en"] if reviewed else ""
 
-with (ROOT / "docs/plant-stress-index.csv").open("w", encoding="utf-8-sig", newline="") as stream:
-    writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
-    writer.writeheader()
-    writer.writerows(rows)
-(ROOT / "docs/plant-stress-data.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":"))+"\n")
+publish(rows)
 with (ROOT / "docs/crop-stress-candidates.csv").open(encoding="utf-8-sig", newline="") as stream:
     previous = {(row["source"], row["accession"]) for row in csv.DictReader(stream) if row["accession"]}
 audit = dict(sources=snapshot["audit"], records=len(rows), groups=len({row["group"] for row in rows}),
