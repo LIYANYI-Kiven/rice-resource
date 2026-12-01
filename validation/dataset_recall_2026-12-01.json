@@ -55,14 +55,14 @@
   },
   "shortlisted": 100,
   "manual_reviewed": 122,
-  "accepted": 66
+  "accepted": 106
  },
  "result": {
   "resources_before": 223,
-  "resources_after": 289,
+  "resources_after": 329,
   "datasets_before": 145,
-  "datasets_after": 211,
-  "added": 66
+  "datasets_after": 251,
+  "added": 106
  },
  "coverage_matrix": [
   {
@@ -141,16 +141,16 @@
    "domain": "胁迫与抗性",
    "datatype": "淹水与低氧",
    "before": 19,
-   "after": 21,
-   "added": 2,
+   "after": 22,
+   "added": 3,
    "status": "ADDED"
   },
   {
    "domain": "胁迫与抗性",
    "datatype": "病虫害抗性",
    "before": 10,
-   "after": 17,
-   "added": 7,
+   "after": 25,
+   "added": 15,
    "status": "ADDED"
   },
   {
@@ -173,8 +173,8 @@
    "domain": "胁迫与抗性",
    "datatype": "非生物胁迫",
    "before": 22,
-   "after": 31,
-   "added": 9,
+   "after": 38,
+   "added": 16,
    "status": "ADDED"
   },
   {
@@ -221,8 +221,8 @@
    "domain": "表型与育种",
    "datatype": "产量与品质",
    "before": 10,
-   "after": 17,
-   "added": 7,
+   "after": 22,
+   "added": 12,
    "status": "ADDED"
   },
   {
@@ -245,8 +245,8 @@
    "domain": "转录与表观",
    "datatype": "DNA 甲基化",
    "before": 6,
-   "after": 12,
-   "added": 6,
+   "after": 17,
+   "added": 11,
    "status": "ADDED"
   },
   {
@@ -269,40 +269,40 @@
    "domain": "转录与表观",
    "datatype": "染色质与 ATAC",
    "before": 5,
-   "after": 10,
-   "added": 5,
+   "after": 14,
+   "added": 9,
    "status": "ADDED"
   },
   {
    "domain": "转录与表观",
    "datatype": "空间转录组",
    "before": 7,
-   "after": 11,
-   "added": 4,
+   "after": 12,
+   "added": 5,
    "status": "ADDED"
   },
   {
    "domain": "转录与表观",
    "datatype": "组蛋白修饰",
    "before": 6,
-   "after": 11,
-   "added": 5,
+   "after": 12,
+   "added": 6,
    "status": "ADDED"
   },
   {
    "domain": "转录与表观",
    "datatype": "表达与共表达",
    "before": 9,
-   "after": 13,
-   "added": 4,
+   "after": 17,
+   "added": 8,
    "status": "ADDED"
   },
   {
    "domain": "转录与表观",
    "datatype": "转录组与翻译组",
    "before": 4,
-   "after": 5,
-   "added": 1,
+   "after": 9,
+   "added": 5,
    "status": "ADDED"
   }
  ],
@@ -311,7 +311,25 @@
   "pangenome 检索式截断（1388 报告 / 400 取回），该类型为「未饱和-查询截断」，需分页后重跑。",
   "GEO 中大量系列无 PubMed 编号（本轮 356 条），按判据排除，不代表其无价值。",
   "单细胞、N-糖基化、胁迫数据库、参考基因组等类型在 GEO 内已无符合判据的新系列，标注 SATURATED 仅指本判据与本渠道。",
-  "GSA/NGDC、MetaboLights、MassIVE 直连未跑（NOT_RUN），不作为已覆盖。"
+  "GSA/NGDC、MetaboLights、MassIVE 直连未跑（NOT_RUN），不作为已覆盖。",
+  "本批分三轮写入，第三轮补入 40 条；池中仍有未复核候选，标注为 PENDING_REVIEW，不计入饱和。"
  ],
- "generated": "2026-12-01T16:40+08:00"
+ "generated": "2026-12-01T16:40+08:00",
+ "tranches": [
+  {
+   "name": "A",
+   "scope": "淹水、空间、染色质、组蛋白、DNA 甲基化、RNA 修饰、胁迫",
+   "added": 33
+  },
+  {
+   "name": "B",
+   "scope": "病虫害、产量、表达图谱、性状定位、蛋白质组与修饰组",
+   "added": 33
+  },
+  {
+   "name": "C",
+   "scope": "剩余符合判据的候选（胁迫、病虫害、表观、籽粒分区、株型与产量）",
+   "added": 40
+  }
+ ]
 }
