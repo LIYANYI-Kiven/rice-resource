@@ -3,78 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="主粮作物育种资源目录，直达多组学数据、数据库、工具及来源论文。">
+  <meta name="description" content="主粮作物育种资源目录：按领域与数据类型分层，直达基因组、转录、蛋白、胁迫与育种的多组学数据、数据库和工具。">
   <title>主粮作物育种资源目录</title>
   <link rel="stylesheet" href="style.css">
+  <script src="hierarchy.js" defer></script>
   <script src="catalog.js" defer></script>
-  <script src="language.js" defer></script>
   <script src="data-topics.js" defer></script>
+  <script src="language.js" defer></script>
   <script src="search.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="hero">
+  <header class="masthead">
     <div class="wrap">
-      <div class="top"><span data-i18n="brand">主粮作物资源目录</span><div class="top-actions"><button id="language" type="button" lang="en">English</button><a data-i18n="github" href="https://github.com/LIYANYI-Kiven/rice-resource">GitHub 仓库 ↗</a></div></div>
-      <h1 id="site-heading" data-i18n="heading">主粮作物育种资源</h1>
-      <p data-i18n="intro">水稻、玉米、小麦及其他主粮作物。围绕高产、稳产、优质与抗逆育种检索数据库、组学数据和分析工具。</p>
-      <div class="view-tabs" role="tablist" aria-labelledby="site-heading">
-        <button id="catalog-tab" type="button" role="tab" aria-controls="catalog-panel" aria-selected="true" data-i18n="catalogTab">资源目录</button>
-        <button id="stress-tab" type="button" role="tab" aria-controls="stress-panel" aria-selected="false" tabindex="-1" data-i18n="stressTab">植物胁迫数据</button>
-      </div>
-      <noscript><a href="stress.html">打开植物胁迫数据索引 ↗</a></noscript>
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">稻</span><span data-i18n="brand">主粮作物资源目录</span></a>
+      <nav class="site-nav" aria-label="站点导航">
+        <a href="./" aria-current="page" data-i18n="catalogTab">资源目录</a>
+        <a href="stress.html" data-i18n="stressTab">植物胁迫数据</a>
+        <a href="stress.html?source=StressDB" data-i18n="stressdbIndex">StressDB 胁迫数据 ↗</a>
+        <a href="catalog.csv" download data-i18n="csvShort">完整 CSV ↓</a>
+        <a class="ghost" href="https://github.com/LIYANYI-Kiven/rice-resource" target="_blank" rel="noopener" data-i18n="github">GitHub 仓库 ↗</a>
+        <button id="language" type="button" lang="en">English</button>
+      </nav>
     </div>
   </header>
-  <main>
-    <div class="wrap" id="catalog-panel" role="tabpanel" aria-labelledby="catalog-tab">
-      <div class="search-entry">
-        <label for="query" data-i18n="search">检索资源</label>
-        <input id="query" type="search" aria-describedby="search-examples" placeholder="资源名、登录号、技术或用途">
-        <div id="search-examples" class="search-examples">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">STAPLE CROP · BREEDING RESOURCES</p>
+      <h1 id="site-heading" data-i18n="heading">主粮作物育种资源</h1>
+      <p data-i18n="intro">水稻、玉米、小麦及其他主粮作物。围绕高产、稳产、优质与抗逆育种，按领域与数据类型分层检索数据库、组学数据和分析工具。</p>
+      <div class="search">
+        <label class="sr-only" for="query" data-i18n="search">检索资源</label>
+        <input id="query" type="search" placeholder="资源名、登录号、技术或用途" autocomplete="off">
+        <div class="search-examples" id="search-examples">
           <span data-i18n="examples">试试</span>
           <button type="button" data-example="flood" data-i18n="exampleFlood">水稻耐淹</button>
           <button type="button" data-example="glyco" data-i18n="exampleGlyco">糖基化</button>
           <button type="button" data-example="accession">GSE232863</button>
         </div>
       </div>
-      <section class="data-topics" aria-labelledby="data-topics-heading">
-        <h2 id="data-topics-heading" data-i18n="dataTopics">数据专题</h2>
-        <nav aria-labelledby="data-topics-heading">
-          <a href="?data=single-cell" data-topic="single-cell" data-i18n="singleCellData">单细胞数据</a>
-          <a href="?data=spatial" data-topic="spatial" data-i18n="spatialData">空间转录组数据</a>
-          <a href="?data=stress-multiomics" data-topic="stress-multiomics" data-i18n="stressMultiomics">胁迫相关多组学数据</a>
-          <a href="?data=atac" data-topic="atac" data-i18n="atacData">ATAC 数据</a>
-          <a href="?data=pangenome" data-topic="pangenome" data-i18n="pangenomeData">泛基因组数据</a>
-          <a href="?data=stress-databases" data-topic="stress-databases" data-i18n="stressDatabases">植物胁迫数据库</a>
-          <a id="stressdb-index" href="stress.html?source=StressDB" data-i18n="stressdbIndex">StressDB 胁迫数据 ↗</a>
-          <a href="?data=modifications" data-topic="modifications" data-i18n="modifications">修饰数据</a>
-        </nav>
-      </section>
-      <div id="topic-heading" hidden>
-        <a id="all-resources" href="./" data-i18n="backToCatalog">← 全部资源</a>
-        <h2 id="topic-title"></h2>
-        <nav id="related-stress-data" hidden>
-          <a href="stress.html?source=StressDB&amp;omics=transcriptomics" data-i18n="stressTranscriptomics">StressDB 转录组</a>
-          <a href="stress.html?source=StressDB&amp;omics=proteomics" data-i18n="stressProteomics">StressDB 蛋白质组</a>
-          <a href="stress.html?source=StressDB&amp;omics=metabolomics" data-i18n="stressMetabolomics">StressDB 代谢组</a>
-        </nav>
-      </div>
-      <nav id="quick" aria-label="常用分类"></nav>
-      <section class="controls catalog-controls" aria-label="资源筛选">
-        <label><span data-i18n="categories">研究类别</span><select id="category"><option value="" data-i18n="allCategories">全部类别</option></select></label>
-        <label><span data-i18n="crop">作物</span><select id="scope"><option value="" data-i18n="allCrops">全部作物</option></select></label>
-        <label><span data-i18n="order">时间顺序</span><select id="order"><option value="relevance" data-i18n="relevance" hidden>相关度优先</option><option value="desc" selected data-i18n="newest">最新发表优先</option><option value="asc" data-i18n="oldest">最早发表优先</option></select></label>
-        <button id="clear" type="button" data-i18n="clear">清除</button>
-      </section>
-      <div class="results-bar"><h2 id="count" aria-live="polite">资源列表</h2><div class="result-actions">
-        <a id="search-stress" href="stress.html" data-i18n="searchStress" hidden>用同一关键词搜胁迫档案 ↗</a>
-        <a id="catalog-download" href="catalog.csv" download data-i18n="csv">下载完整 CSV ↓</a>
-      </div></div>
-      <section id="results" aria-label="资源结果"></section>
-      <noscript><p>启用 JavaScript 可使用筛选。也可以直接下载 CSV。</p></noscript>
+      <dl class="stats" id="stats"></dl>
     </div>
-    <div id="stress-panel" role="tabpanel" aria-labelledby="stress-tab" hidden></div>
+  </section>
+
+  <main>
+    <div class="wrap">
+      <nav class="crumbs" id="crumbs" aria-label="层级位置"></nav>
+
+      <section class="level" id="level-domain" aria-labelledby="domain-heading">
+        <div class="level-head">
+          <h2 id="domain-heading"><span class="idx">L1</span><span data-i18n="levelDomain">研究领域</span></h2>
+          <p class="hint" data-i18n="levelDomainHint">选择领域后，下一层列出该领域的数据类型</p>
+        </div>
+        <div class="domain-grid" id="domain-grid" role="group" aria-labelledby="domain-heading"></div>
+      </section>
+
+      <section class="level" id="level-type" aria-labelledby="type-heading" hidden>
+        <div class="level-head">
+          <h2 id="type-heading"><span class="idx">L2</span><span data-i18n="levelType">数据类型</span></h2>
+          <p class="hint" id="type-hint"></p>
+        </div>
+        <div class="type-row" id="type-row" role="group" aria-labelledby="type-heading"></div>
+      </section>
+
+      <section class="toolbar" aria-label="筛选">
+        <label><span data-i18n="crop">作物</span><select id="scope"><option value="" data-i18n="allCrops">全部作物</option></select></label>
+        <label><span data-i18n="kind">资源类型</span><select id="kind"><option value="" data-i18n="allKinds">全部类型</option></select></label>
+        <label><span data-i18n="order">发表时间</span><select id="order">
+          <option value="relevance" data-i18n="relevance" hidden>相关度优先</option>
+          <option value="desc" selected data-i18n="newest">最新优先</option>
+          <option value="asc" data-i18n="oldest">最早优先</option>
+        </select></label>
+        <button id="clear" type="button" data-i18n="clear">清除筛选</button>
+        <span class="spacer"></span>
+        <a id="catalog-download" href="catalog.csv" download data-i18n="csv">下载完整 CSV ↓</a>
+      </section>
+
+      <div class="results-bar">
+        <h2 id="count" aria-live="polite"></h2>
+        <div class="result-actions">
+          <a id="search-stress" href="stress.html" data-i18n="searchStress" hidden>用同一关键词搜胁迫档案 ↗</a>
+        </div>
+      </div>
+      <section id="results" aria-label="资源结果"></section>
+
+      <section class="level" id="topics" aria-labelledby="topics-heading">
+        <div class="level-head">
+          <h2 id="topics-heading"><span class="idx">★</span><span data-i18n="featuredTopics">精编专题</span></h2>
+          <p class="hint" data-i18n="featuredHint">跨领域整理、带子类的连续数据集</p>
+        </div>
+        <nav class="topic-nav" id="topic-nav" aria-labelledby="topics-heading"></nav>
+      </section>
+
+      <aside class="stress-entry">
+        <p><strong data-i18n="stressEntryTitle">植物胁迫数据</strong> <span data-i18n="stressEntryText">GEO、BioStudies、ENA 与 StressDB 的胁迫档案，可与本目录对照使用。</span></p>
+        <a href="stress.html" data-i18n="stressEntryLink">打开胁迫数据索引 ↗</a>
+      </aside>
+    </div>
   </main>
-  <footer class="wrap"><a data-i18n="stressCandidates" href="crop-stress-candidates.csv" download>作物 × 胁迫候选矩阵 ↓</a> · <a data-i18n="riceCandidates" href="rice-transcriptome-candidates.csv" download>水稻转录组候选索引 ↓</a> · <span data-i18n="terms">文件下载条件和许可见资源方页面。</span> <a data-i18n="pending" href="https://github.com/LIYANYI-Kiven/rice-resource/blob/main/pending.md">待复核入口 ↗</a></footer>
+
+  <footer>
+    <div class="wrap">
+      <span data-i18n="terms">文件下载条件和许可见资源方页面。</span>
+      <span>
+        <a href="crop-stress-candidates.csv" download data-i18n="stressCandidates">作物 × 胁迫候选矩阵 ↓</a> ·
+        <a href="rice-transcriptome-candidates.csv" download data-i18n="riceCandidates">水稻转录组候选索引 ↓</a> ·
+        <a href="https://github.com/LIYANYI-Kiven/rice-resource/blob/main/pending.md" data-i18n="pending">待复核入口 ↗</a>
+      </span>
+    </div>
+  </footer>
 </body>
 </html>

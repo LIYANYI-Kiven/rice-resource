@@ -19,7 +19,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2025-07-09",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "单细胞数据",
@@ -41,7 +48,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2025-07-09",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "转录组",
@@ -63,7 +77,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2025-07-09",
-    "theme": "转录组"
+    "theme": "转录组",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "转录组与翻译组",
+    "datatype_en": "Transcriptome and translatome",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "空间转录组",
@@ -85,7 +106,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-10-06",
-    "theme": "空间转录组"
+    "theme": "空间转录组",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "空间转录组",
+    "datatype_en": "Spatial transcriptomics",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "单细胞数据",
@@ -107,7 +135,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2021-05-17",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "表观与调控",
@@ -129,7 +164,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2024-08-03",
-    "theme": "表观与调控"
+    "theme": "表观与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "染色质与 ATAC",
+    "datatype_en": "Chromatin and ATAC",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "蛋白质组",
@@ -151,7 +193,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024",
-    "theme": "蛋白质组"
+    "theme": "蛋白质组",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "蛋白质组",
+    "datatype_en": "Proteomics",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "多组学研究数据",
@@ -173,7 +222,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-08",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "胁迫多组学",
+    "datatype_en": "Stress multi-omics",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "育种平台与标准",
@@ -195,7 +251,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2022-07-01",
-    "theme": "育种平台与标准"
+    "theme": "育种平台与标准",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "育种平台与标准",
+    "datatype_en": "Breeding platforms and standards",
+    "kind": "platform",
+    "kind_zh": "平台与标准",
+    "kind_en": "Platforms and standards"
   },
   {
     "category": "育种平台与标准",
@@ -217,7 +280,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-01-01",
-    "theme": "育种平台与标准"
+    "theme": "育种平台与标准",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "育种平台与标准",
+    "datatype_en": "Breeding platforms and standards",
+    "kind": "platform",
+    "kind_zh": "平台与标准",
+    "kind_en": "Platforms and standards"
   },
   {
     "category": "组学分析工具",
@@ -239,7 +309,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2022-01-31",
-    "theme": "组学分析工具"
+    "theme": "组学分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "组学分析工具",
+    "datatype_en": "Omics analysis tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "图像表型与多环境试验",
@@ -261,7 +338,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-09-13",
-    "theme": "图像表型与多环境试验"
+    "theme": "图像表型与多环境试验",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "表型与多环境试验",
+    "datatype_en": "Phenomics and multi-environment trials",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "空间转录组",
@@ -283,7 +367,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-04-06",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "空间转录组",
+    "datatype_en": "Spatial transcriptomics",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "空间转录组",
@@ -305,7 +396,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2026-06-01",
-    "theme": "空间转录组"
+    "theme": "空间转录组",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "空间转录组",
+    "datatype_en": "Spatial transcriptomics",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "转录组",
@@ -327,7 +425,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2026-06-01",
-    "theme": "转录组"
+    "theme": "转录组",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "转录组与翻译组",
+    "datatype_en": "Transcriptome and translatome",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -349,7 +454,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2023-06-28",
-    "theme": "复合胁迫"
+    "theme": "复合胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "表达与调控",
@@ -371,7 +483,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-12-01",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "表达与调控",
@@ -393,7 +512,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2016-04-06",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "病虫害抗性",
@@ -415,7 +541,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-03-01",
-    "theme": "病虫害抗性"
+    "theme": "病虫害抗性",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "病虫害抗性",
+    "datatype_en": "Disease and pest resistance",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "病虫害抗性",
@@ -437,7 +570,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-04-14",
-    "theme": "病虫害抗性"
+    "theme": "病虫害抗性",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "病虫害抗性",
+    "datatype_en": "Disease and pest resistance",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "病虫害抗性",
@@ -459,7 +599,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2024-03-21",
-    "theme": "病虫害抗性"
+    "theme": "病虫害抗性",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "病虫害抗性",
+    "datatype_en": "Disease and pest resistance",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -481,7 +628,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-08-01",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "泛基因组与比较",
+    "datatype_en": "Pangenomes and comparative genomics",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -503,7 +657,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-04-01",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "参考基因组与注释",
+    "datatype_en": "Reference genomes and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -525,7 +686,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-05-12",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "性状定位与关联",
+    "datatype_en": "Trait mapping and association",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "高产稳产与品质",
@@ -547,7 +715,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2016-10-04",
-    "theme": "高产稳产与品质"
+    "theme": "高产稳产与品质",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "产量与品质",
+    "datatype_en": "Yield and quality",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "表达与调控",
@@ -569,7 +744,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-10-03",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "高产稳产与品质",
@@ -591,7 +773,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-06-01",
-    "theme": "高产稳产与品质"
+    "theme": "高产稳产与品质",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "产量与品质",
+    "datatype_en": "Yield and quality",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "高产稳产与品质",
@@ -613,7 +802,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-06-01",
-    "theme": "高产稳产与品质"
+    "theme": "高产稳产与品质",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "产量与品质",
+    "datatype_en": "Yield and quality",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -635,7 +831,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-01-01",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "病虫害抗性",
@@ -657,7 +860,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2022-01-28",
-    "theme": "病虫害抗性"
+    "theme": "病虫害抗性",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "病虫害抗性",
+    "datatype_en": "Disease and pest resistance",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "组蛋白修饰",
@@ -679,7 +889,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2020",
-    "theme": "组蛋白修饰"
+    "theme": "组蛋白修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "组蛋白修饰",
+    "datatype_en": "Histone modifications",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "组蛋白修饰",
@@ -701,7 +918,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2021",
-    "theme": "组蛋白修饰"
+    "theme": "组蛋白修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "组蛋白修饰",
+    "datatype_en": "Histone modifications",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "DNA 甲基化",
@@ -723,7 +947,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2016",
-    "theme": "DNA 甲基化"
+    "theme": "DNA 甲基化",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "DNA 甲基化",
+    "datatype_en": "DNA methylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "组蛋白修饰",
@@ -745,7 +976,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2016",
-    "theme": "组蛋白修饰"
+    "theme": "组蛋白修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "组蛋白修饰",
+    "datatype_en": "Histone modifications",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "RNA 修饰",
@@ -767,7 +1005,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2024",
-    "theme": "RNA 修饰"
+    "theme": "RNA 修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "RNA 修饰",
+    "datatype_en": "RNA modifications",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "RNA 修饰",
@@ -789,7 +1034,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2024",
-    "theme": "RNA 修饰"
+    "theme": "RNA 修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "RNA 修饰",
+    "datatype_en": "RNA modifications",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "RNA 修饰",
@@ -811,7 +1063,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2019",
-    "theme": "RNA 修饰"
+    "theme": "RNA 修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "RNA 修饰",
+    "datatype_en": "RNA modifications",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -833,7 +1092,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2016-10-04",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -855,7 +1121,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2019-05-13",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "空间转录组",
@@ -877,7 +1150,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2025-02-01",
-    "theme": "空间转录组"
+    "theme": "空间转录组",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "空间转录组",
+    "datatype_en": "Spatial transcriptomics",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "单细胞数据",
@@ -899,7 +1179,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2025-02-01",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "组学分析工具",
@@ -921,7 +1208,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-05-29",
-    "theme": "组学分析工具"
+    "theme": "组学分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "组学分析工具",
+    "datatype_en": "Omics analysis tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "单细胞数据",
@@ -943,7 +1237,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024-01-01",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "非生物胁迫",
@@ -965,7 +1266,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2020-10-21",
-    "theme": "复合胁迫"
+    "theme": "复合胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -987,7 +1295,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2016-01-08",
-    "theme": "复合胁迫"
+    "theme": "复合胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1009,7 +1324,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-10-25",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -1031,7 +1353,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-03-05",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -1053,7 +1382,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-03-05",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "病虫害抗性",
@@ -1075,7 +1411,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-11-23",
-    "theme": "病虫害抗性"
+    "theme": "病虫害抗性",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "病虫害抗性",
+    "datatype_en": "Disease and pest resistance",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "病虫害抗性",
@@ -1097,7 +1440,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2020-12-01",
-    "theme": "病虫害抗性"
+    "theme": "病虫害抗性",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "病虫害抗性",
+    "datatype_en": "Disease and pest resistance",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "高产稳产与品质",
@@ -1119,7 +1469,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-06-01",
-    "theme": "高产稳产与品质"
+    "theme": "高产稳产与品质",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "产量与品质",
+    "datatype_en": "Yield and quality",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "高产稳产与品质",
@@ -1141,7 +1498,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-09-25",
-    "theme": "高产稳产与品质"
+    "theme": "高产稳产与品质",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "产量与品质",
+    "datatype_en": "Yield and quality",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "高产稳产与品质",
@@ -1163,7 +1527,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-06-01",
-    "theme": "高产稳产与品质"
+    "theme": "高产稳产与品质",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "产量与品质",
+    "datatype_en": "Yield and quality",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "单细胞数据",
@@ -1185,7 +1556,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2021-12-02",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "单细胞数据",
@@ -1207,7 +1585,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2021-01-04",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "单细胞数据",
@@ -1229,7 +1614,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2024-06-13",
-    "theme": "单细胞数据"
+    "theme": "单细胞数据",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "单细胞",
+    "datatype_en": "Single-cell",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -1251,7 +1643,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2014",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "群体变异与重测序",
+    "datatype_en": "Population variation and resequencing",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1273,7 +1672,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2019-05-07",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1295,7 +1701,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2024",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1317,7 +1730,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1339,7 +1759,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2019-12-05",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1361,7 +1788,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2026",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1383,7 +1817,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2026-04-01",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1405,7 +1846,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2014",
-    "theme": "复合胁迫"
+    "theme": "复合胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1427,7 +1875,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2024",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1449,7 +1904,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2022-09-01",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1471,7 +1933,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2023-01-16",
-    "theme": "复合胁迫"
+    "theme": "复合胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1493,7 +1962,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2022-03-04",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1515,7 +1991,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2024",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "表观与调控",
@@ -1537,7 +2020,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2024",
-    "theme": "表观与调控"
+    "theme": "表观与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "染色质与 ATAC",
+    "datatype_en": "Chromatin and ATAC",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1559,7 +2049,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2017-11-27",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1581,7 +2078,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2022-01-31",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1603,7 +2107,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2020-07-21",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1625,7 +2136,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2022-05-02",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1647,7 +2165,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2019-09-01",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1669,7 +2194,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2017-10-13",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1691,7 +2223,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2018-09-25",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1713,7 +2252,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2017-02-11",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1735,7 +2281,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2007",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1757,7 +2310,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2017-05-15",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1779,7 +2339,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2009",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1801,7 +2368,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2007-12-01",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1823,7 +2397,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2010-01-27",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1845,7 +2426,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2010-01-22",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1867,7 +2455,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2014-03-17",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "水稻耐淹与低氧",
@@ -1889,7 +2484,14 @@ const catalog = [
     "ncbi": true,
     "ebi": true,
     "published": "2011",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "淹水与低氧",
+    "datatype_en": "Flooding and hypoxia",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "复合胁迫",
@@ -1911,7 +2513,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2022-05-12",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1933,7 +2542,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2023-10-26",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1955,7 +2571,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2016-03-05",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -1977,7 +2600,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2026",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "复合胁迫",
@@ -1999,7 +2629,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "复合胁迫",
@@ -2021,7 +2658,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2025",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -2043,7 +2687,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2016-09-06",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -2065,7 +2716,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2012",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "复合胁迫",
@@ -2087,7 +2745,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2023",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "复合胁迫",
+    "datatype_en": "Combined stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -2109,7 +2774,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2026",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -2131,7 +2803,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2026-05-28",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "非生物胁迫",
@@ -2153,7 +2832,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2025",
-    "theme": "非生物胁迫"
+    "theme": "非生物胁迫",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "非生物胁迫",
+    "datatype_en": "Abiotic stress",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "N-糖基化",
@@ -2175,7 +2861,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "",
-    "theme": "N-糖基化"
+    "theme": "N-糖基化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "N-糖基化",
+    "datatype_en": "N-glycosylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "N-糖基化",
@@ -2197,7 +2890,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "",
-    "theme": "N-糖基化"
+    "theme": "N-糖基化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "N-糖基化",
+    "datatype_en": "N-glycosylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "N-糖基化",
@@ -2219,7 +2919,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "",
-    "theme": "N-糖基化"
+    "theme": "N-糖基化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "N-糖基化",
+    "datatype_en": "N-glycosylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "N-糖基化",
@@ -2241,7 +2948,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "",
-    "theme": "N-糖基化"
+    "theme": "N-糖基化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "N-糖基化",
+    "datatype_en": "N-glycosylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "N-糖基化",
@@ -2263,7 +2977,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "",
-    "theme": "N-糖基化"
+    "theme": "N-糖基化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "N-糖基化",
+    "datatype_en": "N-glycosylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "O-糖基化",
@@ -2285,7 +3006,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "",
-    "theme": "O-糖基化"
+    "theme": "O-糖基化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "O-糖基化",
+    "datatype_en": "O-glycosylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "赖氨酸酰化",
@@ -2307,7 +3035,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2019-09-06",
-    "theme": "赖氨酸酰化"
+    "theme": "赖氨酸酰化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "赖氨酸酰化",
+    "datatype_en": "Lysine acylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "赖氨酸酰化",
@@ -2329,7 +3064,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2019-09-06",
-    "theme": "赖氨酸酰化"
+    "theme": "赖氨酸酰化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "赖氨酸酰化",
+    "datatype_en": "Lysine acylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "赖氨酸酰化",
@@ -2351,7 +3093,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "",
-    "theme": "赖氨酸酰化"
+    "theme": "赖氨酸酰化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "赖氨酸酰化",
+    "datatype_en": "Lysine acylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -2373,7 +3122,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -2395,7 +3151,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "RNA 修饰",
@@ -2417,7 +3180,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024-01-01",
-    "theme": "RNA 修饰"
+    "theme": "RNA 修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "RNA 修饰",
+    "datatype_en": "RNA modifications",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "DNA 甲基化",
@@ -2439,7 +3209,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "DNA 甲基化"
+    "theme": "DNA 甲基化",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "DNA 甲基化",
+    "datatype_en": "DNA methylation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "植物胁迫数据库",
@@ -2461,7 +3238,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "植物胁迫数据库"
+    "theme": "植物胁迫数据库",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "胁迫数据库",
+    "datatype_en": "Stress databases",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "植物胁迫数据库",
@@ -2483,7 +3267,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2020-01-01",
-    "theme": "植物胁迫数据库"
+    "theme": "植物胁迫数据库",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "胁迫数据库",
+    "datatype_en": "Stress databases",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "植物胁迫数据库",
@@ -2505,7 +3296,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "植物胁迫数据库"
+    "theme": "植物胁迫数据库",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "胁迫数据库",
+    "datatype_en": "Stress databases",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "植物胁迫数据库",
@@ -2527,7 +3325,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "植物胁迫数据库"
+    "theme": "植物胁迫数据库",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "胁迫数据库",
+    "datatype_en": "Stress databases",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "植物胁迫数据库",
@@ -2549,7 +3354,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "植物胁迫数据库"
+    "theme": "植物胁迫数据库",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "胁迫数据库",
+    "datatype_en": "Stress databases",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "植物胁迫数据库",
@@ -2571,7 +3383,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-04-27",
-    "theme": "植物胁迫数据库"
+    "theme": "植物胁迫数据库",
+    "domain": "胁迫与抗性",
+    "domain_en": "Stress and resistance",
+    "datatype": "胁迫数据库",
+    "datatype_en": "Stress databases",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -2593,7 +3412,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "蛋白质翻译后修饰",
@@ -2615,7 +3441,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "蛋白质翻译后修饰"
+    "theme": "蛋白质翻译后修饰",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "磷酸化与修饰组",
+    "datatype_en": "Phospho- and PTM profiling",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "N-糖基化",
@@ -2637,7 +3470,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "",
-    "theme": "N-糖基化"
+    "theme": "N-糖基化",
+    "domain": "蛋白质与修饰",
+    "domain_en": "Proteins and modifications",
+    "datatype": "N-糖基化",
+    "datatype_en": "N-glycosylation",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "RNA 修饰",
@@ -2659,7 +3499,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024-01-01",
-    "theme": "RNA 修饰"
+    "theme": "RNA 修饰",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "RNA 修饰",
+    "datatype_en": "RNA modifications",
+    "kind": "dataset",
+    "kind_zh": "数据集",
+    "kind_en": "Datasets"
   },
   {
     "category": "参考基因组与基因功能",
@@ -2681,7 +3528,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-05-27",
-    "theme": "参考基因组与基因功能"
+    "theme": "参考基因组与基因功能",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "参考基因组与注释",
+    "datatype_en": "Reference genomes and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "参考基因组与基因功能",
@@ -2703,7 +3557,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-01-01",
-    "theme": "参考基因组与基因功能"
+    "theme": "参考基因组与基因功能",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "参考基因组与注释",
+    "datatype_en": "Reference genomes and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "参考基因组与基因功能",
@@ -2725,7 +3586,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2006-01-01",
-    "theme": "参考基因组与基因功能"
+    "theme": "参考基因组与基因功能",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "参考基因组与注释",
+    "datatype_en": "Reference genomes and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "参考基因组与基因功能",
@@ -2747,7 +3615,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2022-04-19",
-    "theme": "参考基因组与基因功能"
+    "theme": "参考基因组与基因功能",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "参考基因组与注释",
+    "datatype_en": "Reference genomes and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -2769,7 +3644,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2014-10-01",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "群体变异与重测序",
+    "datatype_en": "Population variation and resequencing",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -2791,7 +3673,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2016-11-29",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "群体变异与重测序",
+    "datatype_en": "Population variation and resequencing",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -2813,7 +3702,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2018-01-01",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "泛基因组与比较",
+    "datatype_en": "Pangenomes and comparative genomics",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -2835,7 +3731,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "泛基因组与比较",
+    "datatype_en": "Pangenomes and comparative genomics",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -2857,7 +3760,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2020-01-01",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "群体变异与重测序",
+    "datatype_en": "Population variation and resequencing",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -2879,7 +3789,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2011-09-13",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "群体变异与重测序",
+    "datatype_en": "Population variation and resequencing",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "性状定位与标记",
@@ -2901,7 +3818,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024-01-01",
-    "theme": "性状定位与标记"
+    "theme": "性状定位与标记",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "性状定位与关联",
+    "datatype_en": "Trait mapping and association",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "表达与调控",
@@ -2923,7 +3847,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2012-11-24",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "表达与调控",
@@ -2945,7 +3876,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-05-27",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "通路与功能分析",
@@ -2967,7 +3905,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2016-10-24",
-    "theme": "通路与功能分析"
+    "theme": "通路与功能分析",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "通路与功能注释",
+    "datatype_en": "Pathways and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "育种和机制分析工具",
@@ -2989,7 +3934,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-05-01",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3011,7 +3963,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2015-02-25",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3033,7 +3992,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-03-02",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3055,7 +4021,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2018-12-27",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3077,7 +4050,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2014-07-09",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3099,7 +4079,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2012-06-22",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3121,7 +4108,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2014-01-01",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3143,7 +4137,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2008-12-29",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "组学分析工具",
@@ -3165,7 +4166,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-05-31",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "组学分析工具",
+    "datatype_en": "Omics analysis tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3187,7 +4195,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2012-01-04",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "表达与调控",
@@ -3209,7 +4224,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-10-27",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "表达与调控",
@@ -3231,7 +4253,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024-12-26",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "表达与调控",
@@ -3253,7 +4282,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2022-10-01",
-    "theme": "表达与调控"
+    "theme": "表达与调控",
+    "domain": "转录与表观",
+    "domain_en": "Transcription and epigenome",
+    "datatype": "表达与共表达",
+    "datatype_en": "Expression atlases and co-expression",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "组学数据与通路仓储",
@@ -3275,7 +4311,14 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2011-11-16",
-    "theme": "组学数据与通路仓储"
+    "theme": "组学数据与通路仓储",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "数据仓储",
+    "datatype_en": "Data repositories",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "组学数据与通路仓储",
@@ -3297,7 +4340,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2012-10-29",
-    "theme": "组学数据与通路仓储"
+    "theme": "组学数据与通路仓储",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "数据仓储",
+    "datatype_en": "Data repositories",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "组学数据与通路仓储",
@@ -3319,7 +4369,14 @@ const catalog = [
     "ncbi": false,
     "ebi": true,
     "published": "2022-01-01",
-    "theme": "组学数据与通路仓储"
+    "theme": "组学数据与通路仓储",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "数据仓储",
+    "datatype_en": "Data repositories",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "育种和机制分析工具",
@@ -3341,7 +4398,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-02-01",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3363,7 +4427,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2012-04-01",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3385,7 +4456,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2018-08-09",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3407,7 +4485,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2007-06-22",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3429,7 +4514,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2012-06-17",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "组学分析工具",
@@ -3451,7 +4543,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2018-02-06",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "组学分析工具",
+    "datatype_en": "Omics analysis tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "育种和机制分析工具",
@@ -3473,7 +4572,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021-07-01",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -3495,7 +4601,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-01-05",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "泛基因组与比较",
+    "datatype_en": "Pangenomes and comparative genomics",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "组学分析工具",
@@ -3517,7 +4630,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2026-10-06",
-    "theme": "单细胞与空间组学"
+    "theme": "单细胞与空间组学",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "组学分析工具",
+    "datatype_en": "Omics analysis tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "参考基因组与基因功能",
@@ -3539,7 +4659,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2022-04-19",
-    "theme": "参考基因组与基因功能"
+    "theme": "参考基因组与基因功能",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "参考基因组与注释",
+    "datatype_en": "Reference genomes and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -3561,7 +4688,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-04-01",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "泛基因组与比较",
+    "datatype_en": "Pangenomes and comparative genomics",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "参考基因组与基因功能",
@@ -3583,7 +4717,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2020-04-01",
-    "theme": "参考基因组与基因功能"
+    "theme": "参考基因组与基因功能",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "参考基因组与注释",
+    "datatype_en": "Reference genomes and annotation",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "性状定位与标记",
@@ -3605,7 +4746,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2023-01-01",
-    "theme": "性状定位与标记"
+    "theme": "性状定位与标记",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "性状定位与关联",
+    "datatype_en": "Trait mapping and association",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "育种和机制分析工具",
@@ -3627,7 +4775,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2024-01-01",
-    "theme": "育种和机制分析工具"
+    "theme": "育种和机制分析工具",
+    "domain": "工具与仓储",
+    "domain_en": "Tools and repositories",
+    "datatype": "遗传与育种工具",
+    "datatype_en": "Genetics and breeding tools",
+    "kind": "tool",
+    "kind_zh": "工具",
+    "kind_en": "Tools"
   },
   {
     "category": "种质、变异与泛基因组",
@@ -3649,7 +4804,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2021",
-    "theme": "种质、变异与泛基因组"
+    "theme": "种质、变异与泛基因组",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "泛基因组与比较",
+    "datatype_en": "Pangenomes and comparative genomics",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "图像表型与多环境试验",
@@ -3671,7 +4833,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2025-03-01",
-    "theme": "图像表型与多环境试验"
+    "theme": "图像表型与多环境试验",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "表型与多环境试验",
+    "datatype_en": "Phenomics and multi-environment trials",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "性状定位与标记",
@@ -3693,7 +4862,14 @@ const catalog = [
     "ncbi": false,
     "ebi": false,
     "published": "2010",
-    "theme": "性状定位与标记"
+    "theme": "性状定位与标记",
+    "domain": "种质与基因组",
+    "domain_en": "Germplasm and genomes",
+    "datatype": "性状定位与关联",
+    "datatype_en": "Trait mapping and association",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   },
   {
     "category": "图像表型与多环境试验",
@@ -3715,6 +4891,13 @@ const catalog = [
     "ncbi": true,
     "ebi": false,
     "published": "2023-02-08",
-    "theme": "图像表型与多环境试验"
+    "theme": "图像表型与多环境试验",
+    "domain": "表型与育种",
+    "domain_en": "Phenotypes and breeding",
+    "datatype": "表型与多环境试验",
+    "datatype_en": "Phenomics and multi-environment trials",
+    "kind": "database",
+    "kind_zh": "数据库",
+    "kind_en": "Databases"
   }
 ];

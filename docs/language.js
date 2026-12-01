@@ -47,6 +47,13 @@ const english = {
   "单细胞 RNA": "Single-cell RNA", "单细胞 ATAC": "Single-cell ATAC",
   "单核 RNA": "Single-nucleus RNA", "基因组": "Genomics", "表型组": "Phenomics",
   "翻译组": "Translatomics", "小 RNA": "Small RNA", "降解组": "Degradomics", "乙酰化": "Acetylation", "磷酸化": "Phosphorylation", "育种数据标准": "Breeding data standards",
+  levelDomain: "Research domain", levelDomainHint: "Pick a domain to reveal its data types",
+  levelType: "Data type", kind: "Resource type", allKinds: "All resource types",
+  csvShort: "Full CSV ↓", featuredTopics: "Curated topics",
+  featuredHint: "Cross-domain views with sub-categories",
+  stressEntryTitle: "Plant stress data",
+  stressEntryText: "GEO, BioStudies, ENA and StressDB stress archives for cross-checking.",
+  stressEntryLink: "Open the stress index ↗",
 };
 
 const chinese = {
@@ -55,4 +62,6 @@ const chinese = {
   platforms: "育种平台", dateUnknown: "发表时间待核对", open: "打开资源 ↗", paper: "来源论文 ↗",
   empty: "没有匹配资源。可清除筛选或更换关键词。",
   quickLabel: "常用分类", controlsLabel: "资源筛选", resultsLabel: "资源结果",
+  levelDomain: "研究领域", levelType: "数据类型", kind: "资源类型",
+  allKinds: "全部类型", featuredTopics: "精编专题", csvShort: "完整 CSV ↓",
 };

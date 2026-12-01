@@ -4,6 +4,34 @@
 
 主目录以资源为单位，包含论文、资源入口、可用性和用途。覆盖水稻及其他作物。同一论文可以对应多个数据集、数据库或软件。[下载完整 CSV](docs/catalog.csv)
 
+## 层级划分
+
+网站按三层浏览，另设一个正交的「资源类型」维度，便于把数据集与数据库、软件分开看。
+
+| 层级 | 含义 | 取值 | 字段 |
+| --- | --- | --- | --- |
+| L1 领域 | 研究链条上的位置 | 6 个：种质与基因组、转录与表观、蛋白质与修饰、胁迫与抗性、表型与育种、工具与仓储 | `domain` |
+| L2 数据类型 | 数据模态或分析对象 | 30 个：如参考基因组与注释、单细胞、空间转录组、N-糖基化、淹水与低氧 | `datatype` |
+| L3 资源条目 | 一条可访问的资源 | 169 条，每条含论文入口、资源入口、可用性说明与登录号 | `name` |
+| 资源类型 | 交付形态（可与上面三层交叉筛选） | 数据集 91、数据库 55、工具 21、平台与标准 2 | `kind` |
+
+领域与数据类型的对应关系写在 `scripts/build_catalog.py` 的 `TAXONOMY` 中，原表的单一 `category` 字段经 `CATEGORY_LEVEL` 映射到两级；「种质、变异与泛基因组」这类跨度较大的类别再由 `NAME_LEVEL` 逐条指定。新增条目时只需在 `CATEGORY_LEVEL` 登记一次，构建脚本会校验每条资源都能落到确定的数据类型，缺映射会直接报错。
+
+## 目录结构
+
+```
+rice-resource/
+├── data/          人工维护的登记表：resources.csv、omics.tsv、crops.tsv、english.psv、repository_links.tsv、publication_dates.json
+├── scripts/       生成与核验脚本：build_catalog.py（生成站点与 CSV）、build_stress_index.py、harvest_*.py、discover_*.py、validate_links.py
+├── docs/          静态站点，GitHub Pages 的发布目录（catalog.js、hierarchy.js、app.js、style.css 等）
+├── validation/    各轮检索与核验记录（JSON）
+├── pending.md     待复核链接
+├── verification.md  链接验证逻辑与三轮结果
+└── litsense.md    LitSense 发现记录
+```
+
+`docs/catalog.js` 与 `docs/hierarchy.js`、`docs/catalog.csv` 均由 `scripts/build_catalog.py` 生成，不要手工修改；页面只读取这三个文件。
+
 ## 参考项目
 
 - IRRI 的 IRIC 目录用于发现水稻专用数据库和种质数据。[Rice Databases](https://iric.irri.org/resources/rice-databases) · [IRIC Resources](https://iric.irri.org/resources)
@@ -143,18 +171,18 @@
 
 ## 网页维护
 
-编辑 `resources.csv`、`omics.tsv` 或 `crops.tsv` 并同步更新 `english.psv` 后，先运行 `python3 dates.py` 刷新日期，再，运行 `python3 build_catalog.py`。脚本生成网页和下载表共用的数据文件。在仓库的 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/docs`。发布完成后，Pages 设置会显示公开访问地址。
+编辑 `data/resources.csv`、`data/omics.tsv` 或 `data/crops.tsv` 并同步更新 `data/english.psv` 后，先运行 `python3 scripts/dates.py` 刷新日期，再运行 `python3 scripts/build_catalog.py`。脚本生成网页和下载表共用的数据文件。在仓库的 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/docs`。发布完成后，Pages 设置会显示公开访问地址。
 
 ## NCBI 与 EMBL-EBI 交叉入口
 
-网页可以按 NCBI 或 EMBL-EBI 筛选。用 `repository_links.tsv` 记录经过源库交叉引用核对的第二入口及别名。源库筛选依据主入口和交叉入口的域名；同一条目可能同时显示在两个库的筛选结果中，目录总数只计一次。RNA 与质谱等独立数据层有不同登录号时，各自保留。当前映射是首批手工审核结果。
+网页可以按 NCBI 或 EMBL-EBI 筛选。用 `data/repository_links.tsv` 记录经过源库交叉引用核对的第二入口及别名。源库筛选依据主入口和交叉入口的域名；同一条目可能同时显示在两个库的筛选结果中，目录总数只计一次。RNA 与质谱等独立数据层有不同登录号时，各自保留。当前映射是首批手工审核结果。
 
 - 3K 原始序列项目由 ENA 和 NCBI 共用项目号 PRJEB6180，ENA 文件报告同时列 ERP005654。[NCBI](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB6180) · [ENA](https://www.ebi.ac.uk/ena/browser/view/PRJEB6180)
 - 玉米渗透胁迫 RNA 项目的 BioStudies 元数据把 E-MTAB-11331 链到 ENA 研究 ERP134697，ENA 文件报告给出 BioProject PRJEB50145。配套质谱的独立登录号为 PXD037099。[BioStudies](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11331) · [ENA](https://www.ebi.ac.uk/ena/browser/view/PRJEB50145)
 
 ### 批量数据库发现
 
-`python3 discover_repositories.py repository-candidates.json --limit 10` 对五种作物（水稻、玉米、小麦、高粱、大麦）分别查询干旱、热和盐胁迫，从 GEO 与 BioStudies 读取候选。2026-11-28 首轮 30 个查询返回 287 条结果。重复查询与 `E-GEOD` 镜像归一后为 183 个唯一候选登录号。这些是待筛查候选，包含可能不相关的命中。每组最多抓取前 10 个结果，原始数据库命中总数和实际获取数均见 [批次记录](validation/repository-search.json)。
+`python3 scripts/discover_repositories.py repository-candidates.json --limit 10` 对五种作物（水稻、玉米、小麦、高粱、大麦）分别查询干旱、热和盐胁迫，从 GEO 与 BioStudies 读取候选。2026-11-28 首轮 30 个查询返回 287 条结果。重复查询与 `E-GEOD` 镜像归一后为 183 个唯一候选登录号。这些是待筛查候选，包含可能不相关的命中。每组最多抓取前 10 个结果，原始数据库命中总数和实际获取数均见 [批次记录](validation/repository-search.json)。
 
 目录中已核对的新增数据有来源论文、独立登录号和双语说明。例如，高粱 `GSE48205` 和 BioStudies `E-GEOD-48205` 是同一表达数据；大麦 `E-MTAB-13599` 的 RNA-seq 与 `E-MTAB-13600` 的 ATAC-seq 是同论文的独立数据层，各保留一条记录。
 
@@ -164,7 +192,7 @@
 
 [水稻转录组候选索引](https://liyanyi-kiven.github.io/rice-resource/rice-transcriptome-candidates.csv) 包含三类来源的搜索快照，并附 GEO 元数据中的 PMID 和论文链接。可以按 `flood_keyword_hit=yes` 筛查淹水或低氧线索。BioStudies 的 `E-GEOD-*` 与相应 GEO 记录共享分组键，ENA 测序运行则按 INSDC 项目登录号聚合。不同仓储里的项目和子系列可能部分重叠，仍需按样本与原论文确认。
 
-用 `python3 discover_rice_transcriptomes.py` 刷新索引。[来源覆盖记录](validation/rice-transcriptome-coverage.json) 列出实际查询及返回量。GEO 按物种和表达实验类型分页；BioStudies 按物种与表达关键词匹配；ENA 按水稻分类树和 TRANSCRIPTOMIC 库来源选取测序运行，因此候选也可能含小 RNA 等其他转录来源。标题或关键词命中只表示候选，可能含其他物种或由复用论文提及的记录。该快照覆盖列明的公开查询范围，独立归档、未公开项目、漏标和未匹配实验仍待补查。
+用 `python3 scripts/discover_rice_transcriptomes.py` 刷新索引。[来源覆盖记录](validation/rice-transcriptome-coverage.json) 列出实际查询及返回量。GEO 按物种和表达实验类型分页；BioStudies 按物种与表达关键词匹配；ENA 按水稻分类树和 TRANSCRIPTOMIC 库来源选取测序运行，因此候选也可能含小 RNA 等其他转录来源。标题或关键词命中只表示候选，可能含其他物种或由复用论文提及的记录。该快照覆盖列明的公开查询范围，独立归档、未公开项目、漏标和未匹配实验仍待补查。
 
 ## 作物 × 胁迫检索矩阵
 
@@ -173,7 +201,7 @@
 复合主题使用两组条件的 AND 检索。只有原论文或样本设计确认同时或明确组合施加胁迫的资料才进入主目录的“复合胁迫”筛选。论文分别讨论两种胁迫或检测到另一种胁迫的表达信号，都只作检索线索。主目录新增资源经来源论文和入口核验，其中一部分来自补充文献和档案检索。
 
 ```bash
-python3 discover_repositories.py crop-stress-search.json --limit 5 --candidate-csv docs/crop-stress-candidates.csv
+python3 scripts/discover_repositories.py crop-stress-search.json --limit 5 --candidate-csv docs/crop-stress-candidates.csv
 ```
 
 [每组查询统计](validation/crop-stress-matrix.json)。数据库返回的候选需要复核处理设计、物种与论文关系，词汇和数据库索引也会影响覆盖范围。
@@ -189,7 +217,7 @@ python3 discover_repositories.py crop-stress-search.json --limit 5 --candidate-c
 - ENA 以绿植物分类树与项目标题中的胁迫词组检索测序运行，聚合到项目登录号。
 - GEO 与 BioStudies 的明确 `GSE`／`E-GEOD` 镜像合为一组，源库链接分别保留。用登录号匹配已有人工目录，并保留 GEO 元数据中的 PubMed 号。其他跨库关系与样本重用仍需逐条核对。
 
-复跑 `python3 harvest_plant_stress.py plant-stress-harvest.json --rounds 3`，然后执行 `python3 build_stress_index.py plant-stress-harvest.json`。这三轮验证的是既定三库查询范围里登录号集合稳定。涉及缩写、缺失物种标签、未公开数据和其他独立仓储的研究仍可能遗漏。索引保留档案元数据，匹配关键词的未审记录可能需要剔除。
+复跑 `python3 scripts/harvest_plant_stress.py plant-stress-harvest.json --rounds 3`，然后执行 `python3 scripts/build_stress_index.py plant-stress-harvest.json`。这三轮验证的是既定三库查询范围里登录号集合稳定。涉及缩写、缺失物种标签、未公开数据和其他独立仓储的研究仍可能遗漏。索引保留档案元数据，匹配关键词的未审记录可能需要剔除。
 
 
 ## 2026-11-30 修饰资源与 StressDB 更新
@@ -200,4 +228,4 @@ python3 discover_repositories.py crop-stress-search.json --limit 5 --candidate-c
 
 [StressDB 实验索引](https://liyanyi-kiven.github.io/rice-resource/stressdb.html)收录其公开实验列表的 281 条记录。以 50、75、100 为分页大小分别取得 6、4、3 页，三轮的记录与字段哈希一致。源站标注 268 条仅元数据、10 条完整表达、3 条部分表达。列表未返回 PMID。StressDB 数据也已并入植物胁迫数据总索引。按档案登录号将 10 条记录归入原有分组，其余 271 条各自成组。267 条记录可从标准登录号生成原始档案入口，文件及论文对应关系请在源库核对。5 条 GEO 登录号经 GEO 系列标题核对属于非植物研究，保留原始元数据并停用错误链接（GSE12345、GSE23456、GSE34567、GSE45678、GSE56789）。[整合审计](validation/stressdb-integration.json) [StressDB 官方说明](https://stressdb.com/about) · [分页核验记录](validation/stressdb.json)
 
-复跑 StressDB 全列表核验依次执行 `python3 harvest_stressdb.py` 和 `python3 merge_stressdb.py`。重建三库胁迫索引的脚本也会复用当前 StressDB 快照。从主表重新生成网站目录使用 `python3 build_catalog.py`。StressDB 之外的资源库、索引未标注的条件与尚未归档的研究需要继续补查。
+复跑 StressDB 全列表核验依次执行 `python3 scripts/harvest_stressdb.py` 和 `python3 scripts/merge_stressdb.py`。重建三库胁迫索引的脚本也会复用当前 StressDB 快照。从主表重新生成网站目录使用 `python3 scripts/build_catalog.py`。StressDB 之外的资源库、索引未标注的条件与尚未归档的研究需要继续补查。

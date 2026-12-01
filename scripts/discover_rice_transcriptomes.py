@@ -103,7 +103,7 @@ def ena_studies():
 
 
 def main():
-    docs = Path(__file__).resolve().parent / "docs"
+    docs = Path(__file__).resolve().parent.parent / "docs"
     with ThreadPoolExecutor(max_workers=3) as pool:
         jobs = [pool.submit(scan) for scan in (geo_series, ebi_series, ena_studies)]
         (geo, geo_stats), (ebi, ebi_stats), (ena, ena_stats) = (job.result() for job in jobs)

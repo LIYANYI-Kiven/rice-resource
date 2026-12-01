@@ -1,335 +1,395 @@
 "use strict";
 
-const query = document.querySelector("#query");
-const category = document.querySelector("#category");
-const scope = document.querySelector("#scope");
-const order = document.querySelector("#order");
-const results = document.querySelector("#results");
-const count = document.querySelector("#count");
-const quick = document.querySelector("#quick");
-const language = document.querySelector("#language");
-const staticLabels = new Map([...document.querySelectorAll("[data-i18n]")]
-  .map(node => [node, node.textContent]));
-let locale = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "zh-CN";
-const topicLinks = [...document.querySelectorAll("[data-topic]")];
-const requestedTopic = new URLSearchParams(location.search).get("data");
-const topicLink = topicLinks.find(node => node.dataset.topic === requestedTopic);
-const topicGroups = topicLink ? dataTopics[requestedTopic] : [];
+const params = new URLSearchParams(location.search);
+if (params.get("view") === "stress") location.replace("stress.html");
+let locale = params.get("lang") === "en" ? "en" : "zh-CN";
+
+const node = selector => document.querySelector(selector);
+const ui = {
+  query: node("#query"), scope: node("#scope"), kind: node("#kind"), order: node("#order"),
+  clear: node("#clear"), results: node("#results"), count: node("#count"), crumbs: node("#crumbs"),
+  domainGrid: node("#domain-grid"), typeSection: node("#level-type"), typeRow: node("#type-row"),
+  typeHint: node("#type-hint"), stats: node("#stats"), language: node("#language"),
+  searchStress: node("#search-stress"), topicNav: node("#topic-nav"), topicSection: node("#topics"),
+};
+
+const staticLabels = new Map([...document.querySelectorAll("[data-i18n]")].map(el => [el, el.textContent]));
+const translate = key => (locale === "en" ? english : chinese)[key] || key;
+const pick = item => (locale === "en" ? item.en : item.zh);
+const labelOf = (map, id) => (map.get(id) ? pick(map.get(id)) : id);
+
+const domainById = new Map(hierarchy.map(domain => [domain.id, domain]));
+const typeById = new Map(hierarchy.flatMap(domain =>
+  domain.types.map(type => [type.id, { ...type, domain: domain.id }])));
+const kindById = new Map(resourceKinds.map(kind => [kind.id, kind]));
+
+// 选题专题：沿用 ?data= 的旧链接，作为跨领域的精编视图保留。
+const topicTitles = {
+  "single-cell": ["单细胞数据", "Single-cell data"],
+  spatial: ["空间转录组数据", "Spatial transcriptomics"],
+  "stress-multiomics": ["胁迫相关多组学", "Stress-related multi-omics"],
+  atac: ["ATAC 数据", "ATAC data"],
+  pangenome: ["泛基因组数据", "Pangenome data"],
+  "stress-databases": ["植物胁迫数据库", "Plant stress databases"],
+  modifications: ["蛋白与表观修饰", "Protein and chromatin modifications"],
+};
+const topicKey = params.get("data");
+const topicGroups = topicKey && dataTopics[topicKey] ? dataTopics[topicKey] : null;
 const topicRows = new Map();
-if (topicLink) {
-  topicLink.setAttribute("aria-current", "page");
-  document.querySelector("#topic-heading").hidden = false;
-  document.querySelector("#catalog-download").hidden = true;
-  quick.hidden = true;
+if (topicGroups) {
   for (const row of catalog) {
     const group = topicGroups.findIndex(([, , includes]) => includes(row));
     if (group !== -1) topicRows.set(row, group);
   }
 }
-const visibleCatalog = topicLink ? [...topicRows.keys()] : catalog;
-const catalogFacets = { category, crop: scope };
-const searchArchive = document.querySelector("#search-stress");
-const translate = key => (locale === "en" ? english : chinese)[key] || key;
 
-function element(tag, value, className) {
-  const node = document.createElement(tag);
-  node.textContent = value;
-  if (className) node.className = className;
-  return node;
-}
-
-function link(label, href) {
-  const node = element("a", label);
-  node.href = href;
-  node.target = "_blank";
-  node.rel = "noopener noreferrer";
-  return node;
-}
-
-const categoryValues = topicLink
-  ? topicGroups.map(([label], index) => [label, String(index)]).filter(([, index]) => [...topicRows.values()].includes(Number(index)))
-  : [...new Set(catalog.flatMap(row => [row.category, row.theme]))].map(label => [label, label]);
-for (const [group, value] of categoryValues) {
-  const option = element("option", group);
-  option.value = value;
-  category.append(option);
-}
-
-for (const crop of new Set(visibleCatalog.map(row => row.crop))) {
-  const option = element("option", crop);
-  option.value = crop;
-  scope.append(option);
-}
-
-const shortcuts = [
-  ["all", ""],
-  ["omics", "omics"],
-  ["modifications", "modifications"],
-  ["NCBI", "ncbi"],
-  ["EMBL-EBI", "ebi"],
-  ["水稻耐淹与低氧", "水稻耐淹与低氧"],
-  ["非生物胁迫", "非生物胁迫"],
-  ["复合胁迫", "复合胁迫"],
-  ["病虫害抗性", "病虫害抗性"],
-  ["高产稳产与品质", "高产稳产与品质"],
-  ["singleCell", "单细胞数据"],
-  ["空间转录组", "空间转录组"],
-  ["platforms", "育种平台与标准"],
-  ["组学分析工具", "组学分析工具"],
-];
-const omicsDataCategories = new Set([
-  "单细胞数据", "空间转录组", "转录组", "表观与调控",
-  "蛋白质组", "代谢组", "多组学研究数据", "水稻耐淹与低氧",
-]);
-const modificationCategories = new Set(["DNA 甲基化", "组蛋白修饰", "RNA 修饰", "蛋白质翻译后修饰", "N-糖基化", "O-糖基化", "赖氨酸酰化"]);
-const presets = {
-  omics: new Set([...omicsDataCategories, ...modificationCategories]),
-  modifications: modificationCategories,
+const state = {
+  q: params.get("q") || "",
+  domain: domainById.has(params.get("domain")) ? params.get("domain") : "",
+  type: "",
+  kind: kindById.has(params.get("kind")) ? params.get("kind") : "",
+  crop: params.get("crop") || "",
+  order: ["asc", "desc", "relevance"].includes(params.get("order")) ? params.get("order")
+    : (params.get("q") ? "relevance" : "desc"),
 };
-let preset = "";
+if (typeById.has(params.get("type"))) {
+  state.type = params.get("type");
+  state.domain = typeById.get(state.type).domain;
+}
 
-for (const [label, value] of shortcuts) {
-  const button = element("button", label);
-  button.type = "button";
-  button.dataset.value = value;
-  button.dataset.label = label;
-  button.addEventListener("click", () => {
-    preset = presets[value] || value === "ncbi" || value === "ebi" ? value : "";
-    category.value = preset ? "" : value;
-    updateSearch();
+const docs = new Map(catalog.map(row => [row, resourceSearch.documentFor({
+  ids: [row.accession, row.related_accession],
+  titles: [row.name, row.name_en],
+  fields: [row.summary, row.summary_en, row.access, row.access_en, row.accession,
+    row.related_accession, row.omics, row.category, row.theme, row.crop, row.domain,
+    row.domain_en, row.datatype, row.datatype_en, row.kind_zh, row.kind_en,
+    row.published, row.resource, row.paper, row.related_url, row.related_label, row.scope,
+    english[row.category], english[row.crop], english[row.theme],
+    ...row.omics.split("；").map(tech => english[tech])],
+})]));
+
+function element(tag, text, className) {
+  const item = document.createElement(tag);
+  if (text) item.textContent = text;
+  if (className) item.className = className;
+  return item;
+}
+
+function externalLink(label, href) {
+  const item = element("a", label);
+  item.href = href;
+  item.target = "_blank";
+  item.rel = "noopener noreferrer";
+  return item;
+}
+
+function localised(href) {
+  const url = new URL(href, location.href);
+  if (locale === "en") url.searchParams.set("lang", "en");
+  return url.href;
+}
+
+function currentRows() {
+  const terms = resourceSearch.compile(state.q);
+  const searched = catalog.filter(row => resourceSearch.score(docs.get(row), terms, state.q) >= 0);
+  const byCrop = row => !state.crop || row.crop === state.crop;
+  const byKind = row => !state.kind || row.kind === state.kind;
+  const byLevel = row => (!state.domain || row.domain === domainById.get(state.domain).zh)
+    && (!state.type || row.datatype === typeById.get(state.type).zh);
+  const scoped = searched.filter(row => byCrop(row) && byKind(row));
+  return {
+    scoped,
+    pooled: scoped.filter(byLevel),
+    cropPool: searched.filter(row => byKind(row) && byLevel(row)),
+    kindPool: searched.filter(row => byCrop(row) && byLevel(row)),
+  };
+}
+
+function updateFacetLabels({ cropPool, kindPool }) {
+  const tally = (rows, key) => rows.reduce((map, row) => map.set(row[key], (map.get(row[key]) || 0) + 1), new Map());
+  const crops = tally(cropPool, "crop");
+  const kinds = tally(kindPool, "kind");
+  for (const option of ui.scope.options) {
+    const base = option.dataset.base || option.textContent;
+    option.dataset.base = base;
+    option.textContent = `${base} (${option.value ? crops.get(option.value) || 0 : cropPool.length})`;
+  }
+  for (const option of ui.kind.options) {
+    const base = option.dataset.base || option.textContent;
+    option.dataset.base = base;
+    option.textContent = `${base} (${option.value ? kinds.get(option.value) || 0 : kindPool.length})`;
+  }
+}
+
+function sortRows(rows) {
+  return [...rows].sort((left, right) => {
+    if (state.order === "relevance") {
+      const terms = resourceSearch.compile(state.q);
+      const delta = resourceSearch.score(docs.get(right), terms, state.q)
+        - resourceSearch.score(docs.get(left), terms, state.q);
+      if (delta) return delta;
+    }
+    if (Boolean(left.published) !== Boolean(right.published)) return left.published ? -1 : 1;
+    const direction = state.order === "asc" ? 1 : -1;
+    return direction * left.published.localeCompare(right.published)
+      || (locale === "en" ? left.name_en.localeCompare(right.name_en, "en") : left.name.localeCompare(right.name, "zh-CN"));
   });
-  quick.append(button);
 }
 
 function card(row) {
-  const node = element("article", "");
-  const labels = [row.published || translate("dateUnknown"), translate(row.crop), translate(row.category), [row.accession, row.related_accession].filter(Boolean).join(" / "),
-    row.omics.split("；").map(translate).join(locale === "en" ? "; " : "；")].filter(Boolean);
-  node.append(element("div", labels.join(" · "), "meta"));
-  node.append(element("h3", locale === "en" ? row.name_en : row.name));
-  node.append(element("p", locale === "en" ? row.summary_en : row.summary));
-  node.append(element("p", locale === "en" ? row.access_en : row.access, "access"));
+  const item = element("article");
+  const badge = element("span", locale === "en" ? row.kind_en : row.kind_zh, "kind");
+  badge.dataset.kind = row.kind;
+  const meta = element("div", [
+    row.published || translate("dateUnknown"),
+    translate(row.crop),
+    locale === "en" ? row.datatype_en : row.datatype,
+    [row.accession, row.related_accession].filter(Boolean).join(" / "),
+  ].filter(Boolean).join(" · "), "meta");
+  item.append(badge, meta, element("h3", locale === "en" ? row.name_en : row.name),
+    element("p", locale === "en" ? row.summary_en : row.summary),
+    element("p", locale === "en" ? row.access_en : row.access, "access"));
   const links = element("div", "", "links");
-  links.append(link(translate("open"), row.resource), link(translate("paper"), row.paper));
-  if (row.related_url) links.append(link(`${row.related_label} ↗`, row.related_url));
-  node.append(links);
-  return node;
+  links.append(externalLink(translate("open"), row.resource), externalLink(translate("paper"), row.paper));
+  if (row.related_url) links.append(externalLink(`${row.related_label} ↗`, row.related_url));
+  item.append(links);
+  return item;
 }
 
-const catalogIndex = visibleCatalog.map(row => ({
-  row,
-  index: resourceSearch.documentFor({
-    ids: [row.accession, row.related_accession],
-    titles: [row.name, row.name_en],
-    fields: [row.summary, row.summary_en, row.accession, row.related_accession, row.omics,
-      row.category, row.theme, row.crop, english[row.category], english[row.theme], english[row.crop],
-      row.published, row.resource, row.paper, row.related_url, row.related_label, row.access, row.access_en, row.scope, ...row.omics.split("；").map(tech => english[tech])],
-  }),
-  facets: {
-    category: topicLink ? [String(topicRows.get(row))] : [row.category, row.theme],
-    crop: [row.crop],
-  },
-}));
+function renderStats() {
+  const crops = new Set(catalog.map(row => row.crop));
+  const types = hierarchy.reduce((sum, domain) => sum + domain.types.length, 0);
+  const entries = [
+    [catalog.length, locale === "en" ? "resources" : "条资源"],
+    [hierarchy.length, locale === "en" ? "domains" : "个领域"],
+    [types, locale === "en" ? "data types" : "个数据类型"],
+    [crops.size, locale === "en" ? "crops" : "种作物"],
+  ];
+  ui.stats.replaceChildren(...entries.map(([value, name]) => {
+    const wrapper = element("div");
+    wrapper.append(element("dd", String(value)), element("dt", name));
+    return wrapper;
+  }));
+}
+
+function renderDomains(pooled) {
+  ui.domainGrid.replaceChildren(...hierarchy.map(domain => {
+    const count = pooled.filter(row => row.domain === domain.zh).length;
+    const button = element("button", "", "domain-card");
+    button.type = "button";
+    button.dataset.domain = domain.id;
+    button.setAttribute("aria-pressed", String(state.domain === domain.id));
+    if (!count) button.classList.add("is-zero");
+    const top = element("span", "", "dc-top");
+    top.append(element("span", locale === "en" ? domain.en : domain.zh, "dc-name"), element("span", `${count}`, "dc-count"));
+    button.append(element("span", "", "dc-bar"), top);
+    button.append(element("span", locale === "en" ? domain.zh : domain.en, "dc-en"));
+    button.addEventListener("click", () => {
+      const select = state.domain !== domain.id;
+      state.domain = select ? domain.id : "";
+      state.type = "";
+      syncUrl();
+      render();
+      if (select) node("#level-type").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+    return button;
+  }));
+}
+
+function renderTypes(pooled) {
+  ui.typeSection.hidden = !state.domain;
+  if (!state.domain) return;
+  const domain = domainById.get(state.domain);
+  const rows = pooled.filter(row => row.domain === domain.zh);
+  ui.typeHint.textContent = locale === "en"
+    ? `${domain.en} · ${rows.length} resources in ${domain.types.length} data types`
+    : `${domain.zh} · ${rows.length} 条资源，共 ${domain.types.length} 个数据类型`;
+  const chips = [{ id: "", zh: locale === "en" ? "All data types" : "全部数据类型", en: "", count: rows.length }];
+  for (const type of domain.types) {
+    chips.push({ id: type.id, zh: type.zh, en: type.en,
+      count: rows.filter(row => row.datatype === type.zh).length });
+  }
+  ui.typeRow.replaceChildren(...chips.map(type => {
+    const chip = element("button", "", "type-chip");
+    chip.type = "button";
+    if (!type.count) chip.classList.add("is-zero");
+    chip.setAttribute("aria-pressed", String(state.type === type.id));
+    chip.append(element("span", locale === "en" && type.en ? type.en : type.zh), element("span", String(type.count), "n"));
+    chip.addEventListener("click", () => {
+      state.type = type.id;
+      syncUrl();
+      render();
+    });
+    return chip;
+  }));
+}
+
+function renderCrumbs() {
+  const parts = [];
+  const home = element("a", locale === "en" ? "All resources" : "全部资源");
+  home.href = localised("./");
+  home.addEventListener("click", event => {
+    event.preventDefault();
+    state.domain = state.type = "";
+    syncUrl();
+    render();
+  });
+  parts.push(home);
+  if (topicGroups) {
+    parts.push(element("span", "›", "sep"), element("span", pick({ zh: topicTitles[topicKey][0], en: topicTitles[topicKey][1] }), "current"));
+  } else if (state.domain) {
+    parts.push(element("span", "›", "sep"));
+    const domain = domainById.get(state.domain);
+    parts.push(element("span", pick(domain), state.type ? "" : "current"));
+    if (state.type) {
+      parts.push(element("span", "›", "sep"), element("span", pick(typeById.get(state.type)), "current"));
+    }
+  } else {
+    parts.push(element("span", "›", "sep"), element("span", locale === "en" ? "All domains" : "全部领域", "current"));
+  }
+  ui.crumbs.replaceChildren(...parts);
+}
 
 function render() {
-  const raw = query.value.trim();
-  const terms = resourceSearch.compile(raw);
-  const qualified = catalogIndex.flatMap(item => {
-    const { row } = item;
-    if (presets[preset] && !presets[preset].has(row.category)) return [];
-    if ((preset === "ncbi" || preset === "ebi") && !row[preset]) return [];
-    const score = resourceSearch.score(item.index, terms, raw);
-    return score < 0 ? [] : [{ ...item, score }];
-  });
-  const matches = resourceSearch.applyFacets(catalogFacets, qualified).sort((a, b) => {
-    if (order.value === "relevance" && b.score !== a.score) return b.score - a.score;
-    const left = a.row;
-    const right = b.row;
-    if (Boolean(left.published) !== Boolean(right.published)) return left.published ? -1 : 1;
-    const direction = order.value === "asc" ? 1 : -1;
-    return direction * left.published.localeCompare(right.published) ||
-      (locale === "en" ? left.name_en.localeCompare(right.name_en, "en") : left.name.localeCompare(right.name, "zh-CN"));
-  }).map(({ row }) => row);
-  order.querySelector('[value="relevance"]').hidden = !raw;
-  searchArchive.hidden = !raw;
-  searchArchive.href = resourceSearch.updateUrl(new URL("stress.html", location.href),
-    { q: raw, lang: locale === "en" ? "en" : "" });
-  const active = preset || category.value;
-  for (const button of quick.children) {
-    button.setAttribute("aria-pressed", String(button.dataset.value === active));
-  }
-  count.textContent = `${matches.length} / ${visibleCatalog.length}${locale === "en" ? " resources" : " 条资源"}`;
+  const { scoped, pooled, cropPool, kindPool } = currentRows();
+  updateFacetLabels({ cropPool, kindPool });
+  renderStats();
+  renderDomains(scoped);
+  renderTypes(scoped);
+  renderCrumbs();
+
+  const visible = topicGroups ? pooled.filter(row => topicRows.has(row)) : pooled;
+  const rows = sortRows(visible);
+
+  const units = locale === "en" ? ["resources", "shown"] : ["条资源", "显示"];
+  ui.count.textContent = topicGroups
+    ? `${rows.length}${locale === "en" ? " resources" : " 条资源"}`
+    : `${units[1]} ${rows.length} / ${catalog.length} ${units[0]}`;
+
   const fragment = document.createDocumentFragment();
-  if (topicLink) {
-    for (const [index, [zh, en]] of topicGroups.entries()) {
-      const groupRows = matches.filter(row => topicRows.get(row) === index);
+  if (topicGroups) {
+    for (const [index, group] of topicGroups.entries()) {
+      const groupRows = rows.filter(row => topicRows.get(row) === index);
       if (!groupRows.length) continue;
       const section = element("section", "", "topic-group");
-      const heading = element("h3", locale === "en" ? en : zh);
+      const heading = element("h3", locale === "en" ? group[1] : group[0]);
       heading.id = `topic-group-${index}`;
       section.setAttribute("aria-labelledby", heading.id);
-      const cards = element("div", "", "topic-cards");
-      for (const row of groupRows) cards.append(card(row));
-      section.append(heading, cards);
+      const grid = element("div", "", "topic-cards");
+      for (const row of groupRows) grid.append(card(row));
+      section.append(heading, grid);
       fragment.append(section);
     }
   } else {
-    for (const row of matches) fragment.append(card(row));
+    for (const row of rows) fragment.append(card(row));
   }
-  if (!matches.length) fragment.append(element("p", translate("empty")));
-  results.replaceChildren(fragment);
+  if (!rows.length) fragment.append(element("p", translate("empty")));
+  ui.results.replaceChildren(fragment);
+
+  ui.searchStress.hidden = !state.q.trim();
+  ui.searchStress.href = resourceSearch.updateUrl(new URL("stress.html", location.href),
+    { q: state.q.trim(), lang: locale === "en" ? "en" : "" });
 }
 
-const initialSearch = resourceSearch.restore({ query, selects: { ...catalogFacets, order } });
-const initialPreset = initialSearch.get("preset");
-if (!topicLink && ["omics", "modifications", "ncbi", "ebi"].includes(initialPreset)) preset = initialPreset;
-if (query.value.trim() && !initialSearch.has("order")) order.value = "relevance";
-
-function updateSearch() {
-  const url = resourceSearch.updateUrl(new URL(location.href), {
-    q: query.value.trim(), category: category.value, crop: scope.value, preset,
-    order: order.value === (query.value.trim() ? "relevance" : "desc") ? "" : order.value,
-  });
+function syncUrl() {
+  const url = new URL(location.href);
+  const fields = {
+    q: state.q.trim(), domain: state.domain, type: state.type, kind: state.kind,
+    crop: state.crop, data: topicGroups ? topicKey : "",
+    order: state.order === (state.q.trim() ? "relevance" : "desc") ? "" : state.order,
+  };
+  resourceSearch.updateUrl(url, fields);
   history.replaceState(null, "", url);
-  render();
 }
 
-function searchChanged() {
-  if (query.value.trim() && !new URL(location.href).searchParams.has("order")) order.value = "relevance";
-  if (!query.value.trim() && order.value === "relevance") order.value = "desc";
-  updateSearch();
-}
-query.addEventListener("input", searchChanged);
-scope.addEventListener("change", updateSearch);
-order.addEventListener("change", updateSearch);
-category.addEventListener("change", () => {
-  preset = "";
-  updateSearch();
-});
-document.querySelector("#clear").addEventListener("click", () => {
-  query.value = category.value = scope.value = "";
-  preset = "";
-  order.value = "desc";
-  updateSearch();
-  query.focus();
-});
-const examples = { flood: ["水稻耐淹", "rice flooding"], glyco: ["糖基化", "glycosylation"], accession: ["GSE232863", "GSE232863"] };
-for (const button of document.querySelectorAll("[data-example]")) {
-  button.addEventListener("click", () => {
-    query.value = examples[button.dataset.example][Number(locale === "en")];
-    category.value = scope.value = "";
-    preset = "";
-    order.value = "relevance";
-    updateSearch();
-    query.focus();
-  });
-}
-const tabs = [...document.querySelectorAll(".view-tabs [role=tab]")];
-const stressPanel = document.querySelector("#stress-panel");
-let stressFrame;
-let stressResizeObserver;
-
-function syncStressLanguage() {
-  if (!stressFrame) return;
-  stressFrame.title = document.querySelector("#stress-tab").textContent;
-  stressFrame.contentWindow?.postMessage({ stressLanguage: locale }, location.origin);
+function renderTopics() {
+  ui.topicNav.replaceChildren(...Object.entries(topicTitles).map(([key, [zh, en]]) => {
+    const link = element("a", locale === "en" ? en : zh);
+    link.href = localised(`?data=${key}`);
+    return link;
+  }));
 }
 
-function selectTab(tab, updateUrl = false) {
-  for (const item of tabs) {
-    const selected = item === tab;
-    item.setAttribute("aria-selected", selected);
-    item.tabIndex = selected ? 0 : -1;
-    document.getElementById(item.getAttribute("aria-controls")).hidden = !selected;
-  }
-  const showStress = tab.id === "stress-tab";
-  if (showStress && !stressFrame) {
-    stressFrame = document.createElement("iframe");
-    stressFrame.title = tab.textContent;
-    const frameUrl = resourceSearch.updateUrl(new URL("stress.html", location.href), {
-      embedded: "1", lang: locale === "en" ? "en" : "", q: query.value.trim(),
-    });
-    stressFrame.src = frameUrl.href;
-    stressFrame.addEventListener("load", () => {
-      syncStressLanguage();
-      stressResizeObserver?.disconnect();
-      const body = stressFrame.contentDocument.body;
-      stressResizeObserver = new ResizeObserver(() => {
-        if (!stressPanel.hidden) stressFrame.style.height = Math.ceil(body.getBoundingClientRect().height) + "px";
-      });
-      stressResizeObserver.observe(body);
-    });
-    stressPanel.append(stressFrame);
-  }
-  if (updateUrl) {
-    const url = new URL(location.href);
-    if (showStress) url.searchParams.set("view", "stress");
-    else url.searchParams.delete("view");
-    history.replaceState(null, "", url);
-  }
-}
+function fillSelects() {
+  const crops = [...new Set(catalog.map(row => row.crop))];
+  const cropLabel = locale === "en" ? "All crops" : "全部作物";
+  ui.scope.replaceChildren(element("option", cropLabel), ...crops.map(crop => {
+    const option = element("option", translate(crop));
+    option.value = crop;
+    return option;
+  }));
+  ui.scope.firstChild.value = "";
+  ui.scope.value = crops.includes(state.crop) ? state.crop : "";
 
-for (const [index, tab] of tabs.entries()) {
-  tab.addEventListener("click", () => selectTab(tab, true));
-  tab.addEventListener("keydown", event => {
-    const next = { ArrowLeft: 1 - index, ArrowRight: 1 - index, Home: 0, End: tabs.length - 1 }[event.key];
-    if (next === undefined) return;
-    event.preventDefault();
-    tabs[next].focus();
-    selectTab(tabs[next], true);
-  });
+  const kindLabel = locale === "en" ? "All types" : "全部类型";
+  ui.kind.replaceChildren(element("option", kindLabel), ...resourceKinds.map(kind => {
+    const option = element("option", pick(kind));
+    option.value = kind.id;
+    return option;
+  }));
+  ui.kind.firstChild.value = "";
+  ui.kind.value = state.kind;
 }
 
 function updateLanguage() {
   const useEnglish = locale === "en";
   document.documentElement.lang = locale;
-  document.title = translate("heading");
-  language.textContent = useEnglish ? "中文" : "English";
-  language.lang = useEnglish ? "zh-CN" : "en";
-  for (const [node, label] of staticLabels) {
-    node.textContent = useEnglish ? translate(node.dataset.i18n) : label;
-  }
-  syncStressLanguage();
-  query.placeholder = translate("placeholder");
-  quick.setAttribute("aria-label", translate("quickLabel"));
-  document.querySelector(".controls").setAttribute("aria-label", translate("controlsLabel"));
-  results.setAttribute("aria-label", translate("resultsLabel"));
-  for (const option of [...category.options, ...scope.options]) {
-    if (option.value) option.textContent = translate(option.value);
-    else option.textContent = useEnglish ? english[option.dataset.i18n] : staticLabels.get(option);
-  }
-  const localizedUrl = (href) => {
-    const url = new URL(href, location.href);
-    if (useEnglish) url.searchParams.set("lang", "en");
-    return url.href;
-  };
-  for (const node of topicLinks) node.href = localizedUrl(`?data=${node.dataset.topic}`);
-  document.querySelector("#stressdb-index").href = localizedUrl("stress.html?source=StressDB");
-  const related = document.querySelector("#related-stress-data");
-  related.hidden = !["stress-multiomics", "stress-databases"].includes(requestedTopic);
-  for (const node of related.querySelectorAll("a")) {
-    const href = new URL(node.href);
-    href.searchParams.delete("lang");
-    node.href = localizedUrl(href);
-  }
-  document.querySelector("#all-resources").href = localizedUrl("./");
-  if (topicLink) {
-    document.querySelector("#topic-title").textContent = topicLink.textContent;
-    document.title = `${topicLink.textContent} · ${translate("heading")}`;
-    document.querySelector('[data-i18n="categories"]').textContent = useEnglish ? english.subcategory : "数据子类";
-    category.options[0].textContent = useEnglish ? english.allSubtypes : "全部子类";
-    for (const option of [...category.options].slice(1)) {
-      option.textContent = topicGroups[Number(option.value)][useEnglish ? 1 : 0];
-    }
-  }
-  for (const select of Object.values(catalogFacets)) {
-    for (const option of select.options) option.dataset.label = option.textContent;
-  }
-  for (const button of quick.children) button.textContent = translate(button.dataset.label);
+  document.title = topicGroups
+    ? `${topicTitles[topicKey][useEnglish ? 1 : 0]} · ${translate("heading")}`
+    : translate("heading");
+  ui.language.textContent = useEnglish ? "中文" : "English";
+  ui.language.lang = useEnglish ? "zh-CN" : "en";
+  for (const [el, text] of staticLabels) el.textContent = useEnglish ? translate(el.dataset.i18n) : text;
+  ui.query.placeholder = translate("placeholder");
+  fillSelects();
+  renderTopics();
   render();
 }
 
-language.addEventListener("click", () => {
+ui.query.value = state.q;
+ui.order.value = state.order;
+ui.query.addEventListener("input", () => {
+  state.q = ui.query.value;
+  if (state.q.trim() && state.order === "desc") { state.order = "relevance"; ui.order.value = "relevance"; }
+  if (!state.q.trim() && state.order === "relevance") { state.order = "desc"; ui.order.value = "desc"; }
+  syncUrl();
+  render();
+});
+ui.scope.addEventListener("change", () => { state.crop = ui.scope.value; syncUrl(); render(); });
+ui.kind.addEventListener("change", () => { state.kind = ui.kind.value; syncUrl(); render(); });
+ui.order.addEventListener("change", () => { state.order = ui.order.value; syncUrl(); render(); });
+ui.clear.addEventListener("click", () => {
+  Object.assign(state, { q: "", domain: "", type: "", kind: "", crop: "", order: "desc" });
+  ui.query.value = "";
+  ui.order.value = "desc";
+  ui.scope.value = "";
+  ui.kind.value = "";
+  syncUrl();
+  render();
+  ui.query.focus();
+});
+
+// 查询中若带有 ?data= 专题，需要隐藏层级导航，避免与专题分组重复。
+if (topicGroups) {
+  node("#level-domain").hidden = true;
+  ui.typeSection.hidden = true;
+}
+
+const examples = { flood: ["水稻耐淹", "rice flooding"], glyco: ["糖基化", "glycosylation"], accession: ["GSE232863", "GSE232863"] };
+for (const button of document.querySelectorAll("[data-example]")) {
+  button.addEventListener("click", () => {
+    state.q = examples[button.dataset.example][Number(locale === "en")];
+    state.domain = state.type = "";
+    state.order = "relevance";
+    ui.query.value = state.q;
+    ui.order.value = "relevance";
+    syncUrl();
+    render();
+    ui.query.focus();
+  });
+}
+
+ui.language.addEventListener("click", () => {
   locale = locale === "en" ? "zh-CN" : "en";
   const url = new URL(location.href);
   if (locale === "en") url.searchParams.set("lang", "en");
@@ -339,4 +399,3 @@ language.addEventListener("click", () => {
 });
 
 updateLanguage();
-selectTab(tabs[Number(new URLSearchParams(location.search).get("view") === "stress")]);

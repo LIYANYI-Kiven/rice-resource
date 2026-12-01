@@ -7,7 +7,7 @@ import sys
 
 from merge_stressdb import publish
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 snapshot = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 with (ROOT / "docs/catalog.csv").open(encoding="utf-8-sig", newline="") as stream:
     curated = {}

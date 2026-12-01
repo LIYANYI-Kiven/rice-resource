@@ -9,7 +9,7 @@ from pathlib import Path
 from subprocess import check_output
 from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://stressdb.com"
 # GEO series titles contradict the species and experiment claims in StressDB.
 GEO_CONFLICTS = {"GSE12345", "GSE23456", "GSE34567", "GSE45678", "GSE56789"}
