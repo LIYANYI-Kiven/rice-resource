@@ -12,8 +12,8 @@
 | --- | --- | --- | --- |
 | L1 领域 | 研究链条上的位置 | 6 个：种质与基因组、转录与表观、蛋白质与修饰、胁迫与抗性、表型与育种、工具与仓储 | `domain` |
 | L2 数据类型 | 数据模态或分析对象 | 30 个：如参考基因组与注释、单细胞、空间转录组、N-糖基化、淹水与低氧 | `datatype` |
-| L3 资源条目 | 一条可访问的资源 | 169 条，每条含论文入口、资源入口、可用性说明与登录号 | `name` |
-| 资源类型 | 交付形态（可与上面三层交叉筛选） | 数据集 91、数据库 55、工具 21、平台与标准 2 | `kind` |
+| L3 资源条目 | 一条可访问的资源 | 197 条，每条含论文入口、资源入口、可用性说明与登录号 | `name` |
+| 资源类型 | 交付形态（可与上面三层交叉筛选） | 数据集 119、数据库 55、工具 21、平台与标准 2 | `kind` |
 
 领域与数据类型的对应关系写在 `scripts/build_catalog.py` 的 `TAXONOMY` 中，原表的单一 `category` 字段经 `CATEGORY_LEVEL` 映射到两级；「种质、变异与泛基因组」这类跨度较大的类别再由 `NAME_LEVEL` 逐条指定。新增条目时只需在 `CATEGORY_LEVEL` 登记一次，构建脚本会校验每条资源都能落到确定的数据类型，缺映射会直接报错。
 
@@ -171,7 +171,7 @@ rice-resource/
 
 ## 网页维护
 
-编辑 `data/resources.csv`、`data/omics.tsv` 或 `data/crops.tsv` 并同步更新 `data/english.psv` 后，先运行 `python3 scripts/dates.py` 刷新日期，再运行 `python3 scripts/build_catalog.py`。脚本生成网页和下载表共用的数据文件。在仓库的 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/docs`。发布完成后，Pages 设置会显示公开访问地址。
+编辑 `data/resources.csv`、`data/omics.tsv` 或 `data/crops.tsv` 并同步更新 `data/english.psv` 后，先运行 `python3 scripts/dates.py` 刷新日期，再运行 `python3 scripts/build_catalog.py`。三张表字段一致，差别在是否带登录号：有公共登录号的数据集写 `data/crops.tsv` 并填「登录号」「组学」列，页面才会把它标为「数据集」并支持按登录号精确检索；数据库、软件与平台写 `data/resources.csv`。英文表按「资源|英文名|英文摘要|英文可用性」逐行对应，资源名必须与中文表完全一致，否则构建会中断。脚本生成网页和下载表共用的数据文件。在仓库的 Settings → Pages 中选择 Deploy from a branch，分支选 `main`，目录选 `/docs`。发布完成后，Pages 设置会显示公开访问地址。
 
 ## NCBI 与 EMBL-EBI 交叉入口
 
@@ -222,10 +222,20 @@ python3 scripts/discover_repositories.py crop-stress-search.json --limit 5 --can
 
 ## 2026-11-30 修饰资源与 StressDB 更新
 
-主目录由 146 条扩充至 169 条。修饰专题区分实验质谱、整合数据库及计算预测。三条水稻 N-糖基化归档来自同一篇论文，两个琥珀酰化项目分别提供原始数据和注释谱图。引用时按论文分组，获取文件时按登录号分组。水稻萌发胚与幼苗的糖基化图谱适合做组织或发育背景对照，入库条目没有把它们标作耐淹差异数据。[修饰专题](https://liyanyi-kiven.github.io/rice-resource/?data=modifications)
+主目录由 146 条扩充至 197 条。修饰专题区分实验质谱、整合数据库及计算预测。三条水稻 N-糖基化归档来自同一篇论文，两个琥珀酰化项目分别提供原始数据和注释谱图。引用时按论文分组，获取文件时按登录号分组。水稻萌发胚与幼苗的糖基化图谱适合做组织或发育背景对照，入库条目没有把它们标作耐淹差异数据。[修饰专题](https://liyanyi-kiven.github.io/rice-resource/?data=modifications)
 
 [植物胁迫数据库专题](https://liyanyi-kiven.github.io/rice-resource/?data=stress-databases)汇集 SCIPDb、PRGdb、PncStress、PlaASDB、PlantExp 及其他整合数据库。对原站本次访问失败的 NetREx、qPTMplants，站内卡片使用可访问的数据库注册记录，并说明原站状态。
 
 [StressDB 实验索引](https://liyanyi-kiven.github.io/rice-resource/stressdb.html)收录其公开实验列表的 281 条记录。以 50、75、100 为分页大小分别取得 6、4、3 页，三轮的记录与字段哈希一致。源站标注 268 条仅元数据、10 条完整表达、3 条部分表达。列表未返回 PMID。StressDB 数据也已并入植物胁迫数据总索引。按档案登录号将 10 条记录归入原有分组，其余 271 条各自成组。267 条记录可从标准登录号生成原始档案入口，文件及论文对应关系请在源库核对。5 条 GEO 登录号经 GEO 系列标题核对属于非植物研究，保留原始元数据并停用错误链接（GSE12345、GSE23456、GSE34567、GSE45678、GSE56789）。[整合审计](validation/stressdb-integration.json) [StressDB 官方说明](https://stressdb.com/about) · [分页核验记录](validation/stressdb.json)
 
 复跑 StressDB 全列表核验依次执行 `python3 scripts/harvest_stressdb.py` 和 `python3 scripts/merge_stressdb.py`。重建三库胁迫索引的脚本也会复用当前 StressDB 快照。从主表重新生成网站目录使用 `python3 scripts/build_catalog.py`。StressDB 之外的资源库、索引未标注的条件与尚未归档的研究需要继续补查。
+
+## 2026-12-01 数据集扩充
+
+按既有登记格式补充 28 条水稻数据集，全部带公共登录号。补录后相关类型达到：DNA 甲基化 5 条、染色质与 ATAC 5 条、组蛋白修饰 5 条、单细胞 12 条、转录组与翻译组 4 条、胁迫多组学 3 条、复合胁迫 11 条、病虫害抗性 8 条、产量与品质 8 条、性状定位与关联 7 条。录入口径与核验方式如下。
+
+- 每条的登录号与标题取自 NCBI GEO 摘要接口，论文入口用该系列注册的 PubMed 编号，并逐条比对 GEO 系列标题与 PubMed 题名是否指向同一研究；没有关联论文的系列不收录。
+- 28 个 GEO 入口逐个发起 GET，均返回 HTTP 200；论文入口统一指向 Europe PMC 的 MED 记录，与站内既有条目同一写法。出版社与文献库对脚本请求可能返回 403，浏览器可正常打开，这一点与 2026-11-28 的链接检查记录一致。
+- 摘要只写该系列实际测了什么、样本量与对照设计，不写原论文未支持的结论。SuperSeries 在可用性栏注明含哪些子系列，避免读者把一个入口当成单次实验。
+- 组学列按实际检测层面填写（如「BS-seq；DNA 甲基化；转录组」「ChIP-seq；组蛋白修饰」），供筛选与交叉检索使用。
+- 蛋白质组、O-糖基化两类仍偏少：这类原始质谱数据主要存放在 PRIDE、iProX 等蛋白质组仓库，GEO 收录有限，本次没有硬凑条目。PRIDE 检索接口在本次执行环境返回 500，待接口恢复后按其 PXD 登录号单独补录。
