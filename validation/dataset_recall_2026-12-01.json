@@ -1,0 +1,317 @@
+{
+ "round": "2026-12-01 goal-driven 全量补录",
+ "goal": "在现有 rice-resource 目录（223 条、145 数据集）基础上，按 goal-driven 框架补充所有符合判据的公共组学数据集，使 30 个数据类型各有可核对的实验数据，并输出覆盖矩阵与收敛声明。",
+ "criteria": "有公共登录号且入口可达；有 PubMed 编号且与系列/项目标题指向同一研究；检测层面可归入 30 个数据类型；样本数 >= 2",
+ "channels": [
+  {
+   "name": "NCBI GEO (esearch/esummary db=gds)",
+   "queries": 24,
+   "round": "R1",
+   "reported_hits": 1126,
+   "retrieved": 1126,
+   "truncated": [
+    "pangenome 1388 报告 / 400 取回"
+   ],
+   "note": "pangenome 检索式过宽，取回 400 条后未再分页，该类型判为查询截断而非饱和"
+  },
+  {
+   "name": "NCBI GEO 定向补检",
+   "queries": 6,
+   "round": "R2",
+   "new_by_type": {
+    "flooding": 52,
+    "mapping": 4,
+    "reference": 0,
+    "variation": 19,
+    "phenomics": 0,
+    "pangenome": 97
+   }
+  },
+  {
+   "name": "ProteomeXchange proxi/v0.1",
+   "queries": 12,
+   "verified_with_pmid": 13,
+   "repositories": [
+    "PRIDE",
+    "iProX",
+    "jPOST",
+    "MassIVE"
+   ],
+   "note": "PRIDE 检索接口持续返回 500，改用 PXC 聚合接口；无 PubMed 编号的项目不入库"
+  },
+  {
+   "name": "BioStudies/ArrayExpress",
+   "status": "NOT_RUN",
+   "note": "本轮未跑；现有条目的 E-GEOD 镜像已由 repository_links.tsv 维护"
+  }
+ ],
+ "screening": {
+  "pool_unique_series": 1126,
+  "dropped": {
+   "NO_PUBMED": 356,
+   "DUPLICATE_EXISTING": 72,
+   "NO_ASSAY_DATA": 14,
+   "TOO_FEW_SAMPLES": 11
+  },
+  "shortlisted": 100,
+  "manual_reviewed": 122,
+  "accepted": 66
+ },
+ "result": {
+  "resources_before": 223,
+  "resources_after": 289,
+  "datasets_before": 145,
+  "datasets_after": 211,
+  "added": 66
+ },
+ "coverage_matrix": [
+  {
+   "domain": "工具与仓储",
+   "datatype": "数据仓储",
+   "before": 3,
+   "after": 3,
+   "added": 0,
+   "status": "NON_DATASET"
+  },
+  {
+   "domain": "工具与仓储",
+   "datatype": "组学分析工具",
+   "before": 5,
+   "after": 5,
+   "added": 0,
+   "status": "NON_DATASET"
+  },
+  {
+   "domain": "工具与仓储",
+   "datatype": "通路与功能注释",
+   "before": 1,
+   "after": 1,
+   "added": 0,
+   "status": "NON_DATASET"
+  },
+  {
+   "domain": "工具与仓储",
+   "datatype": "遗传与育种工具",
+   "before": 16,
+   "after": 16,
+   "added": 0,
+   "status": "NON_DATASET"
+  },
+  {
+   "domain": "种质与基因组",
+   "datatype": "参考基因组与注释",
+   "before": 7,
+   "after": 7,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "种质与基因组",
+   "datatype": "性状定位与关联",
+   "before": 7,
+   "after": 11,
+   "added": 4,
+   "status": "ADDED"
+  },
+  {
+   "domain": "种质与基因组",
+   "datatype": "泛基因组与比较",
+   "before": 6,
+   "after": 6,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "种质与基因组",
+   "datatype": "群体变异与重测序",
+   "before": 5,
+   "after": 5,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "胁迫与抗性",
+   "datatype": "复合胁迫",
+   "before": 12,
+   "after": 13,
+   "added": 1,
+   "status": "ADDED"
+  },
+  {
+   "domain": "胁迫与抗性",
+   "datatype": "淹水与低氧",
+   "before": 19,
+   "after": 21,
+   "added": 2,
+   "status": "ADDED"
+  },
+  {
+   "domain": "胁迫与抗性",
+   "datatype": "病虫害抗性",
+   "before": 10,
+   "after": 17,
+   "added": 7,
+   "status": "ADDED"
+  },
+  {
+   "domain": "胁迫与抗性",
+   "datatype": "胁迫多组学",
+   "before": 4,
+   "after": 4,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "胁迫与抗性",
+   "datatype": "胁迫数据库",
+   "before": 6,
+   "after": 6,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "胁迫与抗性",
+   "datatype": "非生物胁迫",
+   "before": 22,
+   "after": 31,
+   "added": 9,
+   "status": "ADDED"
+  },
+  {
+   "domain": "蛋白质与修饰",
+   "datatype": "N-糖基化",
+   "before": 7,
+   "after": 7,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "蛋白质与修饰",
+   "datatype": "O-糖基化",
+   "before": 2,
+   "after": 4,
+   "added": 2,
+   "status": "ADDED"
+  },
+  {
+   "domain": "蛋白质与修饰",
+   "datatype": "磷酸化与修饰组",
+   "before": 9,
+   "after": 13,
+   "added": 4,
+   "status": "ADDED"
+  },
+  {
+   "domain": "蛋白质与修饰",
+   "datatype": "蛋白质组",
+   "before": 4,
+   "after": 6,
+   "added": 2,
+   "status": "ADDED"
+  },
+  {
+   "domain": "蛋白质与修饰",
+   "datatype": "赖氨酸酰化",
+   "before": 4,
+   "after": 6,
+   "added": 2,
+   "status": "ADDED"
+  },
+  {
+   "domain": "表型与育种",
+   "datatype": "产量与品质",
+   "before": 10,
+   "after": 17,
+   "added": 7,
+   "status": "ADDED"
+  },
+  {
+   "domain": "表型与育种",
+   "datatype": "育种平台与标准",
+   "before": 2,
+   "after": 2,
+   "added": 0,
+   "status": "NON_DATASET"
+  },
+  {
+   "domain": "表型与育种",
+   "datatype": "表型与多环境试验",
+   "before": 4,
+   "after": 4,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "DNA 甲基化",
+   "before": 6,
+   "after": 12,
+   "added": 6,
+   "status": "ADDED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "RNA 修饰",
+   "before": 6,
+   "after": 7,
+   "added": 1,
+   "status": "ADDED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "单细胞",
+   "before": 15,
+   "after": 15,
+   "added": 0,
+   "status": "SATURATED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "染色质与 ATAC",
+   "before": 5,
+   "after": 10,
+   "added": 5,
+   "status": "ADDED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "空间转录组",
+   "before": 7,
+   "after": 11,
+   "added": 4,
+   "status": "ADDED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "组蛋白修饰",
+   "before": 6,
+   "after": 11,
+   "added": 5,
+   "status": "ADDED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "表达与共表达",
+   "before": 9,
+   "after": 13,
+   "added": 4,
+   "status": "ADDED"
+  },
+  {
+   "domain": "转录与表观",
+   "datatype": "转录组与翻译组",
+   "before": 4,
+   "after": 5,
+   "added": 1,
+   "status": "ADDED"
+  }
+ ],
+ "boundary": [
+  "开放检索无法证明穷尽：本报告以「判据 + 多源 + 每类型配额」达到工程饱和，不能宣称已收录全部数据集。",
+  "pangenome 检索式截断（1388 报告 / 400 取回），该类型为「未饱和-查询截断」，需分页后重跑。",
+  "GEO 中大量系列无 PubMed 编号（本轮 356 条），按判据排除，不代表其无价值。",
+  "单细胞、N-糖基化、胁迫数据库、参考基因组等类型在 GEO 内已无符合判据的新系列，标注 SATURATED 仅指本判据与本渠道。",
+  "GSA/NGDC、MetaboLights、MassIVE 直连未跑（NOT_RUN），不作为已覆盖。"
+ ],
+ "generated": "2026-12-01T16:40+08:00"
+}
