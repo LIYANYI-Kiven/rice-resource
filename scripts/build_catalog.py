@@ -79,6 +79,7 @@ CATEGORY_LEVEL = {
     "赖氨酸酰化": ("protein", "lysine"),
     "非生物胁迫": ("stress", "abiotic"),
     "水稻耐淹与低氧": ("stress", "flooding"),
+    "淹水与低氧": ("stress", "flooding"),
     "复合胁迫": ("stress", "combined"),
     "病虫害抗性": ("stress", "pest"),
     "多组学研究数据": ("stress", "stress-multi"),
@@ -94,6 +95,7 @@ CATEGORY_LEVEL = {
 
 # 少数条目需要比“类别”更细的数据类型，按资源名逐条指定。
 NAME_LEVEL = {
+    "大麦泛基因组研究的 1315 份材料重测序": ("germplasm", "variation"),
     "玉米 NAM 26 基因组": ("germplasm", "pangenome"),
     "RPAN": ("germplasm", "pangenome"),
     "PanOryza": ("germplasm", "pangenome"),

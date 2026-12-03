@@ -1,0 +1,886 @@
+{
+  "date": "2026-12-03",
+  "geo_queries": {
+    "cell": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"single-cell\"[TI] OR \"single-nucleus\"[TI] OR \"scRNA-seq\"[TI] OR \"snRNA-seq\"[TI] OR \"single cell\"[TI] OR \"single nucleus\"[TI])",
+      "reported": 44,
+      "retrieved": 44
+    },
+    "spatial": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"spatial transcriptom*\"[TI] OR \"spatially resolved transcriptom*\"[TI] OR \"stereo-seq\"[TI] OR \"visium\"[TI])",
+      "reported": 0,
+      "retrieved": 0
+    },
+    "chromatin": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"ATAC-seq\"[TI] OR \"chromatin accessibility\"[TI] OR \"open chromatin\"[TI])",
+      "reported": 50,
+      "retrieved": 50
+    },
+    "rna_mod": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"m6A\"[TI] OR \"m5C\"[TI] OR \"pseudouridylation\"[TI] OR \"epitranscriptom*\"[TI])",
+      "reported": 15,
+      "retrieved": 15
+    },
+    "flood": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"flood*\"[TI] OR \"submerg*\"[TI] OR \"waterlog*\"[TI] OR \"hypox*\"[TI] OR \"anoxi*\"[TI] OR \"anaerobic germination\"[TI] OR \"oxygen deprivation\"[TI])",
+      "reported": 5,
+      "retrieved": 5
+    },
+    "drought": {
+      "term": "gse[ETYP] AND (\"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"drought\"[TI] OR \"salinity\"[TI] OR \"salt stress\"[TI] OR \"combined stress\"[TI] OR \"heat stress\"[TI] OR \"cold stress\"[TI] OR \"water deficit\"[TI])",
+      "reported": 156,
+      "retrieved": 156
+    },
+    "spatial2": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"spatial\"[TI] OR \"spatiotemporal\"[TI] OR \"spatially\"[TI] OR \"Stereo-seq\"[TI])",
+      "reported": 26,
+      "retrieved": 26
+    },
+    "flood2": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"submergence\"[TI] OR \"submerged\"[TI] OR \"flooding\"[TI] OR \"waterlogging\"[TI] OR \"hypoxia\"[TI] OR \"anoxia\"[TI] OR \"anaerobic\"[TI] OR \"reoxygenation\"[TI] OR \"waterlogged\"[TI])",
+      "reported": 31,
+      "retrieved": 31
+    },
+    "multi": {
+      "term": "gse[ETYP] AND (\"Oryza sativa\"[ORGN] OR \"Zea mays\"[ORGN] OR \"Triticum aestivum\"[ORGN] OR \"Hordeum vulgare\"[ORGN] OR \"Sorghum bicolor\"[ORGN] OR \"Setaria italica\"[ORGN] OR \"Glycine max\"[ORGN]) AND (\"multiomics\"[TI] OR \"multi-omics\"[TI] OR \"multi-omic\"[TI] OR \"integrated transcriptomic and metabolomic\"[TI])",
+      "reported": 11,
+      "retrieved": 11
+    }
+  },
+  "geo_unique_hits": 320,
+  "geo_candidates_with_citation_and_two_samples_after_accession_dedup": 181,
+  "added": 166,
+  "validation": "GEO Series metadata and landing pages, linked PMID, sample count and listed file types. Other deposits matched by archive XML or a paper data-availability statement. Counts are accession-level. Raw file contents were not downloaded.",
+  "records": [
+    {
+      "accession": "GSE297213",
+      "pmid": "40929130",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE266007",
+      "pmid": "41039501",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE243174",
+      "pmid": "39793081",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE224228",
+      "pmid": "39213378",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE226149",
+      "pmid": "38845198",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE270392",
+      "pmid": "39742806",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE260671",
+      "pmid": "40307555",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE201640",
+      "pmid": "38167709",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE208432",
+      "pmid": "37028425",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE208431",
+      "pmid": "37028425",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE210327",
+      "pmid": "36440497",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE157758",
+      "pmid": "33955497",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE157757",
+      "pmid": "33955497",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE146034",
+      "pmid": "33352304",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE146033",
+      "pmid": "33352304",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE123109",
+      "pmid": "31332313",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE123164",
+      "pmid": "30556198",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE90142",
+      "pmid": "28106918",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE276885",
+      "pmid": "41802267",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE276845",
+      "pmid": "41802267",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE276840",
+      "pmid": "41802267",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE227769",
+      "pmid": "37553956",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE287695",
+      "pmid": "41024142",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE235900",
+      "pmid": "40167027",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE273478",
+      "pmid": "40245149",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE232424",
+      "pmid": "39080779",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE252638",
+      "pmid": "38863553",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE214738",
+      "pmid": "37220536",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE214737",
+      "pmid": "37220536",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE220115",
+      "pmid": "39288070",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE188696",
+      "pmid": "36417050",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE213089",
+      "pmid": "37572350",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE192747",
+      "pmid": "35676681",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE144564",
+      "pmid": "33740972",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE114090",
+      "pmid": "31486580",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE110987",
+      "pmid": "29802214",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE101482",
+      "pmid": "29229750",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE94291",
+      "pmid": "28732548",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE79033",
+      "pmid": "27558448",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE85203",
+      "pmid": "27903897",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE75794",
+      "pmid": "27655842",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE274783",
+      "pmid": "40450526",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE262990",
+      "pmid": "40628268",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE262376",
+      "pmid": "39789092",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE262373",
+      "pmid": "39789092",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE227087",
+      "pmid": "38744925",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE135549",
+      "pmid": "34294912",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE115372",
+      "pmid": "27859855",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE310570",
+      "pmid": "42059470",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE326218",
+      "pmid": "42108241",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE307042",
+      "pmid": "41276513",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE281029",
+      "pmid": "41276513",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE306689",
+      "pmid": "41341309",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE262062",
+      "pmid": "39325724",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE254852",
+      "pmid": "38540348",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE244819",
+      "pmid": "38259921",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE232367",
+      "pmid": "38235195",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE241562",
+      "pmid": "38874775",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE223521",
+      "pmid": "37668551",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE227374",
+      "pmid": "37696863",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE240962",
+      "pmid": "37725963",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE225797",
+      "pmid": "37426985",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE223667",
+      "pmid": "36775906",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE226842",
+      "pmid": "38332456",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE221294",
+      "pmid": "36829845",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE220124",
+      "pmid": "37147346",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE156679",
+      "pmid": "35751377",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE166260",
+      "pmid": "34872497",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE171670",
+      "pmid": "36588161",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE159910",
+      "pmid": "33329747",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE155050",
+      "pmid": "33076374",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE154373",
+      "pmid": "32843434",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE157033",
+      "pmid": "33619336",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE145748",
+      "pmid": "32351954",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE128002",
+      "pmid": "31677283",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE132620",
+      "pmid": "31378720",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE93322",
+      "pmid": "31227558",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE133574",
+      "pmid": "31552061",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE133573",
+      "pmid": "31552061",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE132113",
+      "pmid": "31370805",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE113357",
+      "pmid": "31195958",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE113356",
+      "pmid": "31195958",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE113355",
+      "pmid": "31195958",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE128048",
+      "pmid": "31817496",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE79522",
+      "pmid": "30737511",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE124340",
+      "pmid": "30715761",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE122866",
+      "pmid": "31234785",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE117686",
+      "pmid": "26993238",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE103278",
+      "pmid": "29375595",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE69570",
+      "pmid": "28257523",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE69569",
+      "pmid": "28257523",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE81833",
+      "pmid": "27768155",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE88917",
+      "pmid": "25766122",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE72508",
+      "pmid": "28168096",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE47090",
+      "pmid": "24521234",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE80699",
+      "pmid": "27208977",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE45563",
+      "pmid": "24267539",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE71377",
+      "pmid": "26599013",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE76939",
+      "pmid": "28223998",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE70443",
+      "pmid": "26475192",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE70310",
+      "pmid": "26475188",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE55592",
+      "pmid": "26297138",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE69469",
+      "pmid": "26149272",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE65553",
+      "pmid": "26300889",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE57252",
+      "pmid": "25362847",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE53487",
+      "pmid": "24759739",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE53995",
+      "pmid": "25803026",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE50408",
+      "pmid": "24489761",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE42214",
+      "pmid": "23426195",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE40604",
+      "pmid": "23189148",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE40070",
+      "pmid": "22837360",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE30436",
+      "pmid": "22476619",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE37134",
+      "pmid": "22508932",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE29663",
+      "pmid": "23189148",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE36867",
+      "pmid": "22508932",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE31762",
+      "pmid": "20333536",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE31759",
+      "pmid": "19552804",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE23896",
+      "pmid": "20924027",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE16567",
+      "pmid": "19953304",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE14728",
+      "pmid": "19888455",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE17669",
+      "pmid": "19936810",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE18205",
+      "pmid": "20573045",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE15970",
+      "pmid": "19561048",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE10596",
+      "pmid": "18422487",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE5605",
+      "pmid": "17324228",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE3097",
+      "pmid": "16450154",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE294392",
+      "pmid": "42015541",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE298021",
+      "pmid": "40904198",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE279865",
+      "pmid": "40498447",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE279862",
+      "pmid": "40498447",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE279861",
+      "pmid": "40498447",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE218642",
+      "pmid": "41034720",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE218970",
+      "pmid": "37351575",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE155931",
+      "pmid": "32898833",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE155930",
+      "pmid": "32898833",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE52297",
+      "pmid": "25713378",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE52293",
+      "pmid": "25713378",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE52290",
+      "pmid": "25713378",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE26280",
+      "pmid": "21406116",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE220532",
+      "pmid": "37577136",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE230751",
+      "pmid": "37229117",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE146136",
+      "pmid": "32121334",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE144077",
+      "pmid": "32069892",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE144554",
+      "pmid": "32859149",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE63429",
+      "pmid": "25806518",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE51710",
+      "pmid": "24433575",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE43088",
+      "pmid": "23936429",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE22943",
+      "pmid": "21091694",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE316238",
+      "pmid": "42414910",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE199932",
+      "pmid": "36581701",
+      "source": "GEO"
+    },
+    {
+      "accession": "GSE184529",
+      "pmid": "34697384",
+      "source": "GEO"
+    },
+    {
+      "accession": "PXD001350",
+      "pmid": "25477889",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "PXD001125",
+      "pmid": "25316036",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "PXD001687",
+      "pmid": "26376099",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "PXD030854",
+      "pmid": "35511817",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "PXD005933",
+      "pmid": "28666670",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "PXD000201",
+      "pmid": "23659366",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "PXD000160",
+      "pmid": "23808807",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "PXD001567",
+      "pmid": "25818724",
+      "source": "ProteomeXchange"
+    },
+    {
+      "accession": "CRA020426",
+      "pmid": "41437568",
+      "source": "GSA"
+    },
+    {
+      "accession": "PRJEB73710",
+      "pmid": "40240605",
+      "source": "BioProject"
+    },
+    {
+      "accession": "PRJNA544491",
+      "pmid": "33239791",
+      "source": "BioProject"
+    },
+    {
+      "accession": "PRJEB57567",
+      "pmid": "39537924",
+      "source": "BioProject"
+    },
+    {
+      "accession": "PRJEB53924",
+      "pmid": "39537924",
+      "source": "BioProject"
+    },
+    {
+      "accession": "PRJEB64639",
+      "pmid": "39537924",
+      "source": "BioProject"
+    },
+    {
+      "accession": "PRJEB64637",
+      "pmid": "39537924",
+      "source": "BioProject"
+    }
+  ]
+}
