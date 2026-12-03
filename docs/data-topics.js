@@ -20,7 +20,7 @@ const dataTopics = {
   ],
   "stress-multiomics": [
     ["淹没、渍水与低氧", "Submergence, waterlogging and hypoxia", accessionIn("GSE180100", "GSE128680", "GSE111308")],
-    ["干旱与渗透胁迫", "Drought and osmotic stress", accessionIn("PXD042392", "PXD003634", "E-MTAB-11331", "PXD037099", "PRJCA052664")],
+    ["干旱、复水与耐旱", "Drought, recovery and drought tolerance", accessionIn("PXD042392", "PXD003634", "E-MTAB-11331", "PXD037099", "PRJCA052664", "CRA042099", "OMIX016543", "OMIX016544", "OMIX016545", "GSE315654", "PXD064898", "PXD064916", "OMIX017007", "OMIX017012", "OMIX017018", "OMIX017029")],
     ["高温胁迫", "Heat stress", accessionIn("E-MTAB-13599", "E-MTAB-13600")],
     ["复合胁迫", "Combined stresses", row => accessionIn("PRJNA758708", "GSE153932", "PXD052587")(row) || nameIn("马铃薯热、旱、渍水单独及复合处理多组学")(row)],
   ],

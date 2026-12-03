@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-03",
+  "round": 2,
+  "scope": "按上一轮增补计划，续补多组学、蛋白质翻译后修饰/糖基化、低氧，以及禾本科单细胞和表观组；同时拆分可直接访问的 GSA/OMIX 子数据集并补入耐旱杂交稻 GEO、PRIDE 和代谢组记录。",
+  "discovery": {
+    "GEO": {
+      "method": "复查上一轮保存的 NCBI GEO/GDS 定向候选池；按 GSE 登录号与当前目录去重后筛选。",
+      "candidate_pool_unique": 181,
+      "query_groups": {
+        "single_cell": 44,
+        "chromatin": 50,
+        "RNA_modification": 15,
+        "flood_hypoxia": 5,
+        "drought_and_other_stress": 156,
+        "spatial": 26,
+        "flooding_expanded": 31,
+        "multiomics": 11
+      },
+      "note": "组间命中重复；查询池和样本/论文核验缓存位于上一轮验证记录。",
+      "new_accessions": [
+        "GSE315654"
+      ]
+    },
+    "ProteomeXchange_PRIDE_iProX": {
+      "method": "从 ProteomeXchange/PRIDE/iProX 公开项目记录及论文的数据可用性声明反向确认 accession；逐项目查项目和文件 API 或聚合项目页。",
+      "accessions": [
+        "PXD021460",
+        "PXD008162",
+        "PXD030428",
+        "PXD037280",
+        "PXD032861",
+        "PXD061787",
+        "PXD065315",
+        "PXD072923",
+        "PXD041642",
+        "PXD031184"
+      ],
+      "note": "iProX 托管项目以 ProteomeCentral 项目页链接到原站；PXD037280 的原文审稿凭据和当前无公开文件列表单独标注。",
+      "new_accessions": [
+        "PXD064898",
+        "PXD064916"
+      ]
+    },
+    "NGDC_OMIX_and_GSA": {
+      "method": "从论文数据可用性声明与 CNCB-NGDC BioProject/OMIX 官方项目页交叉确认登录号、公开状态、样本数及文件入口；RNA-seq 另核对 GEO/SRA。",
+      "accessions": [
+        "CRA042099",
+        "OMIX016543",
+        "OMIX016544",
+        "OMIX016545",
+        "OMIX017007",
+        "OMIX017012",
+        "OMIX017018",
+        "OMIX017029"
+      ],
+      "note": "第一项研究为日本晴干旱-复水转录组/蛋白组/磷酸化组/乙酰化组；第二项研究为 HY73 与双亲的干旱耐性多组学及 OsPGM3 代谢/乙酰化验证。"
+    }
+  },
+  "verification": {
+    "GEO_records": {
+      "count": 18,
+      "landing_pages": "18/18 GEO series pages indexed and accession pages reviewed; GSE315654 lists 18 samples, processed TXT and raw SRA link.",
+      "paper_pages": "18/18 article records are linked from the audit entries; GSE315654 paper data-availability statement cross-checks GEO/PRIDE/OMIX accessions.",
+      "samples": "all have at least 6 samples; titles, sample designs and listed supplementary files reviewed"
+    },
+    "proteomics_records": {
+      "count": 12,
+      "PRIDE_project_and_file_API": "7 original PRIDE-hosted projects returned API listings; PXD064898 and PXD064916 have official ProteomeCentral pages and PRIDE FTP entries.",
+      "iProX_pages": "PXD072923 and PXD031184 aggregator pages and linked iProX project entry checked reachable",
+      "restricted": "PXD037280 project page reachable, but PRIDE project API returned 404 and files endpoint was empty on 2026-12-03"
+    },
+    "files_downloaded": false,
+    "software_executed": false,
+    "NGDC_records": {
+      "count": 8,
+      "status": "OMIX official pages report open access; CRA042099 is listed in the associated NGDC BioProject and the article data-availability statement."
+    },
+    "hybrid_rice_multiomics": {
+      "GEO": "GSE315654 public; 18 samples; processed TXT and SRA raw reads listed.",
+      "PRIDE": "PXD064898 and PXD064916 have ProteomeCentral project pages with PRIDE FTP entries.",
+      "OMIX": "OMIX017007, OMIX017012, OMIX017018 and OMIX017029 official pages report open access and enumerate data files."
+    }
+  },
+  "added": 37,
+  "records": [
+    {
+      "accession": "GSE307853",
+      "category": "病虫害抗性",
+      "name": "大麦白粉病感染的免疫染色质 ATAC-seq",
+      "paper": "https://europepmc.org/article/MED/42103768",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307853",
+      "access": "GEO：64 个样本，提供 BW/TXT 处理文件并关联 BioProject PRJNA1327414/SRA 原始读段。",
+      "summary": "比较野生型及 Mla6、Bln1 免疫通路突变体感染白粉病菌后的染色质可及性变化，可用于筛选抗病调控元件。",
+      "omics": "ATAC-seq；染色质可及性",
+      "crop": "大麦"
+    },
+    {
+      "accession": "GSE133575",
+      "category": "多组学研究数据",
+      "name": "大豆盐胁迫 H3K27me3 与转录组图谱",
+      "paper": "https://europepmc.org/article/MED/31552061",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133575",
+      "access": "GEO SuperSeries（16 个样本）链接 ChIP-seq 与 RNA-seq 子系列；原始读段关联 BioProject PRJNA551953。",
+      "summary": "比较盐胁迫下大豆根系 H3K27me3 和基因表达变化，适合将组蛋白修饰与胁迫表达响应联合分析。",
+      "omics": "组蛋白修饰；转录组",
+      "crop": "大豆"
+    },
+    {
+      "accession": "GSE157909",
+      "category": "非生物胁迫",
+      "name": "小麦灌浆期热胁迫转录组",
+      "paper": "https://europepmc.org/article/MED/33849452",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157909",
+      "access": "GEO 提供 9 个 RNA-seq 样本及 TXT 处理文件；同一论文的质谱数据单列于 PXD021460。",
+      "summary": "比较灌浆小麦在两种高温条件下的转录与蛋白表达关系，分析热胁迫早期翻译和蛋白降解因素。",
+      "omics": "转录组",
+      "crop": "小麦"
+    },
+    {
+      "accession": "GSE113358",
+      "category": "多组学研究数据",
+      "name": "小麦热胁迫 miRNA 与转录响应",
+      "paper": "https://europepmc.org/article/MED/31195958",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113358",
+      "access": "GEO SuperSeries（72 个样本）关联 small-RNA、表达子系列及 BioProject PRJNA450864/SRA。",
+      "summary": "整合小麦热胁迫下 miRNA 与靶标表达数据，辅助识别非编码 RNA 调控的耐热候选基因。",
+      "omics": "small RNA；转录组；非编码 RNA",
+      "crop": "小麦"
+    },
+    {
+      "accession": "GSE112296",
+      "category": "多组学研究数据",
+      "name": "高粱等禾本科多胁迫 small-RNA 与靶标数据",
+      "paper": "https://europepmc.org/article/MED/30029591",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112296",
+      "access": "GEO 提供 44 个样本及 TXT 文件，关联 BioProject PRJNA445553；包含高粱、二穗短柄草和柳枝稷。",
+      "summary": "多物种比较 small-RNA、靶标验证及胁迫表达；设计涵盖高温、干旱、低温和短柄草淹没处理。",
+      "omics": "small RNA；转录组；降解组",
+      "crop": "多作物"
+    },
+    {
+      "accession": "GSE49537",
+      "category": "非生物胁迫",
+      "name": "大豆脱水时间序列表达芯片",
+      "paper": "https://europepmc.org/article/MED/26861168",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49537",
+      "access": "GEO 提供 36 个样本、CALLS/PAIR 文件和原始芯片记录；包含根、叶及脱水时间点。",
+      "summary": "追踪大豆根与叶从脱水开始数分钟至数小时的表达变化，可与耐旱材料和恢复期数据对照。",
+      "omics": "转录组",
+      "crop": "大豆"
+    },
+    {
+      "accession": "GSE40627",
+      "category": "非生物胁迫",
+      "name": "大豆干旱响应表达谱 GSE40627",
+      "paper": "https://europepmc.org/article/MED/23189148",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40627",
+      "access": "GEO 提供 12 个芯片样本及 CEL 文件，关联 BioProject PRJNA174420。",
+      "summary": "比较大豆不同叶片发育阶段的干旱响应基因，供候选基因与经典表达谱交叉验证。",
+      "omics": "转录组",
+      "crop": "大豆"
+    },
+    {
+      "accession": "GSE27339",
+      "category": "复合胁迫",
+      "name": "小麦白粉病与高温非编码 RNA 图谱",
+      "paper": "https://europepmc.org/article/MED/21473757",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE27339",
+      "access": "GEO SuperSeries（18 个样本）含子系列及芯片文件，并关联 BioProject PRJNA137299。",
+      "summary": "同一资源覆盖白粉病接种和热处理下的小麦长链非编码 RNA、small RNA 与表达响应。",
+      "omics": "转录组；lncRNA；small RNA",
+      "crop": "小麦"
+    },
+    {
+      "accession": "GSE221296",
+      "category": "非生物胁迫",
+      "name": "玉米与棉花根系水分亏缺转录组",
+      "paper": "https://europepmc.org/article/MED/36829845",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221296",
+      "access": "GEO SuperSeries（24 个样本）链接玉米、棉花子系列和 BioProject PRJNA913837。",
+      "summary": "比较缺水下两种作物根伸长区的抗氧化代谢和转录调控，包含玉米对照，可用于禾本科候选通路比较。",
+      "omics": "转录组；代谢组",
+      "crop": "多作物"
+    },
+    {
+      "accession": "GSE136683",
+      "category": "非生物胁迫",
+      "name": "TaZFP1B 小麦耐旱功能表达数据",
+      "paper": "https://europepmc.org/article/MED/32264833",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136683",
+      "access": "GEO 提供 16 个样本及 TXT/XLSX 文件，关联 BioProject PRJNA563057；含正常供水和干旱条件。",
+      "summary": "结合小麦 TaZFP1B 过表达、沉默材料和水分处理，支持锌指转录因子耐旱功能分析。",
+      "omics": "转录组",
+      "crop": "小麦"
+    },
+    {
+      "accession": "GSE275410",
+      "category": "单细胞数据",
+      "name": "玉米细胞类型特异染色质可及性与遗传调控",
+      "paper": "https://europepmc.org/article/MED/40245149",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275410",
+      "access": "GEO SuperSeries（43 个样本）连接单细胞 ATAC 子系列和 BioProject PRJNA1150618；论文提供细胞类型遗传调控分析。",
+      "summary": "在玉米细胞类型层面连接遗传变异、顺式调控和染色质开放区域，适合解释 GWAS 信号的细胞背景。",
+      "omics": "单细胞 ATAC；染色质可及性",
+      "crop": "玉米"
+    },
+    {
+      "accession": "GSE157759",
+      "category": "单细胞数据",
+      "name": "玉米叶片韧皮部装载单细胞图谱",
+      "paper": "https://europepmc.org/article/MED/33955497",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157759",
+      "access": "GEO 提供 6 个样本及 MTX/TAB/TSV 处理文件，关联 BioProject PRJNA662626。",
+      "summary": "单细胞解析叶片韧皮部装载细胞类型及其空间关系，为研究源库运输和产量性状提供表达参照。",
+      "omics": "单细胞 RNA",
+      "crop": "玉米"
+    },
+    {
+      "accession": "GSE120304",
+      "category": "表观与调控",
+      "name": "玉米远端顺式调控元件多组学图谱",
+      "paper": "https://europepmc.org/article/MED/31740773",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120304",
+      "access": "GEO 提供 BED/TSV/TXT 文件及 BioProject PRJNA492464 原始数据；系列含 RNA、甲基化、ChIP、ATAC、DAP、Hi-C/HiChIP 和报告基因数据。",
+      "summary": "系统绘制玉米基因远端调控元件及其靶基因联系，可用于 GWAS/QTL 非编码区变异的功能解释。",
+      "omics": "转录组；DNA 甲基化；ChIP-seq；ATAC-seq；DAP-seq；Hi-C",
+      "crop": "玉米"
+    },
+    {
+      "accession": "GSE214739",
+      "category": "表观与调控",
+      "name": "小麦籽粒发育亚基因组染色质与表达数据",
+      "paper": "https://europepmc.org/article/MED/37220536",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214739",
+      "access": "GEO SuperSeries（16 个样本）提供 BED/TXT 文件及 BioProject PRJNA886975 原始读段。",
+      "summary": "比较小麦籽粒发育期间开放染色质和表达在三个亚基因组间的差异，辅助定位籽粒性状调控元件。",
+      "omics": "ATAC-seq；转录组",
+      "crop": "小麦"
+    },
+    {
+      "accession": "GSE232430",
+      "category": "表观与调控",
+      "name": "冬小麦春化调控元件表观图谱",
+      "paper": "https://europepmc.org/article/MED/39080779",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232430",
+      "access": "GEO SuperSeries（46 个样本）提供 BED/BW/TXT 文件及 BioProject PRJNA971967 原始数据。",
+      "summary": "联合多种表观组方法识别冬小麦春化相关顺式调控元件，可用于比较低温发育诱导与品种差异。",
+      "omics": "染色质可及性；组蛋白修饰；转录组",
+      "crop": "小麦"
+    },
+    {
+      "accession": "GSE213227",
+      "category": "表观与调控",
+      "name": "籼稻昼夜节律三维基因组与表观组数据",
+      "paper": "https://europepmc.org/article/MED/37572350",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213227",
+      "access": "GEO SuperSeries（89 个样本）提供 BW/TXT 文件及 BioProject PRJNA879786 原始数据。",
+      "summary": "整合表达、组蛋白修饰和三维基因组组织，解析籼稻昼夜节律调控网络，可作机制研究的表观组参照。",
+      "omics": "转录组；组蛋白修饰；Hi-C",
+      "crop": "水稻"
+    },
+    {
+      "accession": "GSE39101",
+      "category": "水稻耐淹与低氧",
+      "name": "玉米花药低氧诱导生殖细胞命运表达数据",
+      "paper": "https://europepmc.org/article/MED/22822150",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39101",
+      "access": "GEO 提供 6 个芯片样本及 TXT 文件，关联 BioProject PRJNA170010；不是耐淹品种比较试验。",
+      "summary": "研究花药局部低氧与生殖细胞命运形成，适合作为低氧信号机制参照；不能直接解释营养生长期耐淹。",
+      "omics": "转录组；低氧",
+      "crop": "玉米"
+    },
+    {
+      "accession": "PXD021460",
+      "category": "蛋白质组",
+      "name": "小麦灌浆期热胁迫质谱数据",
+      "paper": "https://europepmc.org/article/MED/33849452",
+      "resource": "https://www.ebi.ac.uk/pride/archive/projects/PXD021460",
+      "access": "PRIDE REST API 于 2026-12-03 可访问项目及文件列表；与 GEO GSE157909 转录组配套。",
+      "summary": "比较两种高温条件下小麦灌浆籽粒的蛋白丰度与 RNA-seq，适合定位转录后调控和热响应蛋白。",
+      "omics": "蛋白质组",
+      "crop": "小麦"
+    },
+    {
+      "accession": "PXD008162",
+      "category": "水稻耐淹与低氧",
+      "name": "耐渍与敏感小麦根系缺氧蛋白质组",
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6339445/",
+      "resource": "https://www.ebi.ac.uk/pride/archive/projects/PXD008162",
+      "access": "PRIDE REST API 于 2026-12-03 返回项目和质谱文件列表；原文提供数据可用性声明。",
+      "summary": "比较耐渍与敏感小麦基因型在根系缺氧下的时间序列蛋白变化，是低氧适应和根系机制的直接参照。",
+      "omics": "蛋白质组",
+      "crop": "小麦"
+    },
+    {
+      "accession": "PXD030428",
+      "category": "复合胁迫",
+      "name": "水稻干旱、盐与高温复合胁迫蛋白质组",
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8836074/",
+      "resource": "https://www.ebi.ac.uk/pride/archive/projects/PXD030428",
+      "access": "PRIDE REST API 于 2026-12-03 返回 TMT 质谱项目及文件列表。",
+      "summary": "比较 Nipponbare 与 IAC1131 同时受干旱、盐和高温时的蛋白响应，提供组合胁迫下的蛋白层证据。",
+      "omics": "蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "accession": "PXD037280",
+      "category": "非生物胁迫",
+      "name": "水稻多种非生物胁迫蛋白质组",
+      "paper": "https://europepmc.org/article/MED/36555193",
+      "resource": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD037280",
+      "access": "ProteomeCentral 项目页可访问；论文仅给出审稿阶段凭据，2026-12-03 PRIDE 项目 API 未列出可公开下载文件；论文及补充表可读。",
+      "summary": "比较日本晴在轻、中、重度干旱、盐胁迫和非适温下的蛋白变化；原始质谱文件当前未从 PRIDE API 公开列出。",
+      "omics": "蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "accession": "PXD032861",
+      "category": "多组学研究数据",
+      "name": "小麦干旱与复水蛋白质组数据",
+      "paper": "https://doi.org/10.1016/j.stress.2024.100509",
+      "resource": "https://www.ebi.ac.uk/pride/archive/projects/PXD032861",
+      "access": "PRIDE REST API 于 2026-12-03 返回项目和文件列表；代谢与表型结果见论文和补充资料。",
+      "summary": "比较节水型与耗水型小麦在干旱和恢复阶段的蛋白变化，并与生理、代谢层结果结合。",
+      "omics": "蛋白质组；代谢组；表型",
+      "crop": "小麦"
+    },
+    {
+      "accession": "PXD061787",
+      "category": "多组学研究数据",
+      "name": "玉米叶与雌穗干旱蛋白质组及磷酸化组",
+      "paper": "https://europepmc.org/article/MED/42201113",
+      "resource": "https://www.ebi.ac.uk/pride/archive/projects/PXD061787",
+      "access": "PRIDE REST API 于 2026-12-03 返回项目和文件列表；论文报告叶片、雌穗的蛋白质组与磷酸化分析。",
+      "summary": "在 B73 玉米叶片和雌穗中对照供水与干旱，联合蛋白丰度和磷酸化变化分析组织特异响应。",
+      "omics": "蛋白质组；磷酸化",
+      "crop": "玉米"
+    },
+    {
+      "accession": "PXD065315",
+      "category": "非生物胁迫",
+      "name": "玉米 B73 与 EA2024 干旱蛋白质组",
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13183843/",
+      "resource": "https://www.ebi.ac.uk/pride/archive/projects/PXD065315",
+      "access": "PRIDE REST API 于 2026-12-03 返回项目和文件列表；材料和处理条件见项目元数据。",
+      "summary": "比较两个玉米自交系在停水处理下的蛋白丰度差异，连接抗倒伏育种背景与干旱响应。",
+      "omics": "蛋白质组",
+      "crop": "玉米"
+    },
+    {
+      "accession": "PXD072923",
+      "category": "非生物胁迫",
+      "name": "不同耐旱水稻品种比较蛋白质组",
+      "paper": "https://doi.org/10.3389/fpls.2026.1742602",
+      "resource": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD072923",
+      "access": "ProteomeCentral 项目记录与论文关联可访问；数据由 iProX 托管，需从记录中的 iProX 入口获取。",
+      "summary": "比较四个耐旱水平不同的水稻品种叶片蛋白谱和生理响应，筛选共同及品种特异的耐旱通路。",
+      "omics": "蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "accession": "PXD041642",
+      "category": "N-糖基化",
+      "name": "玉米气孔发育中的 N-糖肽数据",
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10359280/",
+      "resource": "https://www.ebi.ac.uk/pride/archive/projects/PXD041642",
+      "access": "PRIDE REST API 于 2026-12-03 返回项目和文件列表；论文还提供 source data。",
+      "summary": "比较 BZU3 突变体与野生型幼苗叶基部的 N-糖肽；鉴定 2,194 个完整 N-糖肽并定量出 181 个差异糖肽。",
+      "omics": "N-糖基化；糖蛋白组",
+      "crop": "玉米"
+    },
+    {
+      "accession": "PXD031184",
+      "category": "N-糖基化",
+      "name": "拟南芥系统获得性抗性 N-糖蛋白组",
+      "paper": "https://europepmc.org/article/MED/35623457",
+      "resource": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD031184",
+      "access": "ProteomeCentral 项目页链接 iProX；论文数据可用性声明列出 PXD031184，iProX 项目页可访问。",
+      "summary": "分析病原诱导系统获得性抗性期间的 N-糖蛋白变化，鉴定约 407 个糖基化位点和 273 个糖蛋白，作为作物免疫糖基化参照。",
+      "omics": "N-糖基化；糖蛋白组",
+      "crop": "拟南芥"
+    },
+    {
+      "category": "多组学研究数据",
+      "name": "水稻干旱复水蛋白质组质谱数据",
+      "paper": "https://europepmc.org/article/MED/42197693",
+      "resource": "https://ngdc.cncb.ac.cn/omix/release/OMIX016543",
+      "access": "NGDC OMIX 官方记录标注为开放获取：6 个样本，提供 2.09 GB ZIP 质谱数据；发布于 2026-05-18。",
+      "summary": "日本晴对照、干旱和复水阶段的蛋白质组原始质谱数据，与同研究 RNA-seq、磷酸化组和乙酰化组对应。",
+      "accession": "OMIX016543",
+      "omics": "蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "category": "赖氨酸酰化",
+      "name": "水稻干旱复水乙酰化蛋白质组",
+      "paper": "https://europepmc.org/article/MED/42197693",
+      "resource": "https://ngdc.cncb.ac.cn/omix/release/OMIX016544",
+      "access": "NGDC OMIX 官方记录标注为开放获取：6 个样本，两个 TAR 分卷共 12.76 GB；发布于 2026-05-18。",
+      "summary": "日本晴对照、干旱和复水阶段的乙酰化组原始质谱数据，可用于分析蛋白赖氨酸乙酰化与胁迫后恢复。",
+      "accession": "OMIX016544",
+      "omics": "乙酰化；蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "category": "蛋白质翻译后修饰",
+      "name": "水稻干旱复水磷酸化蛋白质组",
+      "paper": "https://europepmc.org/article/MED/42197693",
+      "resource": "https://ngdc.cncb.ac.cn/omix/release/OMIX016545",
+      "access": "NGDC OMIX 官方记录标注为开放获取：6 个样本，两个 TAR 分卷共 13.35 GB；发布于 2026-05-18。",
+      "summary": "日本晴对照、干旱和复水阶段的磷酸化组原始质谱数据，可用于筛选信号转导和恢复期调控蛋白。",
+      "accession": "OMIX016545",
+      "omics": "磷酸化；蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "category": "多组学研究数据",
+      "name": "杂交水稻耐旱异质性旗叶转录组",
+      "paper": "https://europepmc.org/article/MED/42198838",
+      "resource": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315654",
+      "access": "NCBI GEO 公共系列：18 个 RNA-seq 样本，提供处理后 TXT 文件并链接 SRA 原始读段；2026-05-18 公开。",
+      "summary": "比较耐旱杂交稻 Hanyou73 与双亲在灌浆期供水和干旱下的旗叶表达，聚焦耐旱杂种优势及碳代谢重编程。",
+      "accession": "GSE315654",
+      "omics": "转录组",
+      "crop": "水稻"
+    },
+    {
+      "category": "多组学研究数据",
+      "name": "杂交水稻耐旱异质性旗叶蛋白质组",
+      "paper": "https://europepmc.org/article/MED/42198838",
+      "resource": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD064898",
+      "access": "ProteomeCentral 公开项目页列出 PRIDE 数据集及 FTP 文件入口；论文将 PXD064898 列为蛋白质组数据登录号。",
+      "summary": "比较 Hanyou73 与双亲在灌浆期干旱下的旗叶蛋白丰度，揭示与耐旱杂种优势和碳代谢相关的蛋白响应。",
+      "accession": "PXD064898",
+      "omics": "蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "category": "赖氨酸酰化",
+      "name": "杂交水稻耐旱异质性赖氨酸乙酰化组",
+      "paper": "https://europepmc.org/article/MED/42198838",
+      "resource": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD064916",
+      "access": "ProteomeCentral 公开项目页提供 PRIDE FTP 文件入口；记录描述 HY73 对照与干旱旗叶的定量赖氨酸乙酰化组。",
+      "summary": "追踪干旱下 OsPGM3 K155 乙酰化及碳流调节，连接赖氨酸乙酰化、耐旱杂种优势和产量稳定性。",
+      "accession": "PXD064916",
+      "omics": "赖氨酸乙酰化；蛋白质组",
+      "crop": "水稻"
+    },
+    {
+      "category": "多组学研究数据",
+      "name": "杂交水稻耐旱异质性非靶向代谢组",
+      "paper": "https://europepmc.org/article/MED/42198838",
+      "resource": "https://ngdc.cncb.ac.cn/omix/release/OMIX017007",
+      "access": "NGDC OMIX 官方记录标注为开放获取：18 个生物样本，正、负离子模式共 36 个原始质谱文件，分别约 1.52 GB 和 1.10 GB。",
+      "summary": "比较 Hanyou73 与双亲灌浆期旗叶在正常供水和干旱下的非靶向代谢谱，支持碳流与脂质代谢分析。",
+      "accession": "OMIX017007",
+      "omics": "代谢组",
+      "crop": "水稻"
+    },
+    {
+      "category": "多组学研究数据",
+      "name": "杂交水稻耐旱异质性碳代谢靶向组",
+      "paper": "https://europepmc.org/article/MED/42198838",
+      "resource": "https://ngdc.cncb.ac.cn/omix/release/OMIX017012",
+      "access": "NGDC OMIX 官方记录标注为开放获取；含 15 种关键碳代谢物的靶向质谱数据，记录列出 21 个样本/文件。",
+      "summary": "对 HY73 及双亲在干旱下旗叶中的碳代谢物进行靶向定量，补充非靶向代谢组并连接糖代谢与耐旱表现。",
+      "accession": "OMIX017012",
+      "omics": "代谢组；碳代谢",
+      "crop": "水稻"
+    },
+    {
+      "category": "多组学研究数据",
+      "name": "OsPGM3 突变体干旱响应代谢组",
+      "paper": "https://europepmc.org/article/MED/42198838",
+      "resource": "https://ngdc.cncb.ac.cn/omix/release/OMIX017018",
+      "access": "NGDC OMIX 官方记录标注为开放获取：野生型及 ospgm3 突变体在供水和干旱条件下共 60 个原始 LC-MS 样本文件。",
+      "summary": "提供 OsPGM3 野生型与突变体叶片干旱响应代谢组，可检验磷酸葡萄糖变位酶与耐旱碳代谢机制。",
+      "accession": "OMIX017018",
+      "omics": "代谢组",
+      "crop": "水稻"
+    },
+    {
+      "category": "多组学研究数据",
+      "name": "杂交水稻耐旱异质性靶向碳代谢与突变体数据",
+      "paper": "https://europepmc.org/article/MED/42198838",
+      "resource": "https://ngdc.cncb.ac.cn/omix/release/OMIX017029",
+      "access": "NGDC OMIX 官方记录标注为开放获取，含 5 组靶向数据：HY73/亲本、OsPGM3 突变体及原生质体 K155 位点突变体等。",
+      "summary": "涵盖乙酰辅酶 A、G1P、G6P、蔗糖等定量数据，关联 OsPGM3 K155 位点功能验证与杂交稻干旱响应。",
+      "accession": "OMIX017029",
+      "omics": "代谢组；碳代谢；乙酰辅酶A",
+      "crop": "水稻"
+    }
+  ],
+  "updated": [
+    {
+      "accession": "PRJCA052664 → CRA042099",
+      "change": "原目录中的项目汇总行改为可直接打开的 GSA 原始 RNA-seq 登录号；项目汇总仍写在可用性字段。"
+    },
+    {
+      "accession": "PXD061787",
+      "change": "将误关联的 PMID 42164775 更正为该玉米干旱蛋白质组/磷酸化组论文 PMID 42201113。"
+    }
+  ]
+}
